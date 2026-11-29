@@ -7,7 +7,7 @@
     "adapter": "Wind Power 专栏 + RSS + 站内搜索",
     "status": "success",
     "found_count": 12,
-    "checked_at": "2026-11-28T07:58:18+00:00",
+    "checked_at": "2026-11-29T07:56:54+00:00",
     "error": "",
     "attempts": [
       {
@@ -43,16 +43,16 @@
     "name": "Energetica India – Wind Power",
     "role": "风电行业/项目",
     "adapter": "Wind Power 专栏 + 链接纠正",
-    "status": "no_news",
-    "found_count": 0,
-    "checked_at": "2026-11-28T07:58:19+00:00",
+    "status": "success",
+    "found_count": 12,
+    "checked_at": "2026-11-29T07:57:04+00:00",
     "error": "",
     "attempts": [
       {
         "strategy": "entry:requests",
         "url": "https://www.energetica-india.net/news/renewable-energy/wind-power",
         "ok": true,
-        "candidates": 0
+        "candidates": 20
       }
     ],
     "strategic_kept_total": 24
@@ -65,7 +65,7 @@
     "adapter": "News 列表 + 详情页核验 + 标题过滤",
     "status": "success",
     "found_count": 3,
-    "checked_at": "2026-11-28T07:58:36+00:00",
+    "checked_at": "2026-11-29T07:57:21+00:00",
     "error": "",
     "attempts": [
       {
@@ -85,7 +85,7 @@
     "adapter": "All News + Chromium 强制渲染 + 详情页风电过滤",
     "status": "no_news",
     "found_count": 0,
-    "checked_at": "2026-11-28T07:59:51+00:00",
+    "checked_at": "2026-11-29T07:58:33+00:00",
     "error": "",
     "attempts": [
       {
@@ -118,7 +118,7 @@
     "adapter": "News + RSS + 站内搜索",
     "status": "no_news",
     "found_count": 0,
-    "checked_at": "2026-11-28T07:59:54+00:00",
+    "checked_at": "2026-11-29T07:58:37+00:00",
     "error": "",
     "attempts": [
       {
@@ -128,10 +128,10 @@
         "candidates": 0
       },
       {
-        "strategy": "entry:requests",
+        "strategy": "entry",
         "url": "https://powerphilippines.com/category/news/",
-        "ok": true,
-        "candidates": 0
+        "ok": false,
+        "error": "RetryError: HTTPSConnectionPool(host='powerphilippines.com', port=443): Max retries exceeded with url: /category/news/ (Caused by ResponseError('too many 503 error responses'))"
       },
       {
         "strategy": "search:requests",
@@ -156,7 +156,7 @@
     "adapter": "可再生能源栏目 + 越南语关键词 + 单层文章链接识别",
     "status": "success",
     "found_count": 7,
-    "checked_at": "2026-11-28T08:00:11+00:00",
+    "checked_at": "2026-11-29T07:58:58+00:00",
     "error": "",
     "attempts": [
       {
@@ -176,7 +176,7 @@
     "adapter": "MME Notícias + 葡语站内搜索 + 浏览器兜底",
     "status": "no_news",
     "found_count": 0,
-    "checked_at": "2026-11-28T08:01:35+00:00",
+    "checked_at": "2026-11-29T08:00:20+00:00",
     "error": "",
     "attempts": [
       {
@@ -209,7 +209,7 @@
     "adapter": "首页 + RSS + 站内搜索",
     "status": "no_news",
     "found_count": 0,
-    "checked_at": "2026-11-28T08:01:58+00:00",
+    "checked_at": "2026-11-29T08:00:47+00:00",
     "error": "",
     "attempts": [
       {
@@ -247,7 +247,7 @@
     "adapter": "News + RSS + 站内搜索",
     "status": "success",
     "found_count": 12,
-    "checked_at": "2026-11-28T08:02:09+00:00",
+    "checked_at": "2026-11-29T08:00:59+00:00",
     "error": "",
     "attempts": [
       {
@@ -269,10 +269,10 @@
         "candidates": 14
       },
       {
-        "strategy": "search:requests",
+        "strategy": "search",
         "url": "https://windinsider.com/?s=offshore",
-        "ok": true,
-        "candidates": 15
+        "ok": false,
+        "error": "RetryError: HTTPSConnectionPool(host='windinsider.com', port=443): Max retries exceeded with url: /?s=offshore (Caused by ResponseError('too many 429 error responses'))"
       }
     ],
     "strategic_kept_total": 15
@@ -285,7 +285,7 @@
     "adapter": "Media & News 列表 + 日期提示 + 详情页兜底",
     "status": "success",
     "found_count": 12,
-    "checked_at": "2026-11-28T08:02:19+00:00",
+    "checked_at": "2026-11-29T08:01:09+00:00",
     "error": "",
     "attempts": [
       {
@@ -305,7 +305,7 @@
     "adapter": "News + Chromium 动态渲染 + 宽入口详情核验",
     "status": "no_news",
     "found_count": 0,
-    "checked_at": "2026-11-28T08:02:42+00:00",
+    "checked_at": "2026-11-29T08:01:30+00:00",
     "error": "",
     "attempts": [
       {
@@ -331,7 +331,7 @@
     "adapter": "Wind 专栏",
     "status": "success",
     "found_count": 12,
-    "checked_at": "2026-11-28T08:02:56+00:00",
+    "checked_at": "2026-11-29T08:01:43+00:00",
     "error": "",
     "attempts": [
       {
@@ -349,40 +349,40 @@
     "name": "ANEV",
     "role": "风电行业/政策",
     "adapter": "NEWS + Comunicati Stampa + 意大利语搜索",
-    "status": "no_news",
-    "found_count": 0,
-    "checked_at": "2026-11-28T08:03:00+00:00",
+    "status": "success",
+    "found_count": 6,
+    "checked_at": "2026-11-29T08:02:07+00:00",
     "error": "",
     "attempts": [
       {
         "strategy": "rss",
         "url": "https://www.anev.org/feed/",
         "ok": true,
-        "candidates": 0
+        "candidates": 10
       },
       {
         "strategy": "entry:requests",
         "url": "https://www.anev.org/category/notizie/",
         "ok": true,
-        "candidates": 0
+        "candidates": 13
       },
       {
         "strategy": "entry:requests",
         "url": "https://www.anev.org/category/comunicati-stampa/",
         "ok": true,
-        "candidates": 0
+        "candidates": 13
       },
       {
         "strategy": "search:requests",
         "url": "https://www.anev.org/?s=eolico",
         "ok": true,
-        "candidates": 0
+        "candidates": 11
       },
       {
         "strategy": "search:requests",
         "url": "https://www.anev.org/?s=eolica",
         "ok": true,
-        "candidates": 0
+        "candidates": 13
       }
     ],
     "strategic_kept_total": 0
@@ -395,7 +395,7 @@
     "adapter": "Latest + 首页 + 浏览器兜底（不绕过付费墙）",
     "status": "success",
     "found_count": 7,
-    "checked_at": "2026-11-28T08:04:21+00:00",
+    "checked_at": "2026-11-29T08:03:26+00:00",
     "error": "",
     "attempts": [
       {
@@ -428,7 +428,7 @@
     "adapter": "News 专页 + 详情页",
     "status": "success",
     "found_count": 9,
-    "checked_at": "2026-11-28T08:04:37+00:00",
+    "checked_at": "2026-11-29T08:03:43+00:00",
     "error": "",
     "attempts": [
       {
@@ -448,7 +448,7 @@
     "adapter": "月度归档 → 日期归档 → 风电文章（403 时使用列表信息）",
     "status": "success",
     "found_count": 7,
-    "checked_at": "2026-11-28T08:05:55+00:00",
+    "checked_at": "2026-11-29T08:05:00+00:00",
     "error": "",
     "attempts": [
       {

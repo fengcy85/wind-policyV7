@@ -1,9 +1,9 @@
 {
   "version": "V7-province-first",
-  "scope": "provincial",
-  "last_run": "2026-11-28T07:57:27+00:00",
+  "scope": "all",
+  "last_run": "2026-11-29T07:56:11+00:00",
   "configured_source_count": 139,
-  "attempted_source_count": 118,
+  "attempted_source_count": 139,
   "initial_phase_count": 20,
   "incremental_phase_count": 1,
   "initialized_source_count": 58,
@@ -12,24 +12,24 @@
   "daily_overlap_days": 2,
   "domestic_lookback_days": 30,
   "domestic_time_coverage_required": false,
-  "domestic_successful_listings": 52,
+  "domestic_successful_listings": 53,
   "domestic_sources_with_discoveries": 14,
-  "detail_pending_source_count": 4,
-  "detail_pending_count": 90,
-  "listing_verified_count": 0,
+  "detail_pending_source_count": 3,
+  "detail_pending_count": 85,
+  "listing_verified_count": 1,
   "status_counts": {
-    "blocked": 18,
+    "blocked": 19,
     "connection_error": 32,
-    "http_error": 2,
+    "http_error": 1,
     "needs_adapter": 14,
-    "ok_no_recent": 43,
+    "ok_no_recent": 44,
     "ok_with_results": 14,
-    "partial_coverage": 10,
+    "partial_coverage": 9,
     "timeout": 6
   },
   "change_counts": {
     "inserted": 0,
-    "updated": 1,
-    "unchanged": 30
+    "updated": 0,
+    "unchanged": 31
   }
 }
