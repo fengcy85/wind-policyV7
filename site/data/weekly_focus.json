@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T08:05:28+00:00",
+  "generated_at": "2026-11-30T08:42:18+00:00",
   "period": {
     "days": 7,
-    "start": "2026-11-23",
-    "end": "2026-11-29"
+    "start": "2026-11-24",
+    "end": "2026-11-30"
   },
   "selection_note": "仅从六类战略监测新闻中自动精选：政策与机制优先，其次为重大招标、竞对项目、电网与审批节点。",
   "count": 8,
@@ -17,9 +17,9 @@
   ],
   "tag_counts": {
     "竞对资讯": 6,
-    "招标采购": 3,
+    "招标采购": 2,
     "市场机制": 1,
-    "电网建设": 3,
+    "电网建设": 4,
     "宏观政策": 0,
     "审批政策": 1
   },
@@ -114,6 +114,29 @@
     },
     {
       "country": "全球",
+      "source_name": "Recharge",
+      "title": "RWE CEO warns Germany's grid plan may push wind and solar investment overseas",
+      "translated_title": "RWE CEO警告德国的电网计划可能会将风和太阳能投资推向海外.",
+      "published_at": "2026-11-30",
+      "url": "https://www.rechargenews.com/policy/rwe-ceo-warns-germanys-grid-plan-may-push-wind-and-solar-investment-overseas/2-1-2081295",
+      "tags": [
+        "竞对资讯",
+        "电网建设"
+      ],
+      "competitors": [
+        "RWE"
+      ],
+      "monitor_reason": "项目涉及电网/送出 · 竞对项目动态 · 标题明确风电",
+      "signals": [
+        "竞对资讯",
+        "电网建设",
+        "RWE"
+      ],
+      "rank": 5,
+      "importance_reason": "竞对资讯 · 电网建设 · RWE"
+    },
+    {
+      "country": "全球",
       "source_name": "Renewables Now",
       "title": "Canada's Innergex joins 1-GW wind farm partnership in Quebec",
       "translated_title": "加拿大的Innergex公司加入了魁北克的1-GW风电场伙伴关系",
@@ -131,33 +154,8 @@
         "竞对资讯",
         "ReNew"
       ],
-      "rank": 5,
-      "importance_reason": "1 GW · 竞对资讯 · ReNew"
-    },
-    {
-      "country": "全球",
-      "source_name": "Recharge",
-      "title": "Irish renewables auction disappoints for wind but delivers for solar",
-      "translated_title": "爱尔兰的可再生能源拍卖令风力失望,但太阳能拍卖",
-      "published_at": "2026-11-25",
-      "url": "https://www.rechargenews.com/auctions/irish-renewables-auction-disappoints-for-wind-but-delivers-for-solar/2-1-2079719",
-      "tags": [
-        "竞对资讯",
-        "招标采购"
-      ],
-      "competitors": [
-        "Copenhagen Infrastructure Partners",
-        "ReNew",
-        "Statkraft"
-      ],
-      "monitor_reason": "招标/采购节点 · 竞对项目动态 · 标题明确风电",
-      "signals": [
-        "竞对资讯",
-        "招标采购",
-        "Copenhagen Infrastructure Partners"
-      ],
       "rank": 6,
-      "importance_reason": "竞对资讯 · 招标采购 · Copenhagen Infrastructure Partners"
+      "importance_reason": "1 GW · 竞对资讯 · ReNew"
     },
     {
       "country": "全球",

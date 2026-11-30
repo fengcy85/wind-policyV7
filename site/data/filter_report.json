@@ -1,57 +1,17 @@
 {
-  "generated_at": "2026-11-29T08:05:28+00:00",
-  "before": 502,
-  "kept": 435,
-  "filtered_out": 67,
+  "generated_at": "2026-11-30T08:42:18+00:00",
+  "before": 499,
+  "kept": 437,
+  "filtered_out": 62,
   "tag_counts": {
+    "竞对资讯": 372,
+    "电网建设": 33,
     "招标采购": 103,
-    "竞对资讯": 370,
-    "电网建设": 32,
     "市场机制": 18,
     "审批政策": 51,
     "宏观政策": 4
   },
   "rejected_examples": [
-    {
-      "title": "WindEurope warns on extending CBAM to wind products",
-      "source_name": "Renewables Now",
-      "published_at": "2026-11-27",
-      "url": "https://renewablesnow.com/news/windeurope-warns-on-extending-cbam-to-wind-products-1305821/",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
-    {
-      "title": "Wien Energie gets EUR-150m EIB loan for wind power rollout in Austria",
-      "source_name": "Renewables Now",
-      "published_at": "2026-11-27",
-      "url": "https://renewablesnow.com/news/wien-energie-gets-eur-150m-eib-loan-for-wind-power-rollout-in-austria-1305812/",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
-    {
-      "title": "Nordic Ren-Gas arranges wind power offtake for Finnish e-methane plant",
-      "source_name": "Renewables Now",
-      "published_at": "2026-11-27",
-      "url": "https://renewablesnow.com/news/nordic-ren-gas-arranges-wind-power-offtake-for-finnish-e-methane-plant-1305757/",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
-    {
-      "title": "China's total installed solar, wind capacity tops 2 TW at end-Oct",
-      "source_name": "Renewables Now",
-      "published_at": "2026-11-27",
-      "url": "https://renewablesnow.com/news/chinas-total-installed-solar-wind-capacity-tops-2-tw-at-end-oct-1305756/",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
     {
       "title": "Pioneering new offshore wind foundation technology set for trial run",
       "source_name": "Recharge",
@@ -69,16 +29,6 @@
       "url": "https://windeurope.org/news/cbam-complex-products-need-full-impact-assessment/",
       "reasons": [
         "风电相关性不足"
-      ]
-    },
-    {
-      "title": "Chinese wind components caught in EU anti-dumping probe",
-      "source_name": "Recharge",
-      "published_at": "2026-11-26",
-      "url": "https://www.rechargenews.com/legal/chinese-wind-components-caught-in-eu-anti-dumping-probe/2-1-2080202",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
       ]
     },
     {
@@ -133,7 +83,7 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-25",
-      "url": "https://renewablewatch.in/2026/07/23/truere-oriana-power-strengthening-its-bess-portfolio/",
+      "url": "https://renewablewatch.in/2026/10/09/aerem-addressing-financing-challenges-in-distributed-solar/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -142,7 +92,7 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-25",
-      "url": "https://renewablewatch.in/2026/10/09/aerem-addressing-financing-challenges-in-distributed-solar/",
+      "url": "https://renewablewatch.in/2026/07/23/truere-oriana-power-strengthening-its-bess-portfolio/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -215,15 +165,6 @@
       ]
     },
     {
-      "title": "New Chapter – International Promotion of ASEE 2027–Australia",
-      "source_name": "ASEAN Wind Energy Expo",
-      "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=426",
-      "reasons": [
-        "风电相关性不足"
-      ]
-    },
-    {
       "title": "Kazakhstan Takes Another Step Toward Local Wind Energy Manufacturing",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
@@ -231,6 +172,15 @@
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
+      ]
+    },
+    {
+      "title": "New Chapter – International Promotion of ASEE 2027–Australia",
+      "source_name": "ASEAN Wind Energy Expo",
+      "published_at": "2026-11-16",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=426",
+      "reasons": [
+        "风电相关性不足"
       ]
     },
     {
@@ -264,16 +214,6 @@
       ]
     },
     {
-      "title": "Vietnam–Norway Cooperation Opens New Opportunities for the Offshore Wind Industry",
-      "source_name": "ASEAN Wind Energy Expo",
-      "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=425",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
-    {
       "title": "Vietnam Offshore Wind Update | Pacifico Energy Advances 1.8 GW Pipeline",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
@@ -284,10 +224,10 @@
       ]
     },
     {
-      "title": "Philippines Takes Another Step Forward in Wind Energy Development!",
+      "title": "Vietnam–Norway Cooperation Opens New Opportunities for the Offshore Wind Industry",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=428",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=425",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -298,6 +238,16 @@
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
       "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=429",
+      "reasons": [
+        "无六类监测标签",
+        "标题明确风电"
+      ]
+    },
+    {
+      "title": "Philippines Takes Another Step Forward in Wind Energy Development!",
+      "source_name": "ASEAN Wind Energy Expo",
+      "published_at": "2026-11-16",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=428",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -402,7 +352,7 @@
       "title": "Anadolu Agency",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-11-04",
-      "url": "https://www.aa.com.tr/en/energy/renewable",
+      "url": "https://www.aa.com.tr/en/energy/finance",
       "reasons": [
         "风电相关性不足"
       ]
@@ -411,7 +361,7 @@
       "title": "Anadolu Agency",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-11-04",
-      "url": "https://www.aa.com.tr/en/energy/finance",
+      "url": "https://www.aa.com.tr/en/energy/renewable",
       "reasons": [
         "风电相关性不足"
       ]
@@ -465,15 +415,6 @@
       ]
     },
     {
-      "title": "Anadolu Agency",
-      "source_name": "Anadolu Agency Energy – Wind",
-      "published_at": "2026-10-14",
-      "url": "https://www.aa.com.tr/en/energy/electricity",
-      "reasons": [
-        "风电相关性不足"
-      ]
-    },
-    {
       "title": "Türkiye's wind power capacity could save $4B each year on natural gas imports",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-10-14",
@@ -481,6 +422,15 @@
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
+      ]
+    },
+    {
+      "title": "Anadolu Agency",
+      "source_name": "Anadolu Agency Energy – Wind",
+      "published_at": "2026-10-14",
+      "url": "https://www.aa.com.tr/en/energy/electricity",
+      "reasons": [
+        "风电相关性不足"
       ]
     },
     {
