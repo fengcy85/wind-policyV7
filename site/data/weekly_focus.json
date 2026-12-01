@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T08:42:18+00:00",
+  "generated_at": "2026-12-01T16:27:19+00:00",
   "period": {
     "days": 7,
-    "start": "2026-11-24",
-    "end": "2026-11-30"
+    "start": "2026-11-25",
+    "end": "2026-12-01"
   },
   "selection_note": "仅从六类战略监测新闻中自动精选：政策与机制优先，其次为重大招标、竞对项目、电网与审批节点。",
   "count": 8,
@@ -17,9 +17,9 @@
   ],
   "tag_counts": {
     "竞对资讯": 6,
-    "招标采购": 2,
+    "招标采购": 3,
     "市场机制": 1,
-    "电网建设": 4,
+    "电网建设": 3,
     "宏观政策": 0,
     "审批政策": 1
   },
@@ -46,25 +46,27 @@
       "importance_reason": "招标采购 · 市场机制 · 招标/采购节点"
     },
     {
-      "country": "哈萨克斯坦",
-      "source_name": "QazaqGreen",
-      "title": "24.11.2026 Construction is underway on a 500 MW wind farm on Egypt's Red Sea coast",
-      "translated_title": "24.11.2026 埃及红海沿岸500兆瓦风力场正在建造中",
-      "published_at": "2026-11-25",
-      "url": "https://qazaqgreen.com/en/news/world/4029/",
+      "country": "全球",
+      "source_name": "Renewables Now",
+      "title": "Germany selects 2.52 GW of projects in oversubscribed onshore wind tender",
+      "translated_title": "德国选择2.52千兆瓦的超标岸风招标项目",
+      "published_at": "2026-12-01",
+      "url": "https://renewablesnow.com/news/germany-selects-2-52-gw-of-projects-in-oversubscribed-onshore-wind-tender-1305947/",
       "tags": [
-        "招标采购",
-        "电网建设"
+        "竞对资讯",
+        "招标采购"
       ],
-      "competitors": [],
-      "monitor_reason": "正文含招标/采购 · 项目涉及电网/送出 · 500MW+项目 · 标题明确风电",
+      "competitors": [
+        "ReNew"
+      ],
+      "monitor_reason": "招标/采购节点 · 竞对项目动态 · GW级项目 · 标题明确风电",
       "signals": [
-        "500 MW",
-        "招标采购",
-        "电网建设"
+        "2.5 GW",
+        "竞对资讯",
+        "招标采购"
       ],
       "rank": 2,
-      "importance_reason": "500 MW · 招标采购 · 电网建设"
+      "importance_reason": "2.5 GW · 竞对资讯 · 招标采购"
     },
     {
       "country": "全球",
@@ -92,6 +94,50 @@
     {
       "country": "哈萨克斯坦",
       "source_name": "QazaqGreen",
+      "title": "24.11.2026 Construction is underway on a 500 MW wind farm on Egypt's Red Sea coast",
+      "translated_title": "24.11.2026 埃及红海沿岸500兆瓦风力场正在建造中",
+      "published_at": "2026-11-30",
+      "url": "https://qazaqgreen.com/en/news/world/4029/",
+      "tags": [
+        "招标采购",
+        "电网建设"
+      ],
+      "competitors": [],
+      "monitor_reason": "正文含招标/采购 · 项目涉及电网/送出 · 500MW+项目 · 标题明确风电",
+      "signals": [
+        "500 MW",
+        "招标采购",
+        "电网建设"
+      ],
+      "rank": 4,
+      "importance_reason": "500 MW · 招标采购 · 电网建设"
+    },
+    {
+      "country": "全球",
+      "source_name": "Recharge",
+      "title": "RWE, TotalEnergies bundle German sites to create 5GW offshore wind cluster",
+      "translated_title": "RWE,Total Energys 捆绑德国网站,以创建5GW近海风群",
+      "published_at": "2026-12-01",
+      "url": "https://www.rechargenews.com/offshore-wind/rwe-totalenergies-bundle-german-sites-to-create-5gw-offshore-wind-cluster/2-1-2081873",
+      "tags": [
+        "竞对资讯"
+      ],
+      "competitors": [
+        "RWE",
+        "TotalEnergies"
+      ],
+      "monitor_reason": "竞对项目动态 · GW级项目 · 标题明确风电",
+      "signals": [
+        "5 GW",
+        "竞对资讯",
+        "RWE"
+      ],
+      "rank": 5,
+      "importance_reason": "5 GW · 竞对资讯 · RWE"
+    },
+    {
+      "country": "哈萨克斯坦",
+      "source_name": "QazaqGreen",
       "title": "12.11.2026 RWE and KKR commit £12 billion to UK offshore wind",
       "translated_title": "12.11.2026 RWE和KKR承诺向英国近海风力提供120亿英镑.",
       "published_at": "2026-11-25",
@@ -109,31 +155,8 @@
         "竞对资讯",
         "电网建设"
       ],
-      "rank": 4,
+      "rank": 6,
       "importance_reason": "2.8 GW · 竞对资讯 · 电网建设"
-    },
-    {
-      "country": "全球",
-      "source_name": "Recharge",
-      "title": "RWE CEO warns Germany's grid plan may push wind and solar investment overseas",
-      "translated_title": "RWE CEO警告德国的电网计划可能会将风和太阳能投资推向海外.",
-      "published_at": "2026-11-30",
-      "url": "https://www.rechargenews.com/policy/rwe-ceo-warns-germanys-grid-plan-may-push-wind-and-solar-investment-overseas/2-1-2081295",
-      "tags": [
-        "竞对资讯",
-        "电网建设"
-      ],
-      "competitors": [
-        "RWE"
-      ],
-      "monitor_reason": "项目涉及电网/送出 · 竞对项目动态 · 标题明确风电",
-      "signals": [
-        "竞对资讯",
-        "电网建设",
-        "RWE"
-      ],
-      "rank": 5,
-      "importance_reason": "竞对资讯 · 电网建设 · RWE"
     },
     {
       "country": "全球",
@@ -154,7 +177,7 @@
         "竞对资讯",
         "ReNew"
       ],
-      "rank": 6,
+      "rank": 7,
       "importance_reason": "1 GW · 竞对资讯 · ReNew"
     },
     {
@@ -178,30 +201,8 @@
         "电网建设",
         "CIP"
       ],
-      "rank": 7,
-      "importance_reason": "竞对资讯 · 电网建设 · CIP"
-    },
-    {
-      "country": "哈萨克斯坦",
-      "source_name": "QazaqGreen",
-      "title": "12.11.2026 Agreements to build two wind farms in Kazakhstan signed at COP31",
-      "translated_title": "在第三十一届缔约方会议上签署的在哈萨克斯坦建造两个风电场的协议",
-      "published_at": "2026-11-24",
-      "url": "https://qazaqgreen.com/en/news/kazakhstan/4010/",
-      "tags": [
-        "竞对资讯"
-      ],
-      "competitors": [
-        "ReNew"
-      ],
-      "monitor_reason": "竞对项目动态 · GW级项目 · 标题明确风电",
-      "signals": [
-        "1 GW",
-        "竞对资讯",
-        "ReNew"
-      ],
       "rank": 8,
-      "importance_reason": "1 GW · 竞对资讯 · ReNew"
+      "importance_reason": "竞对资讯 · 电网建设 · CIP"
     }
   ]
 }

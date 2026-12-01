@@ -7,7 +7,7 @@
     "adapter": "Wind Power 专栏 + RSS + 站内搜索",
     "status": "success",
     "found_count": 12,
-    "checked_at": "2026-11-30T08:32:57+00:00",
+    "checked_at": "2026-12-01T16:19:30+00:00",
     "error": "",
     "attempts": [
       {
@@ -45,7 +45,7 @@
     "adapter": "Wind Power 专栏 + 链接纠正",
     "status": "success",
     "found_count": 12,
-    "checked_at": "2026-11-30T08:33:08+00:00",
+    "checked_at": "2026-12-01T16:19:41+00:00",
     "error": "",
     "attempts": [
       {
@@ -64,8 +64,8 @@
     "role": "政策/项目/规划",
     "adapter": "News 列表 + 详情页核验 + 标题过滤",
     "status": "success",
-    "found_count": 3,
-    "checked_at": "2026-11-30T08:33:27+00:00",
+    "found_count": 2,
+    "checked_at": "2026-12-01T16:19:58+00:00",
     "error": "",
     "attempts": [
       {
@@ -85,7 +85,7 @@
     "adapter": "All News + Chromium 强制渲染 + 详情页风电过滤",
     "status": "no_news",
     "found_count": 0,
-    "checked_at": "2026-11-30T08:34:45+00:00",
+    "checked_at": "2026-12-01T16:21:13+00:00",
     "error": "",
     "attempts": [
       {
@@ -118,7 +118,7 @@
     "adapter": "News + RSS + 站内搜索",
     "status": "no_news",
     "found_count": 0,
-    "checked_at": "2026-11-30T08:34:48+00:00",
+    "checked_at": "2026-12-01T16:21:27+00:00",
     "error": "",
     "attempts": [
       {
@@ -128,22 +128,22 @@
         "candidates": 0
       },
       {
-        "strategy": "entry",
+        "strategy": "entry:requests",
         "url": "https://powerphilippines.com/category/news/",
-        "ok": false,
-        "error": "RetryError: HTTPSConnectionPool(host='powerphilippines.com', port=443): Max retries exceeded with url: /category/news/ (Caused by ResponseError('too many 503 error responses'))"
+        "ok": true,
+        "candidates": 0
       },
       {
-        "strategy": "search",
+        "strategy": "search:requests",
         "url": "https://powerphilippines.com/?s=wind",
-        "ok": false,
-        "error": "RetryError: HTTPSConnectionPool(host='powerphilippines.com', port=443): Max retries exceeded with url: /?s=wind (Caused by ResponseError('too many 503 error responses'))"
+        "ok": true,
+        "candidates": 0
       },
       {
-        "strategy": "search",
+        "strategy": "search:requests",
         "url": "https://powerphilippines.com/?s=offshore+wind",
-        "ok": false,
-        "error": "RetryError: HTTPSConnectionPool(host='powerphilippines.com', port=443): Max retries exceeded with url: /?s=offshore+wind (Caused by ResponseError('too many 503 error responses'))"
+        "ok": true,
+        "candidates": 0
       }
     ],
     "strategic_kept_total": 0
@@ -156,7 +156,7 @@
     "adapter": "可再生能源栏目 + 越南语关键词 + 单层文章链接识别",
     "status": "success",
     "found_count": 7,
-    "checked_at": "2026-11-30T08:35:09+00:00",
+    "checked_at": "2026-12-01T16:21:44+00:00",
     "error": "",
     "attempts": [
       {
@@ -176,27 +176,26 @@
     "adapter": "MME Notícias + 葡语站内搜索 + 浏览器兜底",
     "status": "no_news",
     "found_count": 0,
-    "checked_at": "2026-11-30T08:36:32+00:00",
+    "checked_at": "2026-12-01T16:22:09+00:00",
     "error": "",
     "attempts": [
       {
-        "strategy": "entry",
+        "strategy": "entry:requests",
         "url": "https://www.gov.br/mme/pt-br/assuntos/noticias",
-        "ok": false,
-        "error": "RuntimeError: requests=HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /mme/pt-br/assuntos/noticias (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))); browser=Page.goto: net::ERR_CONNECTION_RESET at https://www.gov.br/mme/pt-br/assuntos/noticias\nCall log:\n  - navigating to \"https://www.gov.br/mme/pt-br/assuntos/noticias\", waiting until \"domcontentloaded\"\n"
-      },
-      {
-        "strategy": "search",
-        "url": "https://www.gov.br/mme/pt-br/@@search?SearchableText=energia+eolica",
-        "ok": false,
-        "error": "RuntimeError: requests=HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /mme/pt-br/@@search?SearchableText=energia+eolica (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))); browser=Page.goto: net::ERR_CONNECTION_RESET at https://www.gov.br/mme/pt-br/@@search?SearchableText=energia+eolica\nCall log:\n  - navigating to \"https://www.gov.br/mme/pt-br/@@search?SearchableText=energia+eolica\", waiting until \"domcontentloaded\"\n"
-      },
-      {
-        "strategy": "budget",
-        "url": "",
         "ok": true,
-        "candidates": 0,
-        "note": "单站达到时间上限，已停止继续深挖。"
+        "candidates": 20
+      },
+      {
+        "strategy": "search:requests",
+        "url": "https://www.gov.br/mme/pt-br/@@search?SearchableText=energia+eolica",
+        "ok": true,
+        "candidates": 1
+      },
+      {
+        "strategy": "search:requests",
+        "url": "https://www.gov.br/mme/pt-br/@@search?SearchableText=eolica",
+        "ok": true,
+        "candidates": 1
       }
     ],
     "strategic_kept_total": 1
@@ -207,9 +206,9 @@
     "name": "Daily News Egypt",
     "role": "政策/项目/市场",
     "adapter": "首页 + RSS + 站内搜索",
-    "status": "no_news",
-    "found_count": 0,
-    "checked_at": "2026-11-30T08:37:48+00:00",
+    "status": "success",
+    "found_count": 1,
+    "checked_at": "2026-12-01T16:22:48+00:00",
     "error": "",
     "attempts": [
       {
@@ -219,10 +218,10 @@
         "candidates": 0
       },
       {
-        "strategy": "entry",
+        "strategy": "entry:requests",
         "url": "https://www.dailynewsegypt.com/",
-        "ok": false,
-        "error": "ConnectionError: HTTPSConnectionPool(host='www.dailynewsegypt.com', port=443): Max retries exceeded with url: / (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.dailynewsegypt.com', port=443): Read timed out. (read timeout=15)\"))"
+        "ok": true,
+        "candidates": 20
       },
       {
         "strategy": "search:requests",
@@ -231,17 +230,10 @@
         "candidates": 20
       },
       {
-        "strategy": "search",
+        "strategy": "search:requests",
         "url": "https://www.dailynewsegypt.com/?s=wind+energy",
-        "ok": false,
-        "error": "ConnectionError: HTTPSConnectionPool(host='www.dailynewsegypt.com', port=443): Max retries exceeded with url: /?s=wind+energy (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.dailynewsegypt.com', port=443): Read timed out. (read timeout=15)\"))"
-      },
-      {
-        "strategy": "budget",
-        "url": "",
         "ok": true,
-        "candidates": 0,
-        "note": "单站达到时间上限，已停止继续深挖。"
+        "candidates": 20
       }
     ],
     "strategic_kept_total": 3
@@ -254,7 +246,7 @@
     "adapter": "News + RSS + 站内搜索",
     "status": "success",
     "found_count": 12,
-    "checked_at": "2026-11-30T08:38:00+00:00",
+    "checked_at": "2026-12-01T16:22:59+00:00",
     "error": "",
     "attempts": [
       {
@@ -276,10 +268,10 @@
         "candidates": 14
       },
       {
-        "strategy": "search",
+        "strategy": "search:requests",
         "url": "https://windinsider.com/?s=offshore",
-        "ok": false,
-        "error": "RetryError: HTTPSConnectionPool(host='windinsider.com', port=443): Max retries exceeded with url: /?s=offshore (Caused by ResponseError('too many 429 error responses'))"
+        "ok": true,
+        "candidates": 15
       }
     ],
     "strategic_kept_total": 15
@@ -292,7 +284,7 @@
     "adapter": "Media & News 列表 + 日期提示 + 详情页兜底",
     "status": "success",
     "found_count": 12,
-    "checked_at": "2026-11-30T08:38:09+00:00",
+    "checked_at": "2026-12-01T16:23:09+00:00",
     "error": "",
     "attempts": [
       {
@@ -312,7 +304,7 @@
     "adapter": "News + Chromium 动态渲染 + 宽入口详情核验",
     "status": "no_news",
     "found_count": 0,
-    "checked_at": "2026-11-30T08:38:31+00:00",
+    "checked_at": "2026-12-01T16:23:31+00:00",
     "error": "",
     "attempts": [
       {
@@ -338,7 +330,7 @@
     "adapter": "Wind 专栏",
     "status": "success",
     "found_count": 12,
-    "checked_at": "2026-11-30T08:38:43+00:00",
+    "checked_at": "2026-12-01T16:23:44+00:00",
     "error": "",
     "attempts": [
       {
@@ -358,7 +350,7 @@
     "adapter": "NEWS + Comunicati Stampa + 意大利语搜索",
     "status": "success",
     "found_count": 6,
-    "checked_at": "2026-11-30T08:39:08+00:00",
+    "checked_at": "2026-12-01T16:24:09+00:00",
     "error": "",
     "attempts": [
       {
@@ -402,7 +394,7 @@
     "adapter": "Latest + 首页 + 浏览器兜底（不绕过付费墙）",
     "status": "success",
     "found_count": 7,
-    "checked_at": "2026-11-30T08:40:28+00:00",
+    "checked_at": "2026-12-01T16:25:30+00:00",
     "error": "",
     "attempts": [
       {
@@ -425,7 +417,7 @@
         "note": "单站达到时间上限，已停止继续深挖。"
       }
     ],
-    "strategic_kept_total": 150
+    "strategic_kept_total": 155
   },
   {
     "id": "windeurope",
@@ -435,7 +427,7 @@
     "adapter": "News 专页 + 详情页",
     "status": "success",
     "found_count": 9,
-    "checked_at": "2026-11-30T08:40:44+00:00",
+    "checked_at": "2026-12-01T16:25:45+00:00",
     "error": "",
     "attempts": [
       {
@@ -453,38 +445,20 @@
     "name": "Renewables Now",
     "role": "全球风电新闻",
     "adapter": "月度归档 → 日期归档 → 风电文章（403 时使用列表信息）",
-    "status": "no_news",
-    "found_count": 0,
-    "checked_at": "2026-11-30T08:42:01+00:00",
+    "status": "success",
+    "found_count": 5,
+    "checked_at": "2026-12-01T16:27:01+00:00",
     "error": "",
     "attempts": [
       {
         "strategy": "archive-month:requests",
-        "url": "https://renewablesnow.com/sitemaps/2026/november/",
+        "url": "https://renewablesnow.com/sitemaps/2026/december/",
         "ok": true,
-        "candidates": 4
+        "candidates": 1
       },
       {
         "strategy": "archive-day:requests",
-        "url": "https://renewablesnow.com/sitemaps/2026/november/30/",
-        "ok": true,
-        "candidates": 10
-      },
-      {
-        "strategy": "archive-day:requests",
-        "url": "https://renewablesnow.com/sitemaps/2026/november/27/",
-        "ok": true,
-        "candidates": 20
-      },
-      {
-        "strategy": "archive-day:requests",
-        "url": "https://renewablesnow.com/sitemaps/2026/november/26/",
-        "ok": true,
-        "candidates": 20
-      },
-      {
-        "strategy": "archive-day:requests",
-        "url": "https://renewablesnow.com/sitemaps/2026/november/25/",
+        "url": "https://renewablesnow.com/sitemaps/2026/december/1/",
         "ok": true,
         "candidates": 20
       },
@@ -492,10 +466,10 @@
         "strategy": "budget",
         "url": "",
         "ok": true,
-        "candidates": 0,
+        "candidates": 5,
         "note": "单站达到时间上限，已停止继续深挖。"
       }
     ],
-    "strategic_kept_total": 168
+    "strategic_kept_total": 171
   }
 ]

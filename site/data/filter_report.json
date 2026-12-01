@@ -1,22 +1,52 @@
 {
-  "generated_at": "2026-11-30T08:42:18+00:00",
-  "before": 499,
-  "kept": 437,
-  "filtered_out": 62,
+  "generated_at": "2026-12-01T16:27:19+00:00",
+  "before": 508,
+  "kept": 445,
+  "filtered_out": 63,
   "tag_counts": {
-    "竞对资讯": 372,
+    "竞对资讯": 378,
+    "招标采购": 107,
     "电网建设": 33,
-    "招标采购": 103,
     "市场机制": 18,
     "审批政策": 51,
     "宏观政策": 4
   },
   "rejected_examples": [
     {
-      "title": "Pioneering new offshore wind foundation technology set for trial run",
+      "title": "Shell closes European onshore renewables sale to TotalEnergies",
+      "source_name": "Renewables Now",
+      "published_at": "2026-12-01",
+      "url": "https://renewablesnow.com/news/shell-closes-european-onshore-renewables-sale-to-totalenergies-1305936/",
+      "reasons": [
+        "无六类监测标签",
+        "标题明确风电"
+      ]
+    },
+    {
+      "title": "RWE, TotalEnergies combine sites into 5-GW German offshore wind hub",
+      "source_name": "Renewables Now",
+      "published_at": "2026-12-01",
+      "url": "https://renewablesnow.com/news/rwe-totalenergies-combine-sites-into-5-gw-german-offshore-wind-hub-1305904/",
+      "reasons": [
+        "无六类监测标签",
+        "标题明确风电"
+      ]
+    },
+    {
+      "title": "'We're not here to prop up poor projects': wind, risk and blended finance",
       "source_name": "Recharge",
-      "published_at": "2026-11-27",
-      "url": "https://www.rechargenews.com/technology/pioneering-new-offshore-wind-foundation-technology-set-for-trial-run/2-1-2080349",
+      "published_at": "2026-11-30",
+      "url": "https://www.rechargenews.com/finance/were-not-here-to-prop-up-poor-projects-wind-risk-and-blended-finance/2-1-2081075",
+      "reasons": [
+        "无六类监测标签",
+        "标题明确风电"
+      ]
+    },
+    {
+      "title": "20.11.2026 Dubai to test wind turbines to power traffic lights and street lamps",
+      "source_name": "QazaqGreen",
+      "published_at": "2026-11-30",
+      "url": "https://qazaqgreen.com/en/news/world/4025/",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -29,26 +59,6 @@
       "url": "https://windeurope.org/news/cbam-complex-products-need-full-impact-assessment/",
       "reasons": [
         "风电相关性不足"
-      ]
-    },
-    {
-      "title": "China puts brake on batteries: industrial strategy or wind’s mistakes repeated?",
-      "source_name": "Recharge",
-      "published_at": "2026-11-26",
-      "url": "https://www.rechargenews.com/analysis/china-puts-brake-on-batteries-industrial-strategy-or-wind-s-mistakes-repeated-/2-1-2064276",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
-    {
-      "title": "20.11.2026 Dubai to test wind turbines to power traffic lights and street lamps",
-      "source_name": "QazaqGreen",
-      "published_at": "2026-11-25",
-      "url": "https://qazaqgreen.com/en/news/world/4025/",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
       ]
     },
     {
@@ -83,7 +93,7 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-25",
-      "url": "https://renewablewatch.in/2026/10/09/aerem-addressing-financing-challenges-in-distributed-solar/",
+      "url": "https://renewablewatch.in/2026/07/23/truere-oriana-power-strengthening-its-bess-portfolio/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -92,7 +102,7 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-25",
-      "url": "https://renewablewatch.in/2026/07/23/truere-oriana-power-strengthening-its-bess-portfolio/",
+      "url": "https://renewablewatch.in/2026/10/09/aerem-addressing-financing-challenges-in-distributed-solar/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -165,16 +175,6 @@
       ]
     },
     {
-      "title": "Kazakhstan Takes Another Step Toward Local Wind Energy Manufacturing",
-      "source_name": "ASEAN Wind Energy Expo",
-      "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=390",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
-    {
       "title": "New Chapter – International Promotion of ASEE 2027–Australia",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
@@ -194,20 +194,20 @@
       ]
     },
     {
-      "title": "Offshore Wind Spotlight | Formosa 4, Taiwan",
+      "title": "Kazakhstan Takes Another Step Toward Local Wind Energy Manufacturing",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=395",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=390",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
       ]
     },
     {
-      "title": "From Guangzhou to Bangkok: Bringing the Global Wind Industry to Southeast Asia",
+      "title": "Offshore Wind Spotlight | Formosa 4, Taiwan",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=402",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=395",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -224,6 +224,16 @@
       ]
     },
     {
+      "title": "From Guangzhou to Bangkok: Bringing the Global Wind Industry to Southeast Asia",
+      "source_name": "ASEAN Wind Energy Expo",
+      "published_at": "2026-11-16",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=402",
+      "reasons": [
+        "无六类监测标签",
+        "标题明确风电"
+      ]
+    },
+    {
       "title": "Vietnam–Norway Cooperation Opens New Opportunities for the Offshore Wind Industry",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
@@ -234,20 +244,20 @@
       ]
     },
     {
-      "title": "Vietnam's Wind Energy Sector Gains Momentum: Kinh Bac Breaks Ground on a US$301 Million Wind Project!",
+      "title": "Philippines Takes Another Step Forward in Wind Energy Development!",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=429",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=428",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
       ]
     },
     {
-      "title": "Philippines Takes Another Step Forward in Wind Energy Development!",
+      "title": "Vietnam's Wind Energy Sector Gains Momentum: Kinh Bac Breaks Ground on a US$301 Million Wind Project!",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=428",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=429",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -415,6 +425,15 @@
       ]
     },
     {
+      "title": "Anadolu Agency",
+      "source_name": "Anadolu Agency Energy – Wind",
+      "published_at": "2026-10-14",
+      "url": "https://www.aa.com.tr/en/energy/electricity",
+      "reasons": [
+        "风电相关性不足"
+      ]
+    },
+    {
       "title": "Türkiye's wind power capacity could save $4B each year on natural gas imports",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-10-14",
@@ -422,15 +441,6 @@
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
-      ]
-    },
-    {
-      "title": "Anadolu Agency",
-      "source_name": "Anadolu Agency Energy – Wind",
-      "published_at": "2026-10-14",
-      "url": "https://www.aa.com.tr/en/energy/electricity",
-      "reasons": [
-        "风电相关性不足"
       ]
     },
     {
