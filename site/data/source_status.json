@@ -7,7 +7,7 @@
     "adapter": "Wind Power 专栏 + RSS + 站内搜索",
     "status": "success",
     "found_count": 12,
-    "checked_at": "2026-12-02T21:48:52+00:00",
+    "checked_at": "2026-12-04T01:18:07+00:00",
     "error": "",
     "attempts": [
       {
@@ -45,7 +45,7 @@
     "adapter": "Wind Power 专栏 + 链接纠正",
     "status": "success",
     "found_count": 12,
-    "checked_at": "2026-12-02T21:49:06+00:00",
+    "checked_at": "2026-12-04T01:18:18+00:00",
     "error": "",
     "attempts": [
       {
@@ -65,7 +65,7 @@
     "adapter": "News 列表 + 详情页核验 + 标题过滤",
     "status": "success",
     "found_count": 3,
-    "checked_at": "2026-12-02T21:49:23+00:00",
+    "checked_at": "2026-12-04T01:18:35+00:00",
     "error": "",
     "attempts": [
       {
@@ -83,9 +83,9 @@
     "name": "乌兹别克斯坦能源部",
     "role": "政府政策/项目",
     "adapter": "All News + Chromium 强制渲染 + 详情页风电过滤",
-    "status": "no_news",
-    "found_count": 0,
-    "checked_at": "2026-12-02T21:50:38+00:00",
+    "status": "success",
+    "found_count": 1,
+    "checked_at": "2026-12-04T01:19:45+00:00",
     "error": "",
     "attempts": [
       {
@@ -104,11 +104,11 @@
         "strategy": "budget",
         "url": "",
         "ok": true,
-        "candidates": 0,
+        "candidates": 1,
         "note": "单站达到时间上限，已停止继续深挖。"
       }
     ],
-    "strategic_kept_total": 1
+    "strategic_kept_total": 2
   },
   {
     "id": "power_philippines",
@@ -118,7 +118,7 @@
     "adapter": "News + RSS + 站内搜索",
     "status": "no_news",
     "found_count": 0,
-    "checked_at": "2026-12-02T21:50:43+00:00",
+    "checked_at": "2026-12-04T01:20:12+00:00",
     "error": "",
     "attempts": [
       {
@@ -156,7 +156,7 @@
     "adapter": "可再生能源栏目 + 越南语关键词 + 单层文章链接识别",
     "status": "success",
     "found_count": 7,
-    "checked_at": "2026-12-02T21:51:02+00:00",
+    "checked_at": "2026-12-04T01:20:34+00:00",
     "error": "",
     "attempts": [
       {
@@ -176,7 +176,7 @@
     "adapter": "MME Notícias + 葡语站内搜索 + 浏览器兜底",
     "status": "no_news",
     "found_count": 0,
-    "checked_at": "2026-12-02T21:51:39+00:00",
+    "checked_at": "2026-12-04T01:20:55+00:00",
     "error": "",
     "attempts": [
       {
@@ -208,7 +208,7 @@
     "adapter": "首页 + RSS + 站内搜索",
     "status": "success",
     "found_count": 1,
-    "checked_at": "2026-12-02T21:52:19+00:00",
+    "checked_at": "2026-12-04T01:21:32+00:00",
     "error": "",
     "attempts": [
       {
@@ -246,7 +246,7 @@
     "adapter": "News + RSS + 站内搜索",
     "status": "success",
     "found_count": 12,
-    "checked_at": "2026-12-02T21:52:30+00:00",
+    "checked_at": "2026-12-04T01:21:44+00:00",
     "error": "",
     "attempts": [
       {
@@ -268,10 +268,10 @@
         "candidates": 14
       },
       {
-        "strategy": "search:requests",
+        "strategy": "search",
         "url": "https://windinsider.com/?s=offshore",
-        "ok": true,
-        "candidates": 15
+        "ok": false,
+        "error": "RetryError: HTTPSConnectionPool(host='windinsider.com', port=443): Max retries exceeded with url: /?s=offshore (Caused by ResponseError('too many 429 error responses'))"
       }
     ],
     "strategic_kept_total": 15
@@ -284,7 +284,7 @@
     "adapter": "Media & News 列表 + 日期提示 + 详情页兜底",
     "status": "success",
     "found_count": 12,
-    "checked_at": "2026-12-02T21:52:40+00:00",
+    "checked_at": "2026-12-04T01:21:54+00:00",
     "error": "",
     "attempts": [
       {
@@ -304,7 +304,7 @@
     "adapter": "News + Chromium 动态渲染 + 宽入口详情核验",
     "status": "no_news",
     "found_count": 0,
-    "checked_at": "2026-12-02T21:53:04+00:00",
+    "checked_at": "2026-12-04T01:22:16+00:00",
     "error": "",
     "attempts": [
       {
@@ -330,7 +330,7 @@
     "adapter": "Wind 专栏",
     "status": "success",
     "found_count": 12,
-    "checked_at": "2026-12-02T21:53:18+00:00",
+    "checked_at": "2026-12-04T01:22:29+00:00",
     "error": "",
     "attempts": [
       {
@@ -350,7 +350,7 @@
     "adapter": "NEWS + Comunicati Stampa + 意大利语搜索",
     "status": "success",
     "found_count": 5,
-    "checked_at": "2026-12-02T21:53:43+00:00",
+    "checked_at": "2026-12-04T01:22:54+00:00",
     "error": "",
     "attempts": [
       {
@@ -393,8 +393,8 @@
     "role": "全球风电专业媒体",
     "adapter": "Latest + 首页 + 浏览器兜底（不绕过付费墙）",
     "status": "success",
-    "found_count": 6,
-    "checked_at": "2026-12-02T21:54:55+00:00",
+    "found_count": 11,
+    "checked_at": "2026-12-04T01:24:10+00:00",
     "error": "",
     "attempts": [
       {
@@ -407,17 +407,17 @@
         "strategy": "entry:requests",
         "url": "https://www.rechargenews.com/",
         "ok": true,
-        "candidates": 17
+        "candidates": 16
       },
       {
         "strategy": "budget",
         "url": "",
         "ok": true,
-        "candidates": 6,
+        "candidates": 11,
         "note": "单站达到时间上限，已停止继续深挖。"
       }
     ],
-    "strategic_kept_total": 159
+    "strategic_kept_total": 165
   },
   {
     "id": "windeurope",
@@ -427,7 +427,7 @@
     "adapter": "News 专页 + 详情页",
     "status": "success",
     "found_count": 9,
-    "checked_at": "2026-12-02T21:55:11+00:00",
+    "checked_at": "2026-12-04T01:24:26+00:00",
     "error": "",
     "attempts": [
       {
@@ -446,15 +446,21 @@
     "role": "全球风电新闻",
     "adapter": "月度归档 → 日期归档 → 风电文章（403 时使用列表信息）",
     "status": "success",
-    "found_count": 4,
-    "checked_at": "2026-12-02T21:56:27+00:00",
+    "found_count": 5,
+    "checked_at": "2026-12-04T01:25:43+00:00",
     "error": "",
     "attempts": [
       {
         "strategy": "archive-month:requests",
         "url": "https://renewablesnow.com/sitemaps/2026/december/",
         "ok": true,
-        "candidates": 2
+        "candidates": 3
+      },
+      {
+        "strategy": "archive-day:requests",
+        "url": "https://renewablesnow.com/sitemaps/2026/december/3/",
+        "ok": true,
+        "candidates": 20
       },
       {
         "strategy": "archive-day:requests",
@@ -472,10 +478,10 @@
         "strategy": "budget",
         "url": "",
         "ok": true,
-        "candidates": 4,
+        "candidates": 5,
         "note": "单站达到时间上限，已停止继续深挖。"
       }
     ],
-    "strategic_kept_total": 174
+    "strategic_kept_total": 178
   }
 ]

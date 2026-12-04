@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T21:56:47+00:00",
+  "generated_at": "2026-12-04T01:26:13+00:00",
   "period": {
     "days": 7,
-    "start": "2026-11-26",
-    "end": "2026-12-02"
+    "start": "2026-11-28",
+    "end": "2026-12-04"
   },
   "selection_note": "仅从六类战略监测新闻中自动精选：政策与机制优先，其次为重大招标、竞对项目、电网与审批节点。",
   "count": 8,
@@ -16,35 +16,14 @@
     "审批政策"
   ],
   "tag_counts": {
-    "竞对资讯": 6,
-    "招标采购": 4,
-    "市场机制": 1,
+    "竞对资讯": 5,
+    "招标采购": 3,
+    "市场机制": 0,
     "电网建设": 2,
-    "宏观政策": 0,
+    "宏观政策": 1,
     "审批政策": 1
   },
   "items": [
-    {
-      "country": "全球",
-      "source_name": "Recharge",
-      "title": "Dutch launch offshore wind tender: 'Important test for support level projects currently require'",
-      "translated_title": "荷兰发射岸外风力招标:\"目前需要支持级项目的重大测试\".",
-      "published_at": "2026-11-26",
-      "url": "https://www.rechargenews.com/auctions/dutch-launch-offshore-wind-tender-important-test-for-support-level-projects-currently-require/2-1-2079600",
-      "tags": [
-        "招标采购",
-        "市场机制"
-      ],
-      "competitors": [],
-      "monitor_reason": "招标/采购节点 · 政策正文涉及市场机制 · 标题明确风电",
-      "signals": [
-        "招标采购",
-        "市场机制",
-        "招标/采购节点"
-      ],
-      "rank": 1,
-      "importance_reason": "招标采购 · 市场机制 · 招标/采购节点"
-    },
     {
       "country": "全球",
       "source_name": "Renewables Now",
@@ -65,8 +44,30 @@
         "竞对资讯",
         "招标采购"
       ],
-      "rank": 2,
+      "rank": 1,
       "importance_reason": "2.5 GW · 竞对资讯 · 招标采购"
+    },
+    {
+      "country": "全球",
+      "source_name": "Renewables Now",
+      "title": "Japan’s floating wind strategy and what they need from the UK",
+      "translated_title": "日本的漂浮风力策略以及他们需要的英国",
+      "published_at": "2026-12-03",
+      "url": "https://renewablesnow.com/news/japans-floating-wind-strategy-and-what-they-need-from-the-uk-1306065/",
+      "tags": [
+        "宏观政策"
+      ],
+      "competitors": [
+        "ReNew"
+      ],
+      "monitor_reason": "宏观/产业政策 · 标题明确风电",
+      "signals": [
+        "宏观政策",
+        "ReNew",
+        "宏观/产业政策"
+      ],
+      "rank": 2,
+      "importance_reason": "宏观政策 · ReNew · 宏观/产业政策"
     },
     {
       "country": "全球",
@@ -97,7 +98,7 @@
     {
       "country": "哈萨克斯坦",
       "source_name": "QazaqGreen",
-      "title": "Construction is underway on a 500 MW wind farm on Egypt's Red Sea coast",
+      "title": "24.11.2026 Construction is underway on a 500 MW wind farm on Egypt's Red Sea coast",
       "translated_title": "24.11.2026 埃及红海沿岸500兆瓦风力场正在建造中",
       "published_at": "2026-12-02",
       "url": "https://qazaqgreen.com/en/news/world/4029/",
@@ -139,9 +140,32 @@
       "importance_reason": "5 GW · 竞对资讯 · RWE"
     },
     {
+      "country": "全球",
+      "source_name": "Recharge",
+      "title": "Vattenfall and CIP greenlight gigascale North Sea wind farm on merchant basis",
+      "translated_title": "Vattenfall和CIP 北海风力发电场",
+      "published_at": "2026-12-03",
+      "url": "https://www.rechargenews.com/offshore-wind/vattenfall-and-cip-greenlight-gigascale-north-sea-wind-farm-on-merchant-basis/2-1-2083549",
+      "tags": [
+        "竞对资讯"
+      ],
+      "competitors": [
+        "CIP",
+        "Vattenfall"
+      ],
+      "monitor_reason": "竞对项目动态 · GW级项目 · 标题明确风电",
+      "signals": [
+        "1 GW",
+        "竞对资讯",
+        "CIP"
+      ],
+      "rank": 6,
+      "importance_reason": "1 GW · 竞对资讯 · CIP"
+    },
+    {
       "country": "哈萨克斯坦",
       "source_name": "QazaqGreen",
-      "title": "02.12.2026 Mirny wind farm and oil refining: Kazakh Energy Minister discusses projects with French Ambassador",
+      "title": "Mirny wind farm and oil refining: Kazakh Energy Minister discusses projects with French Ambassador",
       "translated_title": "2026年12月2日,纽约 米尔尼风电场和炼油:哈萨克能源部长与法国大使讨论项目.",
       "published_at": "2026-12-02",
       "url": "https://qazaqgreen.com/en/news/kazakhstan/4033/",
@@ -157,55 +181,28 @@
         "竞对资讯",
         "TotalEnergies"
       ],
-      "rank": 6,
+      "rank": 7,
       "importance_reason": "1 GW · 竞对资讯 · TotalEnergies"
     },
     {
-      "country": "全球",
-      "source_name": "Renewables Now",
-      "title": "CIP awards onshore substation contract for Fengmiao II off Taiwan",
-      "translated_title": "CIP公司在台湾外方的 \" 凤毛麟角 \" 二号分站合同",
-      "published_at": "2026-11-27",
-      "url": "https://renewablesnow.com/news/cip-awards-onshore-substation-contract-for-fengmiao-ii-off-taiwan-1305804/",
+      "country": "乌兹别克斯坦",
+      "source_name": "乌兹别克斯坦能源部",
+      "title": "First phase of the 500 MW wind power plant in Samarkand connected to Uzbekistan’s unified power grid",
+      "translated_title": "撒马尔罕500兆瓦风力发电厂与乌兹别克斯坦统一电网连接的第一阶段",
+      "published_at": "2026-12-02",
+      "url": "https://gov.uz/en/minenergy/news/view/255785",
       "tags": [
-        "竞对资讯",
         "电网建设"
       ],
-      "competitors": [
-        "CIP",
-        "ReNew"
-      ],
-      "monitor_reason": "电网/送出建设 · 竞对项目动态 · 标题明确风电",
-      "signals": [
-        "竞对资讯",
-        "电网建设",
-        "CIP"
-      ],
-      "rank": 7,
-      "importance_reason": "竞对资讯 · 电网建设 · CIP"
-    },
-    {
-      "country": "全球",
-      "source_name": "Renewables Now",
-      "title": "Ocean Winds installs all turbines at 500-MW French offshore wind farm",
-      "translated_title": "海洋风在500兆瓦的法国近海风能场安装所有风机",
-      "published_at": "2026-11-27",
-      "url": "https://renewablesnow.com/news/ocean-winds-installs-all-turbines-at-500-mw-french-offshore-wind-farm-1305782/",
-      "tags": [
-        "竞对资讯"
-      ],
-      "competitors": [
-        "ReNew",
-        "Ocean Winds"
-      ],
-      "monitor_reason": "竞对项目动态 · 500MW+项目 · 标题明确风电",
+      "competitors": [],
+      "monitor_reason": "电网/送出建设 · 500MW+项目 · 标题明确风电",
       "signals": [
         "500 MW",
-        "竞对资讯",
-        "ReNew"
+        "电网建设",
+        "电网/送出建设"
       ],
       "rank": 8,
-      "importance_reason": "500 MW · 竞对资讯 · ReNew"
+      "importance_reason": "500 MW · 电网建设 · 电网/送出建设"
     }
   ]
 }
