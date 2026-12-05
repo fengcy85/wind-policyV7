@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T01:26:13+00:00",
+  "generated_at": "2026-12-05T08:04:00+00:00",
   "period": {
     "days": 7,
-    "start": "2026-11-28",
-    "end": "2026-12-04"
+    "start": "2026-11-29",
+    "end": "2026-12-05"
   },
   "selection_note": "仅从六类战略监测新闻中自动精选：政策与机制优先，其次为重大招标、竞对项目、电网与审批节点。",
   "count": 8,
@@ -16,10 +16,10 @@
     "审批政策"
   ],
   "tag_counts": {
-    "竞对资讯": 5,
+    "竞对资讯": 6,
     "招标采购": 3,
     "市场机制": 0,
-    "电网建设": 2,
+    "电网建设": 1,
     "宏观政策": 1,
     "审批政策": 1
   },
@@ -118,6 +118,28 @@
     },
     {
       "country": "全球",
+      "source_name": "Renewables Now",
+      "title": "EIB lends EUR 210m to back 1-GW Zeevonk I offshore wind project",
+      "translated_title": "EIB将210m欧元借给背面的1-GW Zeevonk I型近海风力项目",
+      "published_at": "2026-12-04",
+      "url": "https://renewablesnow.com/news/eib-lends-eur-210m-to-back-1-gw-zeevonk-i-offshore-wind-project-1306212/",
+      "tags": [
+        "竞对资讯"
+      ],
+      "competitors": [
+        "ReNew"
+      ],
+      "monitor_reason": "竞对项目动态 · GW级项目 · 标题明确风电",
+      "signals": [
+        "1 GW",
+        "竞对资讯",
+        "ReNew"
+      ],
+      "rank": 5,
+      "importance_reason": "1 GW · 竞对资讯 · ReNew"
+    },
+    {
+      "country": "全球",
       "source_name": "Recharge",
       "title": "RWE-TotalEnergies cluster deal offers respite but not a rescue for German offshore wind",
       "translated_title": "RWE-TotalEnergys集群交易提供缓期执行,但不能拯救德国近海风波",
@@ -136,7 +158,7 @@
         "竞对资讯",
         "RWE"
       ],
-      "rank": 5,
+      "rank": 6,
       "importance_reason": "5 GW · 竞对资讯 · RWE"
     },
     {
@@ -159,13 +181,13 @@
         "竞对资讯",
         "CIP"
       ],
-      "rank": 6,
+      "rank": 7,
       "importance_reason": "1 GW · 竞对资讯 · CIP"
     },
     {
       "country": "哈萨克斯坦",
       "source_name": "QazaqGreen",
-      "title": "Mirny wind farm and oil refining: Kazakh Energy Minister discusses projects with French Ambassador",
+      "title": "02.12.2026 Mirny wind farm and oil refining: Kazakh Energy Minister discusses projects with French Ambassador",
       "translated_title": "2026年12月2日,纽约 米尔尼风电场和炼油:哈萨克能源部长与法国大使讨论项目.",
       "published_at": "2026-12-02",
       "url": "https://qazaqgreen.com/en/news/kazakhstan/4033/",
@@ -181,28 +203,8 @@
         "竞对资讯",
         "TotalEnergies"
       ],
-      "rank": 7,
-      "importance_reason": "1 GW · 竞对资讯 · TotalEnergies"
-    },
-    {
-      "country": "乌兹别克斯坦",
-      "source_name": "乌兹别克斯坦能源部",
-      "title": "First phase of the 500 MW wind power plant in Samarkand connected to Uzbekistan’s unified power grid",
-      "translated_title": "撒马尔罕500兆瓦风力发电厂与乌兹别克斯坦统一电网连接的第一阶段",
-      "published_at": "2026-12-02",
-      "url": "https://gov.uz/en/minenergy/news/view/255785",
-      "tags": [
-        "电网建设"
-      ],
-      "competitors": [],
-      "monitor_reason": "电网/送出建设 · 500MW+项目 · 标题明确风电",
-      "signals": [
-        "500 MW",
-        "电网建设",
-        "电网/送出建设"
-      ],
       "rank": 8,
-      "importance_reason": "500 MW · 电网建设 · 电网/送出建设"
+      "importance_reason": "1 GW · 竞对资讯 · TotalEnergies"
     }
   ]
 }
