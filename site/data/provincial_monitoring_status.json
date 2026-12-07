@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:04:42.963149+00:00",
+  "generated_at": "2026-12-07T08:17:51.250710+00:00",
   "warning": "国内不强制证明整段时间覆盖；已发现政策和正常目录读取才是采集结果，媒体线索不是官方法规，仍需留意漏抓风险",
   "province_count": 31,
   "provinces": [
@@ -392,7 +392,7 @@
       "successful_source_feeds": 0,
       "domestic_date_coverage_required": false,
       "official_policy_records": 0,
-      "media_clues": 1,
+      "media_clues": 2,
       "issues": [
         {
           "name": "安徽省发改委",
@@ -637,8 +637,8 @@
         },
         {
           "name": "湖南省人民政府",
-          "status": "timeout",
-          "reason": "官方来源请求超时；有限重试后保留状态，待跨网络复核；提醒：动态分页/日期排序不完整"
+          "status": "connection_error",
+          "reason": "TLS 握手失败；待境内外执行端比对；提醒：动态分页/日期排序不完整"
         }
       ]
     },
@@ -981,12 +981,12 @@
         {
           "name": "陕西省工信厅",
           "status": "connection_error",
-          "reason": "官方来源网络不可达；待境内外执行端比对；提醒：动态分页/日期排序不完整"
+          "reason": "DNS 解析失败；待境内外执行端比对；提醒：动态分页/日期排序不完整"
         },
         {
           "name": "陕西省人民政府",
           "status": "connection_error",
-          "reason": "官方来源网络不可达；待境内外执行端比对；提醒：动态分页/日期排序不完整"
+          "reason": "DNS 解析失败；待境内外执行端比对；提醒：动态分页/日期排序不完整"
         }
       ]
     },

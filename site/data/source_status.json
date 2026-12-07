@@ -7,7 +7,7 @@
     "adapter": "Wind Power 专栏 + RSS + 站内搜索",
     "status": "success",
     "found_count": 12,
-    "checked_at": "2026-12-06T08:05:24+00:00",
+    "checked_at": "2026-12-07T08:18:34+00:00",
     "error": "",
     "attempts": [
       {
@@ -45,7 +45,7 @@
     "adapter": "Wind Power 专栏 + 链接纠正",
     "status": "success",
     "found_count": 12,
-    "checked_at": "2026-12-06T08:05:35+00:00",
+    "checked_at": "2026-12-07T08:18:44+00:00",
     "error": "",
     "attempts": [
       {
@@ -65,7 +65,7 @@
     "adapter": "News 列表 + 详情页核验 + 标题过滤",
     "status": "success",
     "found_count": 3,
-    "checked_at": "2026-12-06T08:05:52+00:00",
+    "checked_at": "2026-12-07T08:19:01+00:00",
     "error": "",
     "attempts": [
       {
@@ -85,7 +85,7 @@
     "adapter": "All News + Chromium 强制渲染 + 详情页风电过滤",
     "status": "success",
     "found_count": 1,
-    "checked_at": "2026-12-06T08:07:05+00:00",
+    "checked_at": "2026-12-07T08:20:16+00:00",
     "error": "",
     "attempts": [
       {
@@ -118,7 +118,7 @@
     "adapter": "News + RSS + 站内搜索",
     "status": "no_news",
     "found_count": 0,
-    "checked_at": "2026-12-06T08:07:08+00:00",
+    "checked_at": "2026-12-07T08:20:20+00:00",
     "error": "",
     "attempts": [
       {
@@ -156,7 +156,7 @@
     "adapter": "可再生能源栏目 + 越南语关键词 + 单层文章链接识别",
     "status": "success",
     "found_count": 7,
-    "checked_at": "2026-12-06T08:07:29+00:00",
+    "checked_at": "2026-12-07T08:20:38+00:00",
     "error": "",
     "attempts": [
       {
@@ -176,7 +176,7 @@
     "adapter": "MME Notícias + 葡语站内搜索 + 浏览器兜底",
     "status": "no_news",
     "found_count": 0,
-    "checked_at": "2026-12-06T08:08:03+00:00",
+    "checked_at": "2026-12-07T08:20:57+00:00",
     "error": "",
     "attempts": [
       {
@@ -206,9 +206,9 @@
     "name": "Daily News Egypt",
     "role": "政策/项目/市场",
     "adapter": "首页 + RSS + 站内搜索",
-    "status": "success",
-    "found_count": 1,
-    "checked_at": "2026-12-06T08:08:26+00:00",
+    "status": "no_news",
+    "found_count": 0,
+    "checked_at": "2026-12-07T08:21:19+00:00",
     "error": "",
     "attempts": [
       {
@@ -246,7 +246,7 @@
     "adapter": "News + RSS + 站内搜索",
     "status": "success",
     "found_count": 12,
-    "checked_at": "2026-12-06T08:08:38+00:00",
+    "checked_at": "2026-12-07T08:21:30+00:00",
     "error": "",
     "attempts": [
       {
@@ -284,7 +284,7 @@
     "adapter": "Media & News 列表 + 日期提示 + 详情页兜底",
     "status": "success",
     "found_count": 12,
-    "checked_at": "2026-12-06T08:08:48+00:00",
+    "checked_at": "2026-12-07T08:21:40+00:00",
     "error": "",
     "attempts": [
       {
@@ -304,7 +304,7 @@
     "adapter": "News + Chromium 动态渲染 + 宽入口详情核验",
     "status": "no_news",
     "found_count": 0,
-    "checked_at": "2026-12-06T08:09:10+00:00",
+    "checked_at": "2026-12-07T08:22:02+00:00",
     "error": "",
     "attempts": [
       {
@@ -330,7 +330,7 @@
     "adapter": "Wind 专栏",
     "status": "success",
     "found_count": 12,
-    "checked_at": "2026-12-06T08:09:22+00:00",
+    "checked_at": "2026-12-07T08:22:15+00:00",
     "error": "",
     "attempts": [
       {
@@ -350,7 +350,7 @@
     "adapter": "NEWS + Comunicati Stampa + 意大利语搜索",
     "status": "success",
     "found_count": 5,
-    "checked_at": "2026-12-06T08:09:46+00:00",
+    "checked_at": "2026-12-07T08:22:38+00:00",
     "error": "",
     "attempts": [
       {
@@ -393,8 +393,8 @@
     "role": "全球风电专业媒体",
     "adapter": "Latest + 首页 + 浏览器兜底（不绕过付费墙）",
     "status": "success",
-    "found_count": 11,
-    "checked_at": "2026-12-06T08:10:58+00:00",
+    "found_count": 12,
+    "checked_at": "2026-12-07T08:23:53+00:00",
     "error": "",
     "attempts": [
       {
@@ -413,11 +413,11 @@
         "strategy": "budget",
         "url": "",
         "ok": true,
-        "candidates": 11,
+        "candidates": 12,
         "note": "单站达到时间上限，已停止继续深挖。"
       }
     ],
-    "strategic_kept_total": 165
+    "strategic_kept_total": 167
   },
   {
     "id": "windeurope",
@@ -427,7 +427,7 @@
     "adapter": "News 专页 + 详情页",
     "status": "success",
     "found_count": 9,
-    "checked_at": "2026-12-06T08:11:13+00:00",
+    "checked_at": "2026-12-07T08:24:11+00:00",
     "error": "",
     "attempts": [
       {
@@ -446,8 +446,8 @@
     "role": "全球风电新闻",
     "adapter": "月度归档 → 日期归档 → 风电文章（403 时使用列表信息）",
     "status": "success",
-    "found_count": 7,
-    "checked_at": "2026-12-06T08:12:31+00:00",
+    "found_count": 3,
+    "checked_at": "2026-12-07T08:25:29+00:00",
     "error": "",
     "attempts": [
       {
@@ -455,6 +455,12 @@
         "url": "https://renewablesnow.com/sitemaps/2026/december/",
         "ok": true,
         "candidates": 4
+      },
+      {
+        "strategy": "archive-day:requests",
+        "url": "https://renewablesnow.com/sitemaps/2026/december/7/",
+        "ok": true,
+        "candidates": 9
       },
       {
         "strategy": "archive-day:requests",
@@ -475,16 +481,10 @@
         "candidates": 20
       },
       {
-        "strategy": "archive-day:requests",
-        "url": "https://renewablesnow.com/sitemaps/2026/december/1/",
-        "ok": true,
-        "candidates": 20
-      },
-      {
         "strategy": "budget",
         "url": "",
         "ok": true,
-        "candidates": 7,
+        "candidates": 3,
         "note": "单站达到时间上限，已停止继续深挖。"
       }
     ],
