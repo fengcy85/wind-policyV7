@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T08:25:48+00:00",
+  "generated_at": "2026-12-08T11:17:18+00:00",
   "period": {
     "days": 7,
-    "start": "2026-12-01",
-    "end": "2026-12-07"
+    "start": "2026-12-02",
+    "end": "2026-12-08"
   },
   "selection_note": "仅从六类战略监测新闻中自动精选：政策与机制优先，其次为重大招标、竞对项目、电网与审批节点。",
   "count": 8,
@@ -16,36 +16,34 @@
     "审批政策"
   ],
   "tag_counts": {
-    "竞对资讯": 6,
-    "招标采购": 3,
+    "竞对资讯": 5,
+    "招标采购": 4,
     "市场机制": 0,
-    "电网建设": 1,
+    "电网建设": 2,
     "宏观政策": 1,
     "审批政策": 1
   },
   "items": [
     {
-      "country": "全球",
-      "source_name": "Renewables Now",
-      "title": "Germany selects 2.52 GW of projects in oversubscribed onshore wind tender",
-      "translated_title": "德国选择2.52千兆瓦的超标岸风招标项目",
-      "published_at": "2026-12-01",
-      "url": "https://renewablesnow.com/news/germany-selects-2-52-gw-of-projects-in-oversubscribed-onshore-wind-tender-1305947/",
+      "country": "哈萨克斯坦",
+      "source_name": "QazaqGreen",
+      "title": "Construction is underway on a 500 MW wind farm on Egypt's Red Sea coast",
+      "translated_title": "24.11.2026 埃及红海沿岸500兆瓦风力场正在建造中",
+      "published_at": "2026-12-08",
+      "url": "https://qazaqgreen.com/en/news/world/4029/",
       "tags": [
-        "竞对资讯",
-        "招标采购"
+        "招标采购",
+        "电网建设"
       ],
-      "competitors": [
-        "ReNew"
-      ],
-      "monitor_reason": "招标/采购节点 · 竞对项目动态 · GW级项目 · 标题明确风电",
+      "competitors": [],
+      "monitor_reason": "正文含招标/采购 · 项目涉及电网/送出 · 500MW+项目 · 标题明确风电",
       "signals": [
-        "2.5 GW",
-        "竞对资讯",
-        "招标采购"
+        "500 MW",
+        "招标采购",
+        "电网建设"
       ],
       "rank": 1,
-      "importance_reason": "2.5 GW · 竞对资讯 · 招标采购"
+      "importance_reason": "500 MW · 招标采购 · 电网建设"
     },
     {
       "country": "全球",
@@ -98,45 +96,68 @@
     {
       "country": "哈萨克斯坦",
       "source_name": "QazaqGreen",
-      "title": "24.11.2026 Construction is underway on a 500 MW wind farm on Egypt's Red Sea coast",
-      "translated_title": "24.11.2026 埃及红海沿岸500兆瓦风力场正在建造中",
-      "published_at": "2026-12-07",
-      "url": "https://qazaqgreen.com/en/news/world/4029/",
+      "title": "08.12.2026 Australia's cheapest grid needs 2.6 times today's solar and wind capacity",
+      "translated_title": "2026年12月8日 澳大利亚最便宜电网 需要2.6倍今天的太阳能和风能",
+      "published_at": "2026-12-08",
+      "url": "https://qazaqgreen.com/en/news/world/4038/",
       "tags": [
-        "招标采购",
+        "竞对资讯",
         "电网建设"
       ],
-      "competitors": [],
-      "monitor_reason": "正文含招标/采购 · 项目涉及电网/送出 · 500MW+项目 · 标题明确风电",
+      "competitors": [
+        "ReNew"
+      ],
+      "monitor_reason": "项目涉及电网/送出 · 竞对项目动态 · 标题明确风电",
       "signals": [
-        "500 MW",
-        "招标采购",
-        "电网建设"
+        "竞对资讯",
+        "电网建设",
+        "ReNew"
       ],
       "rank": 4,
-      "importance_reason": "500 MW · 招标采购 · 电网建设"
+      "importance_reason": "竞对资讯 · 电网建设 · ReNew"
     },
     {
       "country": "哈萨克斯坦",
       "source_name": "QazaqGreen",
-      "title": "02.12.2026 Mirny wind farm and oil refining: Kazakh Energy Minister discusses projects with French Ambassador",
-      "translated_title": "2026年12月2日,纽约 米尔尼风电场和炼油:哈萨克能源部长与法国大使讨论项目.",
-      "published_at": "2026-12-07",
-      "url": "https://qazaqgreen.com/en/news/kazakhstan/4033/",
+      "title": "08.12.2026 Neoenergia to place batteries next to its wind and solar plants in Brazil",
+      "translated_title": "2026年12月8日,Neoenergia在巴西风能和太阳能厂旁边放置电池",
+      "published_at": "2026-12-08",
+      "url": "https://qazaqgreen.com/en/news/world/4041/",
       "tags": [
-        "竞对资讯"
+        "竞对资讯",
+        "招标采购"
       ],
       "competitors": [
-        "TotalEnergies"
+        "Iberdrola"
       ],
-      "monitor_reason": "竞对项目动态 · GW级项目 · 标题明确风电",
+      "monitor_reason": "正文含招标/采购 · 竞对项目动态 · 标题明确风电",
       "signals": [
-        "1 GW",
+        "210 MW",
         "竞对资讯",
-        "TotalEnergies"
+        "招标采购"
       ],
       "rank": 5,
-      "importance_reason": "1 GW · 竞对资讯 · TotalEnergies"
+      "importance_reason": "210 MW · 竞对资讯 · 招标采购"
+    },
+    {
+      "country": "全球",
+      "source_name": "Recharge",
+      "title": "Analysts doubt relinquished German offshore wind sites can lure developers",
+      "translated_title": "分析家怀疑放弃的德国岸外风景点会诱导开发者",
+      "published_at": "2026-12-07",
+      "url": "https://www.rechargenews.com/analysis/analysts-doubt-relinquished-german-offshore-wind-sites-can-lure-developers/2-1-2085063",
+      "tags": [
+        "招标采购"
+      ],
+      "competitors": [],
+      "monitor_reason": "正文含招标/采购 · GW级项目 · 标题明确风电",
+      "signals": [
+        "9.5 GW",
+        "招标采购",
+        "正文含招标/采购"
+      ],
+      "rank": 6,
+      "importance_reason": "9.5 GW · 招标采购 · 正文含招标/采购"
     },
     {
       "country": "全球",
@@ -157,7 +178,7 @@
         "竞对资讯",
         "ReNew"
       ],
-      "rank": 6,
+      "rank": 7,
       "importance_reason": "1 GW · 竞对资讯 · ReNew"
     },
     {
@@ -180,31 +201,8 @@
         "竞对资讯",
         "RWE"
       ],
-      "rank": 7,
-      "importance_reason": "5 GW · 竞对资讯 · RWE"
-    },
-    {
-      "country": "全球",
-      "source_name": "Recharge",
-      "title": "Vattenfall and CIP greenlight gigascale North Sea wind farm on merchant basis",
-      "translated_title": "Vattenfall和CIP 北海风力发电场",
-      "published_at": "2026-12-03",
-      "url": "https://www.rechargenews.com/offshore-wind/vattenfall-and-cip-greenlight-gigascale-north-sea-wind-farm-on-merchant-basis/2-1-2083549",
-      "tags": [
-        "竞对资讯"
-      ],
-      "competitors": [
-        "CIP",
-        "Vattenfall"
-      ],
-      "monitor_reason": "竞对项目动态 · GW级项目 · 标题明确风电",
-      "signals": [
-        "1 GW",
-        "竞对资讯",
-        "CIP"
-      ],
       "rank": 8,
-      "importance_reason": "1 GW · 竞对资讯 · CIP"
+      "importance_reason": "5 GW · 竞对资讯 · RWE"
     }
   ]
 }

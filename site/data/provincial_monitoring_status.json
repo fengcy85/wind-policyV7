@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:17:51.250710+00:00",
+  "generated_at": "2026-12-08T11:09:24.378966+00:00",
   "warning": "国内不强制证明整段时间覆盖；已发现政策和正常目录读取才是采集结果，媒体线索不是官方法规，仍需留意漏抓风险",
   "province_count": 31,
   "provinces": [
@@ -299,7 +299,7 @@
       "readable_official_catalogues": 3,
       "successful_source_feeds": 3,
       "domestic_date_coverage_required": false,
-      "official_policy_records": 2,
+      "official_policy_records": 3,
       "media_clues": 0,
       "issues": []
     },
@@ -981,12 +981,12 @@
         {
           "name": "陕西省工信厅",
           "status": "connection_error",
-          "reason": "DNS 解析失败；待境内外执行端比对；提醒：动态分页/日期排序不完整"
+          "reason": "官方来源网络不可达；待境内外执行端比对；提醒：动态分页/日期排序不完整"
         },
         {
           "name": "陕西省人民政府",
           "status": "connection_error",
-          "reason": "DNS 解析失败；待境内外执行端比对；提醒：动态分页/日期排序不完整"
+          "reason": "官方来源网络不可达；待境内外执行端比对；提醒：动态分页/日期排序不完整"
         }
       ]
     },

@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-07T08:25:48+00:00",
-  "before": 535,
-  "kept": 471,
-  "filtered_out": 64,
+  "generated_at": "2026-12-08T11:17:18+00:00",
+  "before": 539,
+  "kept": 478,
+  "filtered_out": 61,
   "tag_counts": {
-    "竞对资讯": 399,
-    "招标采购": 112,
-    "电网建设": 34,
-    "审批政策": 53,
+    "竞对资讯": 404,
+    "审批政策": 54,
+    "招标采购": 114,
+    "电网建设": 35,
     "宏观政策": 5,
     "市场机制": 18
   },
   "rejected_examples": [
     {
-      "title": "Lacour Energy seeks enviro nod for 736-MW Aussie wind-BESS park",
-      "source_name": "Renewables Now",
-      "published_at": "2026-12-07",
-      "url": "https://renewablesnow.com/news/lacour-energy-seeks-enviro-nod-for-736-mw-aussie-wind-bess-park-1306229/",
+      "title": "Chấp thuận chủ trương đầu tư, nhà đầu tư dự án Nhà máy Điện gió Tân Lập - Ea Hồ (Đắk Lắk)",
+      "source_name": "Tạp chí Năng lượng Việt Nam（越南能源杂志）",
+      "published_at": "2026-12-08",
+      "url": "https://nangluongvietnam.vn/chap-thuan-chu-truong-dau-tu-nha-dau-tu-du-an-nha-may-dien-gio-tan-lap-ea-ho-dak-lak-37016.html",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -25,7 +25,7 @@
     {
       "title": "20.11.2026 Dubai to test wind turbines to power traffic lights and street lamps",
       "source_name": "QazaqGreen",
-      "published_at": "2026-12-07",
+      "published_at": "2026-12-08",
       "url": "https://qazaqgreen.com/en/news/world/4025/",
       "reasons": [
         "无六类监测标签",
@@ -56,26 +56,6 @@
       "source_name": "Recharge",
       "published_at": "2026-12-04",
       "url": "https://www.rechargenews.com/accidents-and-casualties/major-uk-wind-farm-knocked-offline-by-equipment-failure/2-1-2084487",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
-    {
-      "title": "How geopolitics changed offshore wind for good and made nations key",
-      "source_name": "Recharge",
-      "published_at": "2026-12-03",
-      "url": "https://www.rechargenews.com/offshore-wind/how-geopolitics-changed-offshore-wind-for-good-and-made-nations-key/2-1-2083196",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
-    {
-      "title": "Green-leaning party could tilt Sweden's new government more towards wind power",
-      "source_name": "Recharge",
-      "published_at": "2026-12-03",
-      "url": "https://www.rechargenews.com/analysis/green-leaning-party-could-tilt-swedens-new-government-more-towards-wind-power/2-1-2082890",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -189,7 +169,7 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-17",
-      "url": "https://renewablewatch.in/2026/09/10/vsl-powerhive-launches-liquid-cooled-bess-for-ci-applications/",
+      "url": "https://renewablewatch.in/2026/08/24/freyr-energy-unveils-solar-inverters-with-sic-technology/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -198,7 +178,7 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-17",
-      "url": "https://renewablewatch.in/2026/08/24/freyr-energy-unveils-solar-inverters-with-sic-technology/",
+      "url": "https://renewablewatch.in/2026/09/10/vsl-powerhive-launches-liquid-cooled-bess-for-ci-applications/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -426,20 +406,10 @@
       ]
     },
     {
-      "title": "Phê duyệt điều chỉnh cập nhật phương án đấu nối dự án Nhà máy Điện gió Đông Hải 3 (vị trí V3-3)",
-      "source_name": "Tạp chí Năng lượng Việt Nam（越南能源杂志）",
-      "published_at": "2026-10-30",
-      "url": "https://nangluongvietnam.vn/phe-duyet-dieu-chinh-cap-nhat-phuong-an-dau-noi-du-an-nha-may-dien-gio-dong-hai-3-vi-tri-v3-3-36841.html",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
-    {
       "title": "Anadolu Agency",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-10-14",
-      "url": "https://www.aa.com.tr/en/energy/regulation-renewable",
+      "url": "https://www.aa.com.tr/en/energy/energy-diplomacy",
       "reasons": [
         "风电相关性不足"
       ]
@@ -448,7 +418,7 @@
       "title": "Anadolu Agency",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-10-14",
-      "url": "https://www.aa.com.tr/en/energy/energy-diplomacy",
+      "url": "https://www.aa.com.tr/en/energy/regulation-renewable",
       "reasons": [
         "风电相关性不足"
       ]
