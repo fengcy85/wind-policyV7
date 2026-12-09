@@ -1,32 +1,71 @@
 {
-  "generated_at": "2026-12-08T11:17:18+00:00",
-  "before": 539,
-  "kept": 478,
+  "generated_at": "2026-12-09T11:38:35+00:00",
+  "before": 544,
+  "kept": 483,
   "filtered_out": 61,
   "tag_counts": {
-    "竞对资讯": 404,
-    "审批政策": 54,
-    "招标采购": 114,
+    "招标采购": 117,
     "电网建设": 35,
+    "竞对资讯": 406,
+    "审批政策": 56,
     "宏观政策": 5,
     "市场机制": 18
   },
   "rejected_examples": [
     {
-      "title": "Chấp thuận chủ trương đầu tư, nhà đầu tư dự án Nhà máy Điện gió Tân Lập - Ea Hồ (Đắk Lắk)",
-      "source_name": "Tạp chí Năng lượng Việt Nam（越南能源杂志）",
-      "published_at": "2026-12-08",
-      "url": "https://nangluongvietnam.vn/chap-thuan-chu-truong-dau-tu-nha-dau-tu-du-an-nha-may-dien-gio-tan-lap-ea-ho-dak-lak-37016.html",
+      "title": "Inside the £500m plan to capture Britain's excess wind power",
+      "source_name": "Recharge",
+      "published_at": "2026-12-09",
+      "url": "https://www.rechargenews.com/interviews/inside-the-500m-plan-to-capture-britains-excess-wind-power/2-1-2081105",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
       ]
     },
     {
-      "title": "20.11.2026 Dubai to test wind turbines to power traffic lights and street lamps",
-      "source_name": "QazaqGreen",
+      "title": "Chinese turbine makers quadruple overseas installations as Europe's wind sector sounds alarm",
+      "source_name": "Recharge",
+      "published_at": "2026-12-09",
+      "url": "https://www.rechargenews.com/china/chinese-turbine-makers-quadruple-overseas-installations-as-europes-wind-sector-sounds-alarm/2-1-2086246",
+      "reasons": [
+        "无六类监测标签",
+        "标题明确风电"
+      ]
+    },
+    {
+      "title": "Trungnam Group được chấp thuận đầu tư dự án điện gió (tại Vĩnh Long) và điện mặt trời (tại Trà Vinh)",
+      "source_name": "Tạp chí Năng lượng Việt Nam（越南能源杂志）",
+      "published_at": "2026-12-09",
+      "url": "https://nangluongvietnam.vn/trungnam-group-duoc-chap-thuan-dau-tu-du-an-dien-gio-tai-vinh-long-va-dien-mat-troi-tai-tra-vinh-37025.html",
+      "reasons": [
+        "无六类监测标签",
+        "标题明确风电"
+      ]
+    },
+    {
+      "title": "Free subscription magazine",
+      "source_name": "Energetica India – Wind Power",
+      "published_at": "2026-12-09",
+      "url": "https://www.energetica-india.net/news/renewable-energy/subscriptions/printed-magazine",
+      "reasons": [
+        "正文明确涉及风电"
+      ]
+    },
+    {
+      "title": "Pentagon clears way for over 100 US wind projects to move forward",
+      "source_name": "Recharge",
       "published_at": "2026-12-08",
-      "url": "https://qazaqgreen.com/en/news/world/4025/",
+      "url": "https://www.rechargenews.com/legal/pentagon-clears-way-for-over-100-us-wind-projects-to-move-forward/2-1-2085640",
+      "reasons": [
+        "无六类监测标签",
+        "标题明确风电"
+      ]
+    },
+    {
+      "title": "Chấp thuận chủ trương đầu tư, nhà đầu tư dự án Nhà máy Điện gió Tân Lập - Ea Hồ (Đắk Lắk)",
+      "source_name": "Tạp chí Năng lượng Việt Nam（越南能源杂志）",
+      "published_at": "2026-12-08",
+      "url": "https://nangluongvietnam.vn/chap-thuan-chu-truong-dau-tu-nha-dau-tu-du-an-nha-may-dien-gio-tan-lap-ea-ho-dak-lak-37016.html",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -39,16 +78,6 @@
       "url": "https://windeurope.org/news/windeurope-regrets-the-outcome-of-negotiations-on-extending-the-eus-carbon-border-adjustment-mechanism-cbam/",
       "reasons": [
         "风电相关性不足"
-      ]
-    },
-    {
-      "title": "UK backs 'super batteries' and first pumped hydro in decades to help store wasted wind",
-      "source_name": "Recharge",
-      "published_at": "2026-12-04",
-      "url": "https://www.rechargenews.com/energy-storage/uk-backs-super-batteries-and-first-pumped-hydro-in-decades-to-help-store-wasted-wind/2-1-2084190",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
       ]
     },
     {
@@ -75,15 +104,6 @@
       "source_name": "Energetica India – Wind Power",
       "published_at": "2026-11-25",
       "url": "https://www.energetica-india.net/news/suzlon-to-set-up-1-gw-smart-blade-manufacturing-plant-in-tamil-nadu",
-      "reasons": [
-        "正文明确涉及风电"
-      ]
-    },
-    {
-      "title": "Free subscription magazine",
-      "source_name": "Energetica India – Wind Power",
-      "published_at": "2026-11-25",
-      "url": "https://www.energetica-india.net/news/renewable-energy/subscriptions/printed-magazine",
       "reasons": [
         "正文明确涉及风电"
       ]
@@ -184,6 +204,15 @@
       ]
     },
     {
+      "title": "New Chapter – International Promotion of ASEE 2027–Australia",
+      "source_name": "ASEAN Wind Energy Expo",
+      "published_at": "2026-11-16",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=426",
+      "reasons": [
+        "风电相关性不足"
+      ]
+    },
+    {
       "title": "Kazakhstan Takes Another Step Toward Local Wind Energy Manufacturing",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
@@ -191,15 +220,6 @@
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
-      ]
-    },
-    {
-      "title": "New Chapter – International Promotion of ASEE 2027–Australia",
-      "source_name": "ASEAN Wind Energy Expo",
-      "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=426",
-      "reasons": [
-        "风电相关性不足"
       ]
     },
     {
@@ -233,16 +253,6 @@
       ]
     },
     {
-      "title": "Vietnam Offshore Wind Update | Pacifico Energy Advances 1.8 GW Pipeline",
-      "source_name": "ASEAN Wind Energy Expo",
-      "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=421",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
-    {
       "title": "Vietnam–Norway Cooperation Opens New Opportunities for the Offshore Wind Industry",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
@@ -253,10 +263,10 @@
       ]
     },
     {
-      "title": "Vietnam's Wind Energy Sector Gains Momentum: Kinh Bac Breaks Ground on a US$301 Million Wind Project!",
+      "title": "Vietnam Offshore Wind Update | Pacifico Energy Advances 1.8 GW Pipeline",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=429",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=421",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -267,6 +277,16 @@
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
       "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=428",
+      "reasons": [
+        "无六类监测标签",
+        "标题明确风电"
+      ]
+    },
+    {
+      "title": "Vietnam's Wind Energy Sector Gains Momentum: Kinh Bac Breaks Ground on a US$301 Million Wind Project!",
+      "source_name": "ASEAN Wind Energy Expo",
+      "published_at": "2026-11-16",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=429",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -371,7 +391,7 @@
       "title": "Anadolu Agency",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-11-04",
-      "url": "https://www.aa.com.tr/en/energy/renewable",
+      "url": "https://www.aa.com.tr/en/energy/finance",
       "reasons": [
         "风电相关性不足"
       ]
@@ -380,19 +400,9 @@
       "title": "Anadolu Agency",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-11-04",
-      "url": "https://www.aa.com.tr/en/energy/finance",
+      "url": "https://www.aa.com.tr/en/energy/renewable",
       "reasons": [
         "风电相关性不足"
-      ]
-    },
-    {
-      "title": "TERI Estimates India's Onshore Wind Potential at 2,933.9 GW at 200 m - Asia Pacific | Energetica India Magazine",
-      "source_name": "Energetica India – Wind Power",
-      "published_at": "2026-11-03",
-      "url": "https://www.energetica-india.net/news/teri-estimates-indias-onshore-wind-potential-at-29339-gw-at-200-m",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
       ]
     },
     {
@@ -418,7 +428,7 @@
       "title": "Anadolu Agency",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-10-14",
-      "url": "https://www.aa.com.tr/en/energy/regulation-renewable",
+      "url": "https://www.aa.com.tr/en/energy/electricity",
       "reasons": [
         "风电相关性不足"
       ]
@@ -427,7 +437,7 @@
       "title": "Anadolu Agency",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-10-14",
-      "url": "https://www.aa.com.tr/en/energy/electricity",
+      "url": "https://www.aa.com.tr/en/energy/regulation-renewable",
       "reasons": [
         "风电相关性不足"
       ]
@@ -500,15 +510,6 @@
       ]
     },
     {
-      "title": "WindEurope backs Türkiye's focus on electrification at COP31",
-      "source_name": "Anadolu Agency Energy – Wind",
-      "published_at": "2026-09-30",
-      "url": "https://www.aa.com.tr/en/energy/energy-diplomacy/windeurope-backs-turkiyes-focus-on-electrification-at-cop31/59908",
-      "reasons": [
-        "正文明确涉及风电"
-      ]
-    },
-    {
       "title": "Denmark eyes new cooperation with Türkiye in wind energy, efficiency and water management",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-09-30",
@@ -516,6 +517,15 @@
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
+      ]
+    },
+    {
+      "title": "WindEurope backs Türkiye's focus on electrification at COP31",
+      "source_name": "Anadolu Agency Energy – Wind",
+      "published_at": "2026-09-30",
+      "url": "https://www.aa.com.tr/en/energy/energy-diplomacy/windeurope-backs-turkiyes-focus-on-electrification-at-cop31/59908",
+      "reasons": [
+        "正文明确涉及风电"
       ]
     },
     {
@@ -553,16 +563,6 @@
       "url": "https://www.anev.org/2026/09/27/seminario-3-2026-impianti-eolici-interventi-sugli-impianti-in-esercizio-e-nuove-opportunita-del-dm-fer-x-definitivo/",
       "reasons": [
         "风电相关性不足"
-      ]
-    },
-    {
-      "title": "Wind energy is hiring. Here's how to get a job in it",
-      "source_name": "WindEurope",
-      "published_at": "2026-09-24",
-      "url": "https://windeurope.org/news/wind-energy-is-hiring-heres-how-to-get-a-job-in-it/",
-      "reasons": [
-        "标题明确风电",
-        "低价值内容"
       ]
     },
     {

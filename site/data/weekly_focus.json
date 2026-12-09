@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T11:17:18+00:00",
+  "generated_at": "2026-12-09T11:38:35+00:00",
   "period": {
     "days": 7,
-    "start": "2026-12-02",
-    "end": "2026-12-08"
+    "start": "2026-12-03",
+    "end": "2026-12-09"
   },
   "selection_note": "仅从六类战略监测新闻中自动精选：政策与机制优先，其次为重大招标、竞对项目、电网与审批节点。",
   "count": 8,
@@ -16,10 +16,10 @@
     "审批政策"
   ],
   "tag_counts": {
-    "竞对资讯": 5,
-    "招标采购": 4,
+    "竞对资讯": 3,
+    "招标采购": 5,
     "市场机制": 0,
-    "电网建设": 2,
+    "电网建设": 3,
     "宏观政策": 1,
     "审批政策": 1
   },
@@ -27,9 +27,9 @@
     {
       "country": "哈萨克斯坦",
       "source_name": "QazaqGreen",
-      "title": "Construction is underway on a 500 MW wind farm on Egypt's Red Sea coast",
+      "title": "24.11.2026 Construction is underway on a 500 MW wind farm on Egypt's Red Sea coast",
       "translated_title": "24.11.2026 埃及红海沿岸500兆瓦风力场正在建造中",
-      "published_at": "2026-12-08",
+      "published_at": "2026-12-09",
       "url": "https://qazaqgreen.com/en/news/world/4029/",
       "tags": [
         "招标采购",
@@ -70,35 +70,33 @@
     {
       "country": "全球",
       "source_name": "Recharge",
-      "title": "House passes sweeping permitting bill, sending it to Trump onshore wind 02.12.2026",
-      "translated_title": "2026年12月2日,特朗普上岸风",
-      "published_at": "2026-12-02",
-      "url": "https://www.rechargenews.com/onshore-wind/house-passes-sweeping-permitting-bill-sending-it-to-trump/2-1-2082462",
+      "title": "TotalEnergies CEO threatens to sue Germany over offshore wind return mechanism",
+      "translated_title": "首席执行官威胁要就岸外风回机制起诉德国",
+      "published_at": "2026-12-08",
+      "url": "https://www.rechargenews.com/legal/totalenergies-ceo-threatens-to-sue-germany-over-offshore-wind-return-mechanism/2-1-2086032",
       "tags": [
         "竞对资讯",
         "招标采购",
         "审批政策"
       ],
       "competitors": [
-        "GE Vernova",
-        "RWE",
         "TotalEnergies"
       ],
-      "monitor_reason": "正文含招标/采购 · 审批/许可节点 · 竞对项目动态 · 标题明确风电",
+      "monitor_reason": "正文含招标/采购 · 正文涉及审批/许可 · 竞对项目动态 · 标题明确风电",
       "signals": [
         "竞对资讯",
         "招标采购",
-        "GE Vernova"
+        "TotalEnergies"
       ],
       "rank": 3,
-      "importance_reason": "竞对资讯 · 招标采购 · GE Vernova"
+      "importance_reason": "竞对资讯 · 招标采购 · TotalEnergies"
     },
     {
       "country": "哈萨克斯坦",
       "source_name": "QazaqGreen",
-      "title": "08.12.2026 Australia's cheapest grid needs 2.6 times today's solar and wind capacity",
+      "title": "Australia's cheapest grid needs 2.6 times today's solar and wind capacity",
       "translated_title": "2026年12月8日 澳大利亚最便宜电网 需要2.6倍今天的太阳能和风能",
-      "published_at": "2026-12-08",
+      "published_at": "2026-12-09",
       "url": "https://qazaqgreen.com/en/news/world/4038/",
       "tags": [
         "竞对资讯",
@@ -121,7 +119,7 @@
       "source_name": "QazaqGreen",
       "title": "08.12.2026 Neoenergia to place batteries next to its wind and solar plants in Brazil",
       "translated_title": "2026年12月8日,Neoenergia在巴西风能和太阳能厂旁边放置电池",
-      "published_at": "2026-12-08",
+      "published_at": "2026-12-09",
       "url": "https://qazaqgreen.com/en/news/world/4041/",
       "tags": [
         "竞对资讯",
@@ -140,6 +138,26 @@
       "importance_reason": "210 MW · 竞对资讯 · 招标采购"
     },
     {
+      "country": "欧盟/欧洲",
+      "source_name": "WindEurope",
+      "title": "Governments must turn North Sea offshore wind commitments into real projects",
+      "translated_title": "政府必须把北海近海风能承诺变成真正的项目",
+      "published_at": "2026-12-09",
+      "url": "https://windeurope.org/news/governments-must-turn-north-sea-offshore-wind-commitments-into-real-projects/",
+      "tags": [
+        "招标采购"
+      ],
+      "competitors": [],
+      "monitor_reason": "正文含招标/采购 · GW级项目 · 标题明确风电",
+      "signals": [
+        "32 GW",
+        "招标采购",
+        "正文含招标/采购"
+      ],
+      "rank": 6,
+      "importance_reason": "32 GW · 招标采购 · 正文含招标/采购"
+    },
+    {
       "country": "全球",
       "source_name": "Recharge",
       "title": "Analysts doubt relinquished German offshore wind sites can lure developers",
@@ -156,53 +174,28 @@
         "招标采购",
         "正文含招标/采购"
       ],
-      "rank": 6,
+      "rank": 7,
       "importance_reason": "9.5 GW · 招标采购 · 正文含招标/采购"
     },
     {
-      "country": "全球",
-      "source_name": "Renewables Now",
-      "title": "EIB lends EUR 210m to back 1-GW Zeevonk I offshore wind project",
-      "translated_title": "EIB将210m欧元借给背面的1-GW Zeevonk I型近海风力项目",
-      "published_at": "2026-12-04",
-      "url": "https://renewablesnow.com/news/eib-lends-eur-210m-to-back-1-gw-zeevonk-i-offshore-wind-project-1306212/",
+      "country": "乌兹别克斯坦",
+      "source_name": "乌兹别克斯坦能源部",
+      "title": "First phase of the 500 MW wind power plant in Samarkand connected to Uzbekistan’s unified power grid",
+      "translated_title": "撒马尔罕500兆瓦风力发电厂与乌兹别克斯坦统一电网连接的第一阶段",
+      "published_at": "2026-12-08",
+      "url": "https://gov.uz/en/minenergy/news/view/255785",
       "tags": [
-        "竞对资讯"
+        "电网建设"
       ],
-      "competitors": [
-        "ReNew"
-      ],
-      "monitor_reason": "竞对项目动态 · GW级项目 · 标题明确风电",
+      "competitors": [],
+      "monitor_reason": "电网/送出建设 · 500MW+项目 · 标题明确风电",
       "signals": [
-        "1 GW",
-        "竞对资讯",
-        "ReNew"
-      ],
-      "rank": 7,
-      "importance_reason": "1 GW · 竞对资讯 · ReNew"
-    },
-    {
-      "country": "全球",
-      "source_name": "Recharge",
-      "title": "RWE-TotalEnergies cluster deal offers respite but not a rescue for German offshore wind",
-      "translated_title": "RWE-TotalEnergys集群交易提供缓期执行,但不能拯救德国近海风波",
-      "published_at": "2026-12-02",
-      "url": "https://www.rechargenews.com/analysis/rwe-totalenergies-cluster-deal-offers-respite-but-not-a-rescue-for-german-offshore-wind/2-1-2082696",
-      "tags": [
-        "竞对资讯"
-      ],
-      "competitors": [
-        "RWE",
-        "TotalEnergies"
-      ],
-      "monitor_reason": "竞对项目动态 · GW级项目 · 标题明确风电",
-      "signals": [
-        "5 GW",
-        "竞对资讯",
-        "RWE"
+        "500 MW",
+        "电网建设",
+        "电网/送出建设"
       ],
       "rank": 8,
-      "importance_reason": "5 GW · 竞对资讯 · RWE"
+      "importance_reason": "500 MW · 电网建设 · 电网/送出建设"
     }
   ]
 }

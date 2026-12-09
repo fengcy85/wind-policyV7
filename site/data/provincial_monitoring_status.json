@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:09:24.378966+00:00",
+  "generated_at": "2026-12-09T11:31:54.444270+00:00",
   "warning": "国内不强制证明整段时间覆盖；已发现政策和正常目录读取才是采集结果，媒体线索不是官方法规，仍需留意漏抓风险",
   "province_count": 31,
   "provinces": [
@@ -667,7 +667,7 @@
       "successful_source_feeds": 6,
       "domestic_date_coverage_required": false,
       "official_policy_records": 13,
-      "media_clues": 0,
+      "media_clues": 1,
       "issues": []
     },
     {

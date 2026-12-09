@@ -1,7 +1,7 @@
 {
   "version": "V7-province-first",
   "scope": "provincial",
-  "last_run": "2026-12-08T11:09:24+00:00",
+  "last_run": "2026-12-09T11:31:54+00:00",
   "configured_source_count": 139,
   "attempted_source_count": 118,
   "initial_phase_count": 20,
@@ -15,7 +15,7 @@
   "domestic_successful_listings": 51,
   "domestic_sources_with_discoveries": 10,
   "detail_pending_source_count": 3,
-  "detail_pending_count": 86,
+  "detail_pending_count": 87,
   "listing_verified_count": 1,
   "status_counts": {
     "blocked": 19,
@@ -29,7 +29,7 @@
   },
   "change_counts": {
     "inserted": 1,
-    "updated": 2,
-    "unchanged": 26
+    "updated": 0,
+    "unchanged": 29
   }
 }
