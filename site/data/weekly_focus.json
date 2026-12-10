@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-09T11:38:35+00:00",
+  "generated_at": "2026-12-10T14:47:29+00:00",
   "period": {
     "days": 7,
-    "start": "2026-12-03",
-    "end": "2026-12-09"
+    "start": "2026-12-04",
+    "end": "2026-12-10"
   },
   "selection_note": "仅从六类战略监测新闻中自动精选：政策与机制优先，其次为重大招标、竞对项目、电网与审批节点。",
   "count": 8,
@@ -16,56 +16,58 @@
     "审批政策"
   ],
   "tag_counts": {
-    "竞对资讯": 3,
-    "招标采购": 5,
-    "市场机制": 0,
-    "电网建设": 3,
-    "宏观政策": 1,
-    "审批政策": 1
+    "竞对资讯": 5,
+    "招标采购": 6,
+    "市场机制": 1,
+    "电网建设": 1,
+    "宏观政策": 0,
+    "审批政策": 2
   },
   "items": [
     {
-      "country": "哈萨克斯坦",
-      "source_name": "QazaqGreen",
-      "title": "24.11.2026 Construction is underway on a 500 MW wind farm on Egypt's Red Sea coast",
-      "translated_title": "24.11.2026 埃及红海沿岸500兆瓦风力场正在建造中",
+      "country": "全球",
+      "source_name": "Recharge",
+      "title": "Denmark boosts price cap and moves deadline for next offshore wind tender",
+      "translated_title": "丹麦提高价格上限,将下一次近海风力招标的截止日期移走",
       "published_at": "2026-12-09",
-      "url": "https://qazaqgreen.com/en/news/world/4029/",
+      "url": "https://www.rechargenews.com/auctions/denmark-boosts-price-cap-and-moves-deadline-for-next-offshore-wind-tender/2-1-2086470",
       "tags": [
         "招标采购",
-        "电网建设"
+        "市场机制"
       ],
       "competitors": [],
-      "monitor_reason": "正文含招标/采购 · 项目涉及电网/送出 · 500MW+项目 · 标题明确风电",
+      "monitor_reason": "招标/采购节点 · 电价/市场机制 · GW级项目 · 标题明确风电",
       "signals": [
-        "500 MW",
+        "1 GW",
         "招标采购",
-        "电网建设"
+        "市场机制"
       ],
       "rank": 1,
-      "importance_reason": "500 MW · 招标采购 · 电网建设"
+      "importance_reason": "1 GW · 招标采购 · 市场机制"
     },
     {
       "country": "全球",
-      "source_name": "Renewables Now",
-      "title": "Japan’s floating wind strategy and what they need from the UK",
-      "translated_title": "日本的漂浮风力策略以及他们需要的英国",
-      "published_at": "2026-12-03",
-      "url": "https://renewablesnow.com/news/japans-floating-wind-strategy-and-what-they-need-from-the-uk-1306065/",
+      "source_name": "Recharge",
+      "title": "Vestas sees 2GW move closer after record wind tender",
+      "translated_title": "Vestas看到2GW在创纪录的风温后移动得更近",
+      "published_at": "2026-12-10",
+      "url": "https://www.rechargenews.com/finance/vestas-sees-2gw-move-closer-after-record-wind-tender/2-1-2087142",
       "tags": [
-        "宏观政策"
+        "竞对资讯",
+        "招标采购"
       ],
       "competitors": [
-        "ReNew"
+        "Vestas",
+        "GE Vernova"
       ],
-      "monitor_reason": "宏观/产业政策 · 标题明确风电",
+      "monitor_reason": "招标/采购节点 · 竞对项目动态 · GW级项目 · 标题明确风电",
       "signals": [
-        "宏观政策",
-        "ReNew",
-        "宏观/产业政策"
+        "2 GW",
+        "竞对资讯",
+        "招标采购"
       ],
       "rank": 2,
-      "importance_reason": "宏观政策 · ReNew · 宏观/产业政策"
+      "importance_reason": "2 GW · 竞对资讯 · 招标采购"
     },
     {
       "country": "全球",
@@ -94,32 +96,30 @@
     {
       "country": "哈萨克斯坦",
       "source_name": "QazaqGreen",
-      "title": "Australia's cheapest grid needs 2.6 times today's solar and wind capacity",
-      "translated_title": "2026年12月8日 澳大利亚最便宜电网 需要2.6倍今天的太阳能和风能",
-      "published_at": "2026-12-09",
-      "url": "https://qazaqgreen.com/en/news/world/4038/",
+      "title": "24.11.2026 Construction is underway on a 500 MW wind farm on Egypt's Red Sea coast",
+      "translated_title": "24.11.2026 埃及红海沿岸500兆瓦风力场正在建造中",
+      "published_at": "2026-12-10",
+      "url": "https://qazaqgreen.com/en/news/world/4029/",
       "tags": [
-        "竞对资讯",
+        "招标采购",
         "电网建设"
       ],
-      "competitors": [
-        "ReNew"
-      ],
-      "monitor_reason": "项目涉及电网/送出 · 竞对项目动态 · 标题明确风电",
+      "competitors": [],
+      "monitor_reason": "正文含招标/采购 · 项目涉及电网/送出 · 500MW+项目 · 标题明确风电",
       "signals": [
-        "竞对资讯",
-        "电网建设",
-        "ReNew"
+        "500 MW",
+        "招标采购",
+        "电网建设"
       ],
       "rank": 4,
-      "importance_reason": "竞对资讯 · 电网建设 · ReNew"
+      "importance_reason": "500 MW · 招标采购 · 电网建设"
     },
     {
       "country": "哈萨克斯坦",
       "source_name": "QazaqGreen",
       "title": "08.12.2026 Neoenergia to place batteries next to its wind and solar plants in Brazil",
       "translated_title": "2026年12月8日,Neoenergia在巴西风能和太阳能厂旁边放置电池",
-      "published_at": "2026-12-09",
+      "published_at": "2026-12-10",
       "url": "https://qazaqgreen.com/en/news/world/4041/",
       "tags": [
         "竞对资讯",
@@ -158,44 +158,49 @@
       "importance_reason": "32 GW · 招标采购 · 正文含招标/采购"
     },
     {
-      "country": "全球",
-      "source_name": "Recharge",
-      "title": "Analysts doubt relinquished German offshore wind sites can lure developers",
-      "translated_title": "分析家怀疑放弃的德国岸外风景点会诱导开发者",
-      "published_at": "2026-12-07",
-      "url": "https://www.rechargenews.com/analysis/analysts-doubt-relinquished-german-offshore-wind-sites-can-lure-developers/2-1-2085063",
+      "country": "哈萨克斯坦",
+      "source_name": "QazaqGreen",
+      "title": "02.12.2026 Mirny wind farm and oil refining: Kazakh Energy Minister discusses projects with French Ambassador",
+      "translated_title": "2026年12月2日,纽约 米尔尼风电场和炼油:哈萨克能源部长与法国大使讨论项目.",
+      "published_at": "2026-12-10",
+      "url": "https://qazaqgreen.com/en/news/kazakhstan/4033/",
       "tags": [
-        "招标采购"
+        "竞对资讯"
       ],
-      "competitors": [],
-      "monitor_reason": "正文含招标/采购 · GW级项目 · 标题明确风电",
+      "competitors": [
+        "TotalEnergies"
+      ],
+      "monitor_reason": "竞对项目动态 · GW级项目 · 标题明确风电",
       "signals": [
-        "9.5 GW",
-        "招标采购",
-        "正文含招标/采购"
+        "1 GW",
+        "竞对资讯",
+        "TotalEnergies"
       ],
       "rank": 7,
-      "importance_reason": "9.5 GW · 招标采购 · 正文含招标/采购"
+      "importance_reason": "1 GW · 竞对资讯 · TotalEnergies"
     },
     {
-      "country": "乌兹别克斯坦",
-      "source_name": "乌兹别克斯坦能源部",
-      "title": "First phase of the 500 MW wind power plant in Samarkand connected to Uzbekistan’s unified power grid",
-      "translated_title": "撒马尔罕500兆瓦风力发电厂与乌兹别克斯坦统一电网连接的第一阶段",
-      "published_at": "2026-12-08",
-      "url": "https://gov.uz/en/minenergy/news/view/255785",
+      "country": "印度",
+      "source_name": "Energetica India – Wind Power",
+      "title": "KP Group Installs Gujarat’s First GWH182-5.3 MW Wind Turbine - Asia Pacific | Energetica India Magazine",
+      "translated_title": "GWH182-5.3兆瓦 风力涡轮 - 亚太 Energetica India杂志",
+      "published_at": "2026-12-09",
+      "url": "https://www.energetica-india.net/news/kp-group-installs-gujarats-first-gwh182-53-mw-wind-turbine",
       "tags": [
-        "电网建设"
+        "竞对资讯",
+        "审批政策"
       ],
-      "competitors": [],
-      "monitor_reason": "电网/送出建设 · 500MW+项目 · 标题明确风电",
+      "competitors": [
+        "ReNew"
+      ],
+      "monitor_reason": "正文涉及审批/许可 · 竞对项目动态 · 标题明确风电",
       "signals": [
-        "500 MW",
-        "电网建设",
-        "电网/送出建设"
+        "竞对资讯",
+        "审批政策",
+        "ReNew"
       ],
       "rank": 8,
-      "importance_reason": "500 MW · 电网建设 · 电网/送出建设"
+      "importance_reason": "竞对资讯 · 审批政策 · ReNew"
     }
   ]
 }

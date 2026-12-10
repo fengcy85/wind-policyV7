@@ -1,35 +1,44 @@
 {
-  "generated_at": "2026-12-09T11:38:35+00:00",
-  "before": 544,
-  "kept": 483,
-  "filtered_out": 61,
+  "generated_at": "2026-12-10T14:47:29+00:00",
+  "before": 547,
+  "kept": 491,
+  "filtered_out": 56,
   "tag_counts": {
-    "招标采购": 117,
-    "电网建设": 35,
-    "竞对资讯": 406,
+    "竞对资讯": 415,
+    "电网建设": 36,
+    "招标采购": 119,
+    "市场机制": 19,
     "审批政策": 56,
-    "宏观政策": 5,
-    "市场机制": 18
+    "宏观政策": 5
   },
   "rejected_examples": [
     {
-      "title": "Inside the £500m plan to capture Britain's excess wind power",
+      "title": "'Difficult and dangerous': an investor's dream wind robot",
       "source_name": "Recharge",
-      "published_at": "2026-12-09",
-      "url": "https://www.rechargenews.com/interviews/inside-the-500m-plan-to-capture-britains-excess-wind-power/2-1-2081105",
+      "published_at": "2026-12-10",
+      "url": "https://www.rechargenews.com/interviews/difficult-and-dangerous-an-investors-dream-wind-robot/2-1-2086757",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
       ]
     },
     {
-      "title": "Chinese turbine makers quadruple overseas installations as Europe's wind sector sounds alarm",
+      "title": "Death at wind farm after crane falls off mountain ridge",
       "source_name": "Recharge",
-      "published_at": "2026-12-09",
-      "url": "https://www.rechargenews.com/china/chinese-turbine-makers-quadruple-overseas-installations-as-europes-wind-sector-sounds-alarm/2-1-2086246",
+      "published_at": "2026-12-10",
+      "url": "https://www.rechargenews.com/accidents-and-casualties/death-at-wind-farm-after-crane-falls-off-mountain-ridge/2-1-2086777",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
+      ]
+    },
+    {
+      "title": "post image",
+      "source_name": "Renewable Watch",
+      "published_at": "2026-12-10",
+      "url": "https://renewablewatch.in/2026/10/09/aerem-addressing-financing-challenges-in-distributed-solar/",
+      "reasons": [
+        "风电相关性不足"
       ]
     },
     {
@@ -52,16 +61,6 @@
       ]
     },
     {
-      "title": "Pentagon clears way for over 100 US wind projects to move forward",
-      "source_name": "Recharge",
-      "published_at": "2026-12-08",
-      "url": "https://www.rechargenews.com/legal/pentagon-clears-way-for-over-100-us-wind-projects-to-move-forward/2-1-2085640",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
-    {
       "title": "Chấp thuận chủ trương đầu tư, nhà đầu tư dự án Nhà máy Điện gió Tân Lập - Ea Hồ (Đắk Lắk)",
       "source_name": "Tạp chí Năng lượng Việt Nam（越南能源杂志）",
       "published_at": "2026-12-08",
@@ -78,16 +77,6 @@
       "url": "https://windeurope.org/news/windeurope-regrets-the-outcome-of-negotiations-on-extending-the-eus-carbon-border-adjustment-mechanism-cbam/",
       "reasons": [
         "风电相关性不足"
-      ]
-    },
-    {
-      "title": "Major UK wind farm knocked offline by equipment failure",
-      "source_name": "Recharge",
-      "published_at": "2026-12-04",
-      "url": "https://www.rechargenews.com/accidents-and-casualties/major-uk-wind-farm-knocked-offline-by-equipment-failure/2-1-2084487",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
       ]
     },
     {
@@ -119,24 +108,6 @@
       ]
     },
     {
-      "title": "post image",
-      "source_name": "Renewable Watch",
-      "published_at": "2026-11-25",
-      "url": "https://renewablewatch.in/2026/07/23/truere-oriana-power-strengthening-its-bess-portfolio/",
-      "reasons": [
-        "风电相关性不足"
-      ]
-    },
-    {
-      "title": "post image",
-      "source_name": "Renewable Watch",
-      "published_at": "2026-11-25",
-      "url": "https://renewablewatch.in/2026/10/09/aerem-addressing-financing-challenges-in-distributed-solar/",
-      "reasons": [
-        "风电相关性不足"
-      ]
-    },
-    {
       "title": "Europe’s circular Economy Act should build on wind industry’s best practices",
       "source_name": "WindEurope",
       "published_at": "2026-11-24",
@@ -147,20 +118,20 @@
       ]
     },
     {
-      "title": "PTSC M&C và SEMCO Maritime ký hợp đồng EPC trạm biến áp ngoài khơi thuộc dự án điện gió Fengmiao 2 tại Đài Loan",
+      "title": "Khởi công dự án Điện gió Tây Hồ - Chư Prông và Điện mặt trời nổi Bàu Cạn (tại Gia Lai)",
       "source_name": "Tạp chí Năng lượng Việt Nam（越南能源杂志）",
       "published_at": "2026-11-18",
-      "url": "https://nangluongvietnam.vn/ptsc-mc-va-semco-maritime-ky-hop-dong-epc-tram-bien-ap-ngoai-khoi-thuoc-du-an-dien-gio-fengmiao-2-tai-dai-loan-36935.html",
+      "url": "https://nangluongvietnam.vn/khoi-cong-du-an-dien-gio-tay-ho-chu-prong-va-dien-mat-troi-noi-bau-can-tai-gia-lai-36938.html",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
       ]
     },
     {
-      "title": "Khởi công dự án Điện gió Tây Hồ - Chư Prông và Điện mặt trời nổi Bàu Cạn (tại Gia Lai)",
+      "title": "PTSC M&C và SEMCO Maritime ký hợp đồng EPC trạm biến áp ngoài khơi thuộc dự án điện gió Fengmiao 2 tại Đài Loan",
       "source_name": "Tạp chí Năng lượng Việt Nam（越南能源杂志）",
       "published_at": "2026-11-18",
-      "url": "https://nangluongvietnam.vn/khoi-cong-du-an-dien-gio-tay-ho-chu-prong-va-dien-mat-troi-noi-bau-can-tai-gia-lai-36938.html",
+      "url": "https://nangluongvietnam.vn/ptsc-mc-va-semco-maritime-ky-hop-dong-epc-tram-bien-ap-ngoai-khoi-thuoc-du-an-dien-gio-fengmiao-2-tai-dai-loan-36935.html",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -189,7 +160,7 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-17",
-      "url": "https://renewablewatch.in/2026/08/24/freyr-energy-unveils-solar-inverters-with-sic-technology/",
+      "url": "https://renewablewatch.in/2026/09/10/vsl-powerhive-launches-liquid-cooled-bess-for-ci-applications/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -198,7 +169,7 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-17",
-      "url": "https://renewablewatch.in/2026/09/10/vsl-powerhive-launches-liquid-cooled-bess-for-ci-applications/",
+      "url": "https://renewablewatch.in/2026/08/24/freyr-energy-unveils-solar-inverters-with-sic-technology/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -303,15 +274,6 @@
       ]
     },
     {
-      "title": "post image",
-      "source_name": "Renewable Watch",
-      "published_at": "2026-11-13",
-      "url": "https://renewablewatch.in/2025/10/28/interview-with-pratik-agarwal-the-sector-is-set-to-become-greener-smarter-and-more-resilient/",
-      "reasons": [
-        "风电相关性不足"
-      ]
-    },
-    {
       "title": "Closer alignment between UK and EU on energy policy will cut bills and boost energy security",
       "source_name": "WindEurope",
       "published_at": "2026-11-12",
@@ -343,19 +305,36 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-10",
-      "url": "https://renewablewatch.in/2026/10/12/hydrogen-highways-can-green-hydrogen-power-indias-freight-future/",
+      "url": "https://renewablewatch.in/2026/06/29/renewables-impact-assessing-power-system-resilience-in-non-eu-mediterranean-countries/",
       "reasons": [
         "风电相关性不足"
       ]
     },
     {
-      "title": "Datta Infra Group Signs 100 MW Wind PPA with SJVN - Asia Pacific | Energetica India Magazine",
-      "source_name": "Energetica India – Wind Power",
-      "published_at": "2026-11-09",
-      "url": "https://www.energetica-india.net/news/datta-infra-group-signs-100-mw-wind-ppa-with-sjvn",
+      "title": "post image",
+      "source_name": "Renewable Watch",
+      "published_at": "2026-11-10",
+      "url": "https://renewablewatch.in/2026/07/30/grid-reforms-enabling-south-africas-energy-transition/",
       "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
+        "风电相关性不足"
+      ]
+    },
+    {
+      "title": "post image",
+      "source_name": "Renewable Watch",
+      "published_at": "2026-11-10",
+      "url": "https://renewablewatch.in/2026/09/25/global-impetus-policies-and-incentives-for-scaling-up-floating-solar/",
+      "reasons": [
+        "风电相关性不足"
+      ]
+    },
+    {
+      "title": "post image",
+      "source_name": "Renewable Watch",
+      "published_at": "2026-11-10",
+      "url": "https://renewablewatch.in/2026/10/12/hydrogen-highways-can-green-hydrogen-power-indias-freight-future/",
+      "reasons": [
+        "风电相关性不足"
       ]
     },
     {
@@ -363,16 +342,6 @@
       "source_name": "Tạp chí Năng lượng Việt Nam（越南能源杂志）",
       "published_at": "2026-11-07",
       "url": "https://nangluongvietnam.vn/khoi-cong-du-an-nha-may-dien-gio-van-canh-2-tinh-gia-lai-36884.html",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
-    {
-      "title": "Datta Infra Signs 110 MW Wind PPA with SJVN - Asia Pacific | Energetica India Magazine",
-      "source_name": "Energetica India – Wind Power",
-      "published_at": "2026-11-06",
-      "url": "https://www.energetica-india.net/news/datta-infra-signs-110-mw-wind-ppa-with-sjvn",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -406,13 +375,12 @@
       ]
     },
     {
-      "title": "KPI Green Energy Signs 300 MW Wind Power PPA with SJVN - Asia Pacific | Energetica India Magazine",
-      "source_name": "Energetica India – Wind Power",
-      "published_at": "2026-11-03",
-      "url": "https://www.energetica-india.net/news/kpi-green-energy-signs-300-mw-wind-power-ppa-with-sjvn",
+      "title": "Anadolu Agency",
+      "source_name": "Anadolu Agency Energy – Wind",
+      "published_at": "2026-10-14",
+      "url": "https://www.aa.com.tr/en/energy/regulation-renewable",
       "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
+        "风电相关性不足"
       ]
     },
     {
@@ -429,15 +397,6 @@
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-10-14",
       "url": "https://www.aa.com.tr/en/energy/electricity",
-      "reasons": [
-        "风电相关性不足"
-      ]
-    },
-    {
-      "title": "Anadolu Agency",
-      "source_name": "Anadolu Agency Energy – Wind",
-      "published_at": "2026-10-14",
-      "url": "https://www.aa.com.tr/en/energy/regulation-renewable",
       "reasons": [
         "风电相关性不足"
       ]
@@ -510,6 +469,15 @@
       ]
     },
     {
+      "title": "WindEurope backs Türkiye's focus on electrification at COP31",
+      "source_name": "Anadolu Agency Energy – Wind",
+      "published_at": "2026-09-30",
+      "url": "https://www.aa.com.tr/en/energy/energy-diplomacy/windeurope-backs-turkiyes-focus-on-electrification-at-cop31/59908",
+      "reasons": [
+        "正文明确涉及风电"
+      ]
+    },
+    {
       "title": "Denmark eyes new cooperation with Türkiye in wind energy, efficiency and water management",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-09-30",
@@ -517,15 +485,6 @@
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
-      ]
-    },
-    {
-      "title": "WindEurope backs Türkiye's focus on electrification at COP31",
-      "source_name": "Anadolu Agency Energy – Wind",
-      "published_at": "2026-09-30",
-      "url": "https://www.aa.com.tr/en/energy/energy-diplomacy/windeurope-backs-turkiyes-focus-on-electrification-at-cop31/59908",
-      "reasons": [
-        "正文明确涉及风电"
       ]
     },
     {
@@ -570,15 +529,6 @@
       "source_name": "WindInsider",
       "published_at": "2026-09-22",
       "url": "https://windinsider.com/2026/09/22/aptel-clarifies-cerc-arbitration-powers-and-corrects-dvc-judgment-interpretation/",
-      "reasons": [
-        "风电相关性不足"
-      ]
-    },
-    {
-      "title": "Clean Growth: Telangana’s diversified renewable energy approach critical to the 2047 vision",
-      "source_name": "Renewable Watch",
-      "published_at": "2026-09-04",
-      "url": "https://renewablewatch.in/2026/09/04/clean-growth-telanganas-diversified-renewable-energy-approach-critical-to-the-2047-vision/",
       "reasons": [
         "风电相关性不足"
       ]
