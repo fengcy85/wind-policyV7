@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:15:05.000951+00:00",
+  "generated_at": "2026-12-12T14:58:08.662799+00:00",
   "warning": "国内不强制证明整段时间覆盖；已发现政策和正常目录读取才是采集结果，媒体线索不是官方法规，仍需留意漏抓风险",
   "province_count": 31,
   "provinces": [
@@ -179,8 +179,8 @@
         },
         {
           "name": "内蒙古人民政府",
-          "status": "blocked",
-          "reason": "官方返回 HTTP 403：访问被拒绝；需核查执行地及官方访问条件；提醒：动态分页/日期排序不完整"
+          "status": "timeout",
+          "reason": "官方来源请求超时；有限重试后保留状态，待跨网络复核；提醒：动态分页/日期排序不完整"
         }
       ]
     },
@@ -663,12 +663,43 @@
       "official_sources_scanned": 6,
       "official_sources_with_saved_history": 6,
       "verified_official_catalogues": 0,
-      "readable_official_catalogues": 6,
-      "successful_source_feeds": 6,
+      "readable_official_catalogues": 0,
+      "successful_source_feeds": 0,
       "domestic_date_coverage_required": false,
       "official_policy_records": 14,
       "media_clues": 2,
-      "issues": []
+      "issues": [
+        {
+          "name": "广东省发改委",
+          "status": "connection_error",
+          "reason": "官方来源网络不可达；待境内外执行端比对；提醒：动态分页/日期排序不完整"
+        },
+        {
+          "name": "广东省能源局",
+          "status": "connection_error",
+          "reason": "官方来源网络不可达；待境内外执行端比对；提醒：动态分页/日期排序不完整"
+        },
+        {
+          "name": "广东省发展改革委｜业务通知",
+          "status": "connection_error",
+          "reason": "官方来源网络不可达；待境内外执行端比对；提醒：动态分页/日期排序不完整"
+        },
+        {
+          "name": "广东省发展改革委｜规范性文件",
+          "status": "connection_error",
+          "reason": "官方来源网络不可达；待境内外执行端比对；提醒：动态分页/日期排序不完整"
+        },
+        {
+          "name": "广东省人民政府",
+          "status": "connection_error",
+          "reason": "官方来源网络不可达；待境内外执行端比对；提醒：动态分页/日期排序不完整"
+        },
+        {
+          "name": "广东省工信厅",
+          "status": "connection_error",
+          "reason": "官方来源网络不可达；待境内外执行端比对；提醒：动态分页/日期排序不完整"
+        }
+      ]
     },
     {
       "province": "广西",

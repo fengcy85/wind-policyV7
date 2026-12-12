@@ -3,21 +3,18 @@
     "country": "全球",
     "source_name": "Recharge",
     "role": "全球风电专业媒体",
-    "title": "Apple signs first offshore wind power deal with German project",
+    "title": "Key EU offshore wind market rebounds from auction flop",
     "published_at": "2026-12-11",
-    "url": "https://www.rechargenews.com/corporate-power/apple-signs-first-offshore-wind-power-deal-with-german-project/2-1-2087622",
-    "excerpt": "US tech giant has entered deal with developer EnBW for its He Dreiht offshore wind farm in German North Sea\n\nMy Alerts is a service for subscribers. Please login or subscribe in order to use My Alerts.",
+    "url": "https://www.rechargenews.com/offshore-wind/key-eu-offshore-wind-market-rebounds-from-auction-flop/2-1-2088006",
+    "excerpt": "Dutch tender attracts 'multiple bids' after possibility for financial support reintroduced\n\nMy Alerts is a service for subscribers. Please login or subscribe in order to use My Alerts.",
     "fetch_mode": "browser",
-    "fetched_at": "2026-12-11T15:22:05+00:00",
-    "translated_title": "苹果标志 第一次海上风电能交易与德国项目",
+    "fetched_at": "2026-12-12T15:03:24+00:00",
+    "translated_title": "欧盟海上主要风力市场从拍卖中反弹",
     "tags": [
-      "竞对资讯"
+      "招标采购"
     ],
-    "strategic_score": 9,
-    "monitor_reason": "竞对项目动态 · 标题明确风电",
-    "competitors": [
-      "EnBW"
-    ]
+    "strategic_score": 11,
+    "monitor_reason": "招标/采购节点 · 标题明确风电"
   },
   {
     "country": "哈萨克斯坦",
@@ -28,7 +25,7 @@
     "url": "https://qazaqgreen.com/en/news/world/4029/",
     "excerpt": "QAZAQ GREEN. In Ras Shukeir on Egypt's Red Sea coast, construction is underway on a 500 MW wind farm developed by AMEA Power, with POWERCHINA as the EPC contractor, according to the companies' websites.\n\nConstruction started in November 2026. The $650 million project is developed and owned by AMEA Power as an independent power producer, with commercial operation expected in September 2028. It has debt financing from the International Finance Corporation (IFC). The Egyptian Electricity Transmission Company (EETC) will buy the electricity under a long-term power purchase agreement.",
     "fetch_mode": "requests",
-    "fetched_at": "2026-12-11T15:16:09+00:00",
+    "fetched_at": "2026-12-12T14:58:54+00:00",
     "translated_title": "24.11.2026 埃及红海沿岸500兆瓦风力场正在建造中",
     "tags": [
       "招标采购",
@@ -46,7 +43,7 @@
     "url": "https://qazaqgreen.com/en/news/kazakhstan/4033/",
     "excerpt": "QAZAQ GREEN. Kazakh Energy Minister Yerlan Akkenzhenov and French Ambassador to Kazakhstan Sylvain Guiaugué discussed the construction of the Mirny wind farm and French companies' participation in developing Kazakhstan's oil refining at a meeting in Astana, the Ministry of Energy reported.\n\nOne of the key topics was the progress of the 1 GW Mirny wind power plant in Zhambyl region, which is being built by French company TotalEnergies.",
     "fetch_mode": "requests",
-    "fetched_at": "2026-12-11T15:16:08+00:00",
+    "fetched_at": "2026-12-12T14:58:53+00:00",
     "translated_title": "2026年12月2日,纽约 米尔尼风电场和炼油:哈萨克能源部长与法国大使讨论项目.",
     "tags": [
       "竞对资讯"
@@ -66,7 +63,7 @@
     "url": "https://qazaqgreen.com/en/news/world/4038/",
     "excerpt": "QAZAQ GREEN. Australia's national science agency CSIRO on December 8, 2026 released t he draft of its annual GenCost 2026-27 report , which estimates the cost of new electricity generation, storage and hydrogen production in the country out to 2050.\n\nAccording to the draft, Australia's cheapest grid in 2050 would draw about 70% of its power from large-scale renewables, at a cost of $127/MWh. Rooftop solar is expected to supply about a third of all electricity by then, and with it the cheapest grid rises to 80% renewables. Moving from 70% to 80% large-scale renewables adds less than 2% to overall generation costs. Beyond 90%, costs climb because of storage, transmission and more expensive fuel",
     "fetch_mode": "requests",
-    "fetched_at": "2026-12-11T15:16:07+00:00",
+    "fetched_at": "2026-12-12T14:58:52+00:00",
     "translated_title": "2026年12月8日 澳大利亚最便宜电网 需要2.6倍今天的太阳能和风能",
     "tags": [
       "竞对资讯",
@@ -87,7 +84,7 @@
     "url": "https://qazaqgreen.com/en/news/world/4039/",
     "excerpt": "QAZAQ GREEN. The European Investment Bank (EIB) on December 4, 2026 announced €210 million in financing for the first phase of the Zeevonk offshore wind farm in the North Sea, off the coast of the Netherlands.\n\nThe project is being developed jointly by Copenhagen Infrastructure Partners (CIP), through its Energy Transition Fund 1, and Swedish energy company Vattenfall. Phase 1 will have a capacity of about 1 GW from 69 offshore wind turbines on a 103 km² site. The consortium reached its final investment decision on December 3, and offshore construction is expected to begin in 2028.",
     "fetch_mode": "requests",
-    "fetched_at": "2026-12-11T15:16:06+00:00",
+    "fetched_at": "2026-12-12T14:58:52+00:00",
     "translated_title": "2026年12月8日 (中文(简体) ). Zeevonk岸外风能提供多达3%的荷兰电力",
     "tags": [
       "竞对资讯"
@@ -109,7 +106,7 @@
     "url": "https://qazaqgreen.com/en/news/world/4041/",
     "excerpt": "QAZAQ GREEN. Brazilian power company Neoenergia, part of Spain's Iberdrola group, on December 4, 2026 announced that seven of its projects had won in the battery storage auction held by Brazil's National Electric Energy Agency (ANEEL).\n\nThe projects have a combined contracted capacity of 210 MW and total fixed annual revenue of about R$186 million. All are located in the northeastern states of Piauí and Paraíba.",
     "fetch_mode": "requests",
-    "fetched_at": "2026-12-11T15:16:06+00:00",
+    "fetched_at": "2026-12-12T14:58:51+00:00",
     "translated_title": "2026年12月8日,Neoenergia在巴西风能和太阳能厂旁边放置电池",
     "tags": [
       "竞对资讯",
@@ -130,7 +127,7 @@
     "url": "https://qazaqgreen.com/en/news/world/4045/",
     "excerpt": "QAZAQ GREEN. RWE announced that all turbines have been installed at Thor, the 1.1 GW offshore wind farm that is Denmark's largest. Delivery of the project is on track.\n\nThe wind farm is located off the west coast of Denmark, near Jutland. It comprises 72 turbines from Omterra (formerly Siemens Gamesa), each with a capacity of up to 15 MW. Nearly all of them have already produced electricity and fed it into the Danish grid, while commissioning and testing of the few remaining turbines is well underway.",
     "fetch_mode": "requests",
-    "fetched_at": "2026-12-11T15:16:05+00:00",
+    "fetched_at": "2026-12-12T14:58:50+00:00",
     "translated_title": "09.12.2026 RWE在1.1GW完成涡轮安装 丹麦托尔近海风电场",
     "tags": [
       "竞对资讯"
@@ -151,7 +148,7 @@
     "url": "https://qazaqgreen.com/en/news/world/4063/",
     "excerpt": "QAZAQ GREEN. Denmark's Ministry of Climate, Energy and Utilities announced on 8 December 2026 a new agreement on the tender for Nordsøen Syd, a 1 GW offshore wind farm in the North Sea. The wind farm could produce green power equal to the consumption of 1 million Danish homes.\n\nThe Danish government and the Venstre, Conservative People's Party, Red-Green Alliance, Denmark Democrats and Alternativet parties agreed to adjust the framework for tendering 1 GW of offshore wind in the Nordsøen Syd area. The new tender replaces an earlier tender for the same North Sea area.",
     "fetch_mode": "requests",
-    "fetched_at": "2026-12-11T15:16:04+00:00",
+    "fetched_at": "2026-12-12T14:58:49+00:00",
     "translated_title": "丹麦提高Nordsøen Syd岸外风力场的支助上限",
     "tags": [
       "招标采购"
@@ -168,13 +165,33 @@
     "url": "https://qazaqgreen.com/en/news/world/4064/",
     "excerpt": "QAZAQ GREEN. Germany's Federal Network Agency (Bundesnetzagentur) announced that it has confirmed the Electricity Grid Development Plan (NEP Strom) 2025–2037/2045. The plan sets out the priority expansion needs for the country's electricity transmission grid.\n\nEight further offshore grid connection projects in the North Sea have been confirmed, with 2038 as their target year. Based on the targets of the Offshore Wind Energy Act (WindSeeG) and the Site Development Plan (FEP) of the Federal Maritime and Hydrographic Agency (BSH), up to 53.8 GW of offshore wind capacity could be connected by 2038. Planning up to 2045 depends on an update of the FEP.",
     "fetch_mode": "requests",
-    "fetched_at": "2026-12-11T15:16:03+00:00",
+    "fetched_at": "2026-12-12T14:58:48+00:00",
     "translated_title": "德国到2038年可连通高达53.8千兆瓦的近海风能",
     "tags": [
       "电网建设"
     ],
     "strategic_score": 13,
     "monitor_reason": "项目涉及电网/送出 · GW级项目 · 标题明确风电"
+  },
+  {
+    "country": "全球",
+    "source_name": "Recharge",
+    "role": "全球风电专业媒体",
+    "title": "Apple signs first offshore wind power deal with German project",
+    "published_at": "2026-12-11",
+    "url": "https://www.rechargenews.com/corporate-power/apple-signs-first-offshore-wind-power-deal-with-german-project/2-1-2087622",
+    "excerpt": "US tech giant has entered deal with developer EnBW for its He Dreiht offshore wind farm in German North Sea\n\nMy Alerts is a service for subscribers. Please login or subscribe in order to use My Alerts.",
+    "fetch_mode": "browser",
+    "fetched_at": "2026-12-11T15:22:05+00:00",
+    "translated_title": "苹果标志 第一次海上风电能交易与德国项目",
+    "tags": [
+      "竞对资讯"
+    ],
+    "strategic_score": 9,
+    "monitor_reason": "竞对项目动态 · 标题明确风电",
+    "competitors": [
+      "EnBW"
+    ]
   },
   {
     "country": "印度",
@@ -226,7 +243,7 @@
     "url": "https://windeurope.org/news/north-sea-ministers-back-offshore-wind-coordination-now-they-must-deliver/",
     "excerpt": "North Sea Ministers back offshore wind coordination. Now they must deliver\n\nNorth Seas Energy Ministers want to better coordinate offshore wind tenders and project timelines, while a new monitoring report warns that auction awards alone do not guarantee new wind farms. Governments must now make awarded capacity bankable and turn their offshore wind commitments into a steady pipeline of projects.",
     "fetch_mode": "requests",
-    "fetched_at": "2026-12-11T15:22:15+00:00",
+    "fetched_at": "2026-12-12T15:04:33+00:00",
     "translated_title": "北海大臣回击出岸风协调. 现在他们必须提供",
     "tags": [
       "招标采购"
@@ -243,7 +260,7 @@
     "url": "https://www.rechargenews.com/policy/german-parliament-hands-wind-industry-win-over-energy-minister-in-grid-reform-battle/2-1-2087120",
     "excerpt": "New cap on grid connection capacity for wind farms and solar projects replaces scrapped rule, giving renewable energy investors firmer footing\n\nMy Alerts is a service for subscribers. Please login or subscribe in order to use My Alerts.",
     "fetch_mode": "browser",
-    "fetched_at": "2026-12-11T15:21:41+00:00",
+    "fetched_at": "2026-12-12T15:04:10+00:00",
     "translated_title": "德国国会在电网改革战中 战胜了能源部长",
     "tags": [
       "竞对资讯",
@@ -264,7 +281,7 @@
     "url": "https://www.rechargenews.com/finance/vestas-sees-2gw-move-closer-after-record-wind-tender/2-1-2087142",
     "excerpt": "GE Vernova also slated to supply project awarded contract in key wind market after record round that industry hopes will kick-start progress\n\nMy Alerts is a service for subscribers. Please login or subscribe in order to use My Alerts.",
     "fetch_mode": "browser",
-    "fetched_at": "2026-12-11T15:21:30+00:00",
+    "fetched_at": "2026-12-12T15:03:59+00:00",
     "translated_title": "Vestas看到2GW在创纪录的风温后移动得更近",
     "tags": [
       "竞对资讯",
@@ -286,7 +303,7 @@
     "url": "https://www.rechargenews.com/policy/edf-and-rwe-could-be-winners-from-new-french-offshore-wind-support-measure/2-1-2085344",
     "excerpt": "Budget amendment aims to ease cost pressure on older projects, but analysts expect limited reach\n\nMy Alerts is a service for subscribers. Please login or subscribe in order to use My Alerts.",
     "fetch_mode": "browser",
-    "fetched_at": "2026-12-11T15:21:19+00:00",
+    "fetched_at": "2026-12-12T15:03:47+00:00",
     "translated_title": "EDF和RWE可能是法国新的岸外风力支援措施的赢家",
     "tags": [
       "竞对资讯"
@@ -306,7 +323,7 @@
     "url": "https://www.rechargenews.com/auctions/germany-to-postpone-tender-amid-delay-in-offshore-wind-reform/2-1-2087390",
     "excerpt": "Germany's offshore wind industry has warned that delays to reforms of the country's Offshore Wind Act (WindSeeG) will push back part of its 2027 auction schedule\n\nMy Alerts is a service for subscribers. Please login or subscribe in order to use My Alerts.",
     "fetch_mode": "browser",
-    "fetched_at": "2026-12-11T15:21:08+00:00",
+    "fetched_at": "2026-12-12T15:03:35+00:00",
     "translated_title": "德国在海上风力改革被拖延的情况下推迟投标",
     "tags": [
       "招标采购"
@@ -323,7 +340,7 @@
     "url": "https://windeurope.org/news/governments-must-turn-north-sea-offshore-wind-commitments-into-real-projects/",
     "excerpt": "Governments must turn North Sea offshore wind commitments into real projects\n\nEnergy ministers meet in Brussels this Thursday to take stock of the offshore wind commitments made at January’s North Sea Summit in Hamburg. Europe is expected to install around 6 GW of offshore wind in 2026, more than ever before, but 32 GW of capacity already awarded at auction is at risk of not being built. WindEurope is calling on governments to coordinate auction schedules and improve auction design so more projects can go ahead. Nearly a year after Hamburg, we look at what governments have delivered and what still needs to happen.",
     "fetch_mode": "requests",
-    "fetched_at": "2026-12-11T15:22:06+00:00",
+    "fetched_at": "2026-12-12T15:04:24+00:00",
     "translated_title": "政府必须把北海近海风能承诺变成真正的项目",
     "tags": [
       "招标采购"
@@ -340,7 +357,7 @@
     "url": "https://www.rechargenews.com/auctions/denmark-boosts-price-cap-and-moves-deadline-for-next-offshore-wind-tender/2-1-2086470",
     "excerpt": "Government and opposition parties reach broad agreement on 1GW North Sea South auction\n\nMy Alerts is a service for subscribers. Please login or subscribe in order to use My Alerts.",
     "fetch_mode": "browser",
-    "fetched_at": "2026-12-11T15:21:53+00:00",
+    "fetched_at": "2026-12-12T15:04:22+00:00",
     "translated_title": "丹麦提高价格上限,将下一次近海风力招标的截止日期移走",
     "tags": [
       "招标采购",
@@ -358,7 +375,7 @@
     "url": "https://nangluongvietnam.vn/trungnam-group-duoc-chap-thuan-dau-tu-du-an-dien-gio-tai-vinh-long-va-dien-mat-troi-tai-tra-vinh-37025.html",
     "excerpt": "Ngày 20/11/2026, tại Khánh Hòa, Liên danh do Tập đoàn Trungnam đứng đầu chính thức ký kết Hợp đồng cung cấp thiết bị với Ansaldo Energia S.p.A. (Italy) và Biên bản ghi nhớ hợp tác (MOU) với Shanghai Electric (Trung Quốc), nhằm triển khai các hạng mục thiết bị công nghệ chính cho dự án Nhà máy điện LNG Cà Ná. Sự kiện đánh dấu bước tiến quan trọng trong quá trình hoàn thiện các gói thiết bị trọng yếu, tạo cơ sở để Trungnam đẩy nhanh công tác chuẩn bị và triển khai dự án, hướng đến mục tiêu đưa nhà máy vào vận hành trong năm 2030.\n\nViệc Trungnam Group ký hợp đồng cung cấp thiết bị với Ansaldo Energia (Italy) và Biên bản ghi nhớ hợp tác với Shanghai Electric (Trung Quốc) ngày 20/11/2026 đánh dấu",
     "fetch_mode": "requests",
-    "fetched_at": "2026-12-11T15:18:22+00:00",
+    "fetched_at": "2026-12-12T15:00:42+00:00",
     "translated_title": "中南集团获批投资\"风电\"项目(长相)和\"太阳能\"项目(酒茶).",
     "tags": [
       "竞对资讯"
@@ -2104,7 +2121,7 @@
     "url": "https://windinsider.com/2026/11/17/tata-power-renewables-commissions-100-8-mw-ausa-wind-project-in-maharashtra-to-supply-renewable-power-to-tpc-d/",
     "excerpt": "Tata Power Renewable Energy Limited (TPREL), a subsidiary of Tata Power, has commissioned its 100.8 MW wind power project in Ausa, Latur district, Maharashtra . The project will supply renewable electricity to Tata Power Mumbai Distribution (TPC-D), supporting the integration of clean energy into the region’s power supply.\n\nThe project is expected to generate approximately 308 million units (MU) of electricity annually and reduce carbon dioxide emissions by around 252,560 tonnes per year , contributing to Maharashtra’s renewable energy development and decarbonisation efforts.",
     "fetch_mode": "requests",
-    "fetched_at": "2026-12-11T15:19:39+00:00",
+    "fetched_at": "2026-12-12T15:02:09+00:00",
     "translated_title": "100.8兆瓦马哈拉施特拉的风力项目",
     "tags": [
       "竞对资讯"
@@ -2206,7 +2223,7 @@
     "url": "https://windeurope.org/news/europes-offshore-wind-needs-ports-ready-to-deliver/",
     "excerpt": "Europe’s offshore wind needs ports ready to deliver\n\nOffshore wind cannot be built without ports that have high-load quays, deeper berths and enough space to handle components. Europe’s ports will need around €2.4bn of additional investment to increase offshore wind installation capacity after 2030. But port infrastructure projects take 6 to 10 years from permitting to commissioning. Governments need to provide them with a predictable volume of offshore wind projects. This is the strongest investment signal they can give to ports, and the visibility ports need, to justify their investments.",
     "fetch_mode": "requests",
-    "fetched_at": "2026-12-11T15:22:08+00:00",
+    "fetched_at": "2026-12-12T15:04:26+00:00",
     "translated_title": "欧洲的岸外风需要随时可以交付的港口",
     "tags": [
       "审批政策"
@@ -2223,7 +2240,7 @@
     "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=394",
     "excerpt": "MANILA, Philippines — ACEN Corporation, the energy platform of the Ayala Group, has completed the second and final phase of its maintenance and upgrade program for the NorthWind wind farm in Bangui Bay, Ilocos Norte, Philippines.\n\nWith an installed capacity of 52 MW across 20 turbines , NorthWind began operations in 2005 and is widely recognized as one of Southeast Asia’s pioneering commercial wind farms. The project has played an important role in the development of the Philippines’ wind energy sector and remains a landmark renewable energy asset in the region. The upgrade program was implemented in two phases between 2025 and 2026 , covering all 20 turbines and involving extensive mechanica",
     "fetch_mode": "requests",
-    "fetched_at": "2026-12-11T15:19:56+00:00",
+    "fetched_at": "2026-12-12T15:02:26+00:00",
     "translated_title": "ACEN 完成北风农场升级的最后阶段,延长东南亚先锋风能资产的生命",
     "tags": [
       "竞对资讯"
@@ -2243,7 +2260,7 @@
     "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=399",
     "excerpt": "Vestas has secured two new wind turbine orders in August, with a combined capacity of 137 MW across Italy and Peru , highlighting continued activity in international wind markets and providing further indications of improving demand for wind turbine technology.\n\nThe latest orders cover both Europe and Latin America and include turbine supply, long-term service agreements and project execution extending into 2027 and 2028. Together, they demonstrate Vestas’ continued presence across established and emerging wind markets.",
     "fetch_mode": "requests",
-    "fetched_at": "2026-12-11T15:19:54+00:00",
+    "fetched_at": "2026-12-12T15:02:25+00:00",
     "translated_title": "Vestas 欧洲和拉丁美洲新风令中的137兆瓦",
     "tags": [
       "竞对资讯",
@@ -2264,7 +2281,7 @@
     "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=427",
     "excerpt": "Date: March 17-19, 2027 Venue: IMPACT EXHIBITION CENTRE, BANGKOK, THAILAND\n\nGuangdong Grandeur International Exhibition Group Co.,Ltd",
     "fetch_mode": "requests",
-    "fetched_at": "2026-12-11T15:19:51+00:00",
+    "fetched_at": "2026-12-12T15:02:21+00:00",
     "translated_title": "诺德克斯以192兆瓦风力发电令进入新西兰!",
     "tags": [
       "竞对资讯"
@@ -3233,7 +3250,7 @@
     "url": "https://www.aa.com.tr/en/energy/finance/turkiye-announces-winning-bids-for-seven-wind-power-projects/60658",
     "excerpt": "- 11 companies participated in tenders for seven wind power projects in Sivas, Balikesir, Manisa and Kutahya - Anadolu Agency",
     "fetch_mode": "requests",
-    "fetched_at": "2026-12-11T15:20:22+00:00",
+    "fetched_at": "2026-12-12T15:02:58+00:00",
     "translated_title": "Türkiye宣布7个风能项目的中标",
     "tags": [
       "招标采购"
@@ -6867,7 +6884,7 @@
     "url": "https://windinsider.com/2026/09/29/pressurized-wind-tunnel-tests-reveal-new-ways-to-boost-wind-turbine-power-output/",
     "excerpt": "Researchers have developed a new experimental approach using highly pressurized wind tunnels that could help improve wind turbine performance and increase power generation from existing wind farms. The method is designed to reproduce the aerodynamic conditions experienced by full-scale wind turbines more accurately than conventional laboratory experiments.\n\nThe research involved scientists from MIT, Queen’s University, Princeton University and Penn State University. The work was supported in part by the Natural Sciences and Engineering Research Council of Canada, the U.S. National Science Foundation and the MIT-GE Vernova Alliance. According to MIT News, the research was published in PNAS Nex",
     "fetch_mode": "requests",
-    "fetched_at": "2026-12-11T15:19:41+00:00",
+    "fetched_at": "2026-12-12T15:02:11+00:00",
     "translated_title": "创新风道方法助推风道性能",
     "tags": [
       "竞对资讯"
@@ -7234,7 +7251,7 @@
     "url": "https://www.aa.com.tr/en/energy/wind/german-turbine-manufacturer-nordex-invests-70m-in-turkiyes-wind-energy-sector/59865",
     "excerpt": "- Nordex is rapidly expanding its manufacturing footprint and workforce across Türkiye, with plans to scale up investment through future incentive applications - Anadolu Agency",
     "fetch_mode": "requests",
-    "fetched_at": "2026-12-11T15:20:31+00:00",
+    "fetched_at": "2026-12-12T15:03:07+00:00",
     "translated_title": "德国涡轮制造商Nordex在Türkiye的风能部门投资7 000万欧元",
     "tags": [
       "竞对资讯"
@@ -7254,7 +7271,7 @@
     "url": "https://renewablewatch.in/2026/09/25/exploring-alternatives-tamil-nadu-widens-its-renewables-horizon-amidst-wind-slowdown/",
     "excerpt": "Tamil Nadu’s renewable energy landscape is shifting from wind-led growth towards a more diversified mix, with solar now emerging as the largest source of installed capacity. Storage, green hydrogen, bioenergy and renewable-powered mobility are also gaining momentum. However, transmission constraints, and slow and limited progress in wind repowering and offshore wind remain key challenges.\n\nRenewable Watch takes a look at the key industry developments, opportunities and challenges shaping Tamil Nadu’s renewable energy sector…",
     "fetch_mode": "requests",
-    "fetched_at": "2026-12-11T15:15:42+00:00",
+    "fetched_at": "2026-12-12T14:58:37+00:00",
     "translated_title": "探索替代方案:泰米尔纳德邦在风速减缓的情况下扩大其可再生能源视野",
     "tags": [
       "竞对资讯",
@@ -7680,7 +7697,7 @@
     "url": "https://windinsider.com/2026/09/23/ntpc-adds-56-7-mw-wind-capacity-in-gujarat-group-capacity-reaches-91221-mw/",
     "excerpt": "NTPC Limited has announced the commercial operation of 56.7 MW of additional wind power capacity in Gujarat through its renewable energy subsidiaries. The development was disclosed to the BSE Limited and the National Stock Exchange of India Limited in compliance with applicable SEBI regulations.\n\nThe newly commissioned capacities became commercially operational with effect from midnight on September 22, 2026. The additions comprise a 6.3 MW fourth-part capacity of the Vanki Wind Energy Project at Nakhatrana in Kutch district and a 50.4 MW first-part capacity of the Jamjodhpur Wind Energy Project in Jamnagar district.",
     "fetch_mode": "requests",
-    "fetched_at": "2026-12-11T15:19:42+00:00",
+    "fetched_at": "2026-12-12T15:02:12+00:00",
     "translated_title": "NTPC 在古吉拉特邦增加了56.7兆瓦风力发电,集体发电能力达到91 221兆瓦",
     "tags": [
       "竞对资讯"
@@ -7882,7 +7899,7 @@
     "url": "https://windinsider.com/2026/09/22/ntpc-rel-floats-tender-for-600-mw-wind-project-in-andhra-pradesh/",
     "excerpt": "NTPC Renewable Energy Limited (NTPC REL), a subsidiary of NTPC Limited, has invited online bids for the supply and installation of Wind Turbine Generators (WTGs) for a 600 MW Interstate Transmission System (ISTS)-connected wind power project in Kurnool, Andhra Pradesh. The project will comprise 200 wind turbine generators and will be awarded through a domestic competitive bidding process under a single-stage, two-envelope procedure.\n\nThe scope of work includes detailed design, engineering, manufacturing, supply, erection, installation, testing, and commissioning of Approved List of Models and Manufacturers (ALMM) listed wind turbine generators. Each WTG must have a rated capacity of at least",
     "fetch_mode": "requests",
-    "fetched_at": "2026-12-11T15:19:43+00:00",
+    "fetched_at": "2026-12-12T15:02:13+00:00",
     "translated_title": "库尔诺勒600兆瓦风能发电项目招标书",
     "tags": [
       "竞对资讯",
@@ -8131,7 +8148,7 @@
     "url": "https://windinsider.com/2026/09/21/acwa-power-advances-2-6-billion-1-5-gw-kungrad-wind-project-in-uzbekistan/",
     "excerpt": "ACWA Power is advancing the development of its 1.5 GW Kungrad wind project in Uzbekistan’s Karakalpakstan region, following the project’s presentation to President Shavkat Mirziyoyev during his visit to the region. The ceremony marked the launch and commencement of construction of several major development initiatives.\n\nAbid Malik, President of ACWA Central Asia, highlighted the company’s expanding presence in Uzbekistan and the strategic importance of Karakalpakstan in the country’s energy transition. The Kungrad project represents an investment of approximately USD 2.6 billion and is now entering an active construction phase.",
     "fetch_mode": "requests",
-    "fetched_at": "2026-12-11T15:19:44+00:00",
+    "fetched_at": "2026-12-12T15:02:14+00:00",
     "translated_title": "ACWA 电力预付款2.6亿美元 1.5 GW Kungrad Wind 工程在乌兹别克斯坦",
     "tags": [
       "竞对资讯"
@@ -8585,7 +8602,7 @@
     "url": "https://windinsider.com/2026/09/17/nordex-group-secures-91-mw-wind-turbine-order-for-brandenburg-project/",
     "excerpt": "The Nordex Group has received a 91 MW wind turbine order from TEUT Energieprojekte GmbH for a new wind farm in Brandenburg, Germany. The contract also includes a Premium Service agreement covering a period of 20 years.\n\nThe Schönermark-Passow wind farm will be developed near Schwedt/Oder in the Uckermark district of Brandenburg. The project will comprise 13 Nordex N163/6.X wind turbines. Each turbine will have a hub height of 164 metres. Construction activities, along with the delivery and installation of the turbines, are scheduled to begin in September 2027.",
     "fetch_mode": "requests",
-    "fetched_at": "2026-12-11T15:19:45+00:00",
+    "fetched_at": "2026-12-12T15:02:15+00:00",
     "translated_title": "德国Nordex集团安全91兆瓦风电机组",
     "tags": [
       "竞对资讯",
@@ -8769,7 +8786,7 @@
     "url": "https://windinsider.com/2026/09/16/sturdee-energy-acquires-200-mw-masaiti-wind-project-in-zambia/",
     "excerpt": "Sturdee Energy has acquired the 200 MW Masaiti wind project in Zambia’s Copperbelt region, marking an expansion of its renewable energy development portfolio in Africa. The project is currently in the late development stage and is planned to connect to Zambia’s national grid through a nearby 330 kV transmission line operated by ZESCO.\n\nThe acquisition covers project development activities from Upepo Holdings LLC through its local subsidiary, Upepo Energy Zambia. Sturdee Energy will now advance the Masaiti project through the remaining development stages toward financial close and commercial implementation.",
     "fetch_mode": "requests",
-    "fetched_at": "2026-12-11T15:19:47+00:00",
+    "fetched_at": "2026-12-12T15:02:17+00:00",
     "translated_title": "Sturdee 能源扩展,赞比亚200兆瓦Masaiti风力项目",
     "tags": [
       "竞对资讯",
@@ -8790,7 +8807,7 @@
     "url": "https://windinsider.com/2026/09/16/ntpc-renewable-energy-invites-bids-for-215-mw-wind-power-project-in-madhya-pradesh/",
     "excerpt": "NTPC Renewable Energy Limited (NREL), a wholly owned subsidiary of NTPC Limited, has invited bids for the development of a 215 MW wind power project in Madhya Pradesh. The project will be connected to a State Transmission Utility (STU) sub-station and will be developed under a comprehensive engineering, procurement, and construction (EPC) contract.\n\nThe Invitation for Bids (IFB) was issued on September 15, 2026, under Bidding Document No. NRE-CS-5933-003-9. The tender is also listed on the Electronic Tender Services portal under Tender Search Code NTPCREL-2026-TN000037. Eligible domestic entities can participate through a single-stage, two-envelope bidding process involving techno-commercial",
     "fetch_mode": "requests",
-    "fetched_at": "2026-12-11T15:19:46+00:00",
+    "fetched_at": "2026-12-12T15:02:16+00:00",
     "translated_title": "NTPC 邀请中央邦215兆瓦风能项目的投标",
     "tags": [
       "竞对资讯",
@@ -8967,7 +8984,7 @@
     "url": "https://windinsider.com/2026/09/15/masdar-and-taaleri-energia-inaugurate-154-mw-cibuk-2-wind-farm-in-serbia/",
     "excerpt": "Abu Dhabi-based clean energy company Masdar and Finnish renewable energy fund manager Taaleri Energia have inaugurated the 154 MW Čibuk 2 wind farm in Serbia, creating the largest wind power hub in Serbia and the wider Western Balkans.\n\nLocated in the South Banat region, around 40 kilometres from Belgrade, Čibuk 2 operates alongside the 158 MW Čibuk 1 wind farm. Together, the two projects have a combined installed capacity of 312 MW and are expected to generate enough clean electricity to power around 178,800 households.",
     "fetch_mode": "requests",
-    "fetched_at": "2026-12-11T15:19:48+00:00",
+    "fetched_at": "2026-12-12T15:02:19+00:00",
     "translated_title": "新奇布克2风电场:塞尔维亚清洁能源里程碑",
     "tags": [
       "竞对资讯"
@@ -8988,7 +9005,7 @@
     "url": "https://windinsider.com/2026/09/15/ntpc-green-energy-commissions-6-3-mw-second-part-capacity-of-vanki-wind-project-in-gujarat/",
     "excerpt": "NTPC Green Energy Limited (NGEL) has announced the commercial operation of the second part capacity of 6.3 MW of the Vanki Wind Energy Project in Nakhatrana, Kutch, Gujarat. The capacity was declared commercially operational with effect from 00:00 hours on September 13, 2026.\n\nThe project has been developed by NTPC Renewable Energy Limited, a wholly owned subsidiary of NGEL and a step-down subsidiary of NTPC Limited. The declaration marks another addition to the renewable energy portfolio of the NTPC group.",
     "fetch_mode": "requests",
-    "fetched_at": "2026-12-11T15:19:47+00:00",
+    "fetched_at": "2026-12-12T15:02:17+00:00",
     "translated_title": "NTPC 绿色能源通过新项目扩大风能",
     "tags": [
       "竞对资讯"
