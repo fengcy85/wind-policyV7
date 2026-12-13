@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-12T15:05:00+00:00",
+  "generated_at": "2026-12-13T14:01:01+00:00",
   "period": {
     "days": 7,
-    "start": "2026-12-06",
-    "end": "2026-12-12"
+    "start": "2026-12-07",
+    "end": "2026-12-13"
   },
   "selection_note": "仅从六类战略监测新闻中自动精选：政策与机制优先，其次为重大招标、竞对项目、电网与审批节点。",
   "count": 8,
@@ -96,7 +96,7 @@
     {
       "country": "哈萨克斯坦",
       "source_name": "QazaqGreen",
-      "title": "Construction is underway on a 500 MW wind farm on Egypt's Red Sea coast",
+      "title": "24.11.2026 Construction is underway on a 500 MW wind farm on Egypt's Red Sea coast",
       "translated_title": "24.11.2026 埃及红海沿岸500兆瓦风力场正在建造中",
       "published_at": "2026-12-11",
       "url": "https://qazaqgreen.com/en/news/world/4029/",
@@ -117,7 +117,7 @@
     {
       "country": "哈萨克斯坦",
       "source_name": "QazaqGreen",
-      "title": "Neoenergia to place batteries next to its wind and solar plants in Brazil",
+      "title": "08.12.2026 Neoenergia to place batteries next to its wind and solar plants in Brazil",
       "translated_title": "2026年12月8日,Neoenergia在巴西风能和太阳能厂旁边放置电池",
       "published_at": "2026-12-11",
       "url": "https://qazaqgreen.com/en/news/world/4041/",
@@ -140,7 +140,7 @@
     {
       "country": "哈萨克斯坦",
       "source_name": "QazaqGreen",
-      "title": "Denmark raises support ceiling for Nordsøen Syd offshore wind farm",
+      "title": "11.12.2026 Denmark raises support ceiling for Nordsøen Syd offshore wind farm",
       "translated_title": "丹麦提高Nordsøen Syd岸外风力场的支助上限",
       "published_at": "2026-12-11",
       "url": "https://qazaqgreen.com/en/news/world/4063/",
