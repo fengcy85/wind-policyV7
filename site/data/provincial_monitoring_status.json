@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T13:53:59.399907+00:00",
+  "generated_at": "2026-12-14T14:13:16.221296+00:00",
   "warning": "国内不强制证明整段时间覆盖；已发现政策和正常目录读取才是采集结果，媒体线索不是官方法规，仍需留意漏抓风险",
   "province_count": 31,
   "provinces": [
@@ -203,12 +203,17 @@
       "official_sources_scanned": 4,
       "official_sources_with_saved_history": 4,
       "verified_official_catalogues": 0,
-      "readable_official_catalogues": 2,
-      "successful_source_feeds": 2,
+      "readable_official_catalogues": 1,
+      "successful_source_feeds": 1,
       "domestic_date_coverage_required": false,
       "official_policy_records": 7,
       "media_clues": 0,
       "issues": [
+        {
+          "name": "辽宁省工信厅",
+          "status": "connection_error",
+          "reason": "官方来源网络不可达；待境内外执行端比对；提醒：动态分页/日期排序不完整"
+        },
         {
           "name": "辽宁省人民政府",
           "status": "needs_adapter",
@@ -666,7 +671,7 @@
       "readable_official_catalogues": 6,
       "successful_source_feeds": 6,
       "domestic_date_coverage_required": false,
-      "official_policy_records": 14,
+      "official_policy_records": 15,
       "media_clues": 2,
       "issues": []
     },
@@ -684,7 +689,7 @@
       "contract_configured": true,
       "source_count": 3,
       "live_verified": false,
-      "status": "pending_or_blocked",
+      "status": "media_clues_only",
       "official_sources_scanned": 3,
       "official_sources_with_saved_history": 3,
       "verified_official_catalogues": 0,
@@ -692,7 +697,7 @@
       "successful_source_feeds": 0,
       "domestic_date_coverage_required": false,
       "official_policy_records": 0,
-      "media_clues": 0,
+      "media_clues": 1,
       "issues": [
         {
           "name": "广西省发改委",
