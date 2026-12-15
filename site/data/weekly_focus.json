@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-14T14:20:52+00:00",
+  "generated_at": "2026-12-15T19:51:46+00:00",
   "period": {
     "days": 7,
-    "start": "2026-12-08",
-    "end": "2026-12-14"
+    "start": "2026-12-09",
+    "end": "2026-12-15"
   },
   "selection_note": "仅从六类战略监测新闻中自动精选：政策与机制优先，其次为重大招标、竞对项目、电网与审批节点。",
   "count": 8,
@@ -99,7 +99,7 @@
       "source_name": "QazaqGreen",
       "title": "Germany could connect up to 53.8 GW of offshore wind by 2038",
       "translated_title": "德国到2038年可连通高达53.8千兆瓦的近海风能",
-      "published_at": "2026-12-14",
+      "published_at": "2026-12-15",
       "url": "https://qazaqgreen.com/en/news/world/4064/",
       "tags": [
         "电网建设"
@@ -117,33 +117,32 @@
     {
       "country": "全球",
       "source_name": "Recharge",
-      "title": "Vestas sees 2GW move closer after record wind tender",
-      "translated_title": "Vestas看到2GW在创纪录的风温后移动得更近",
-      "published_at": "2026-12-10",
-      "url": "https://www.rechargenews.com/finance/vestas-sees-2gw-move-closer-after-record-wind-tender/2-1-2087142",
+      "title": "Orsted wins 840MW in Taiwan offshore wind auction",
+      "translated_title": "Orsted在台湾岸外风能拍卖中胜出840MW",
+      "published_at": "2026-12-15",
+      "url": "https://www.rechargenews.com/offshore-wind/orsted-wins-840mw-in-taiwan-offshore-wind-auction/2-1-2089004",
       "tags": [
         "竞对资讯",
         "招标采购"
       ],
       "competitors": [
-        "Vestas",
-        "GE Vernova"
+        "Orsted"
       ],
-      "monitor_reason": "招标/采购节点 · 竞对项目动态 · GW级项目 · 标题明确风电",
+      "monitor_reason": "招标/采购节点 · 竞对项目动态 · 500MW+项目 · 标题明确风电",
       "signals": [
-        "2 GW",
+        "840 MW",
         "竞对资讯",
         "招标采购"
       ],
       "rank": 5,
-      "importance_reason": "2 GW · 竞对资讯 · 招标采购"
+      "importance_reason": "840 MW · 竞对资讯 · 招标采购"
     },
     {
       "country": "哈萨克斯坦",
       "source_name": "QazaqGreen",
-      "title": "08.12.2026 Neoenergia to place batteries next to its wind and solar plants in Brazil",
+      "title": "Neoenergia to place batteries next to its wind and solar plants in Brazil",
       "translated_title": "2026年12月8日,Neoenergia在巴西风能和太阳能厂旁边放置电池",
-      "published_at": "2026-12-14",
+      "published_at": "2026-12-15",
       "url": "https://qazaqgreen.com/en/news/world/4041/",
       "tags": [
         "竞对资讯",
@@ -164,9 +163,9 @@
     {
       "country": "哈萨克斯坦",
       "source_name": "QazaqGreen",
-      "title": "Denmark raises support ceiling for Nordsøen Syd offshore wind farm",
+      "title": "11.12.2026 Denmark raises support ceiling for Nordsøen Syd offshore wind farm",
       "translated_title": "丹麦提高Nordsøen Syd岸外风力场的支助上限",
-      "published_at": "2026-12-14",
+      "published_at": "2026-12-15",
       "url": "https://qazaqgreen.com/en/news/world/4063/",
       "tags": [
         "招标采购"

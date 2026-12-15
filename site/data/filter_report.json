@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-14T14:20:52+00:00",
-  "before": 559,
-  "kept": 504,
-  "filtered_out": 55,
+  "generated_at": "2026-12-15T19:51:46+00:00",
+  "before": 565,
+  "kept": 508,
+  "filtered_out": 57,
   "tag_counts": {
-    "竞对资讯": 423,
-    "招标采购": 125,
-    "市场机制": 20,
+    "竞对资讯": 424,
+    "招标采购": 127,
+    "审批政策": 58,
     "电网建设": 37,
-    "审批政策": 57,
+    "市场机制": 20,
     "宏观政策": 5
   },
   "rejected_examples": [
@@ -118,20 +118,20 @@
       ]
     },
     {
-      "title": "Khởi công dự án Điện gió Tây Hồ - Chư Prông và Điện mặt trời nổi Bàu Cạn (tại Gia Lai)",
+      "title": "Nhà máy Điện gió Công Hải 1 (giai đoạn 2) chính thức hòa lưới điện quốc gia",
       "source_name": "Tạp chí Năng lượng Việt Nam（越南能源杂志）",
       "published_at": "2026-11-18",
-      "url": "https://nangluongvietnam.vn/khoi-cong-du-an-dien-gio-tay-ho-chu-prong-va-dien-mat-troi-noi-bau-can-tai-gia-lai-36938.html",
+      "url": "https://nangluongvietnam.vn/nha-may-dien-gio-cong-hai-1-giai-doan-2-chinh-thuc-hoa-luoi-dien-quoc-gia-36939.html",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
       ]
     },
     {
-      "title": "Nhà máy Điện gió Công Hải 1 (giai đoạn 2) chính thức hòa lưới điện quốc gia",
+      "title": "Khởi công dự án Điện gió Tây Hồ - Chư Prông và Điện mặt trời nổi Bàu Cạn (tại Gia Lai)",
       "source_name": "Tạp chí Năng lượng Việt Nam（越南能源杂志）",
       "published_at": "2026-11-18",
-      "url": "https://nangluongvietnam.vn/nha-may-dien-gio-cong-hai-1-giai-doan-2-chinh-thuc-hoa-luoi-dien-quoc-gia-36939.html",
+      "url": "https://nangluongvietnam.vn/khoi-cong-du-an-dien-gio-tay-ho-chu-prong-va-dien-mat-troi-noi-bau-can-tai-gia-lai-36938.html",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -295,7 +295,7 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-10",
-      "url": "https://renewablewatch.in/2026/06/29/renewables-impact-assessing-power-system-resilience-in-non-eu-mediterranean-countries/",
+      "url": "https://renewablewatch.in/2026/07/30/grid-reforms-enabling-south-africas-energy-transition/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -304,7 +304,7 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-10",
-      "url": "https://renewablewatch.in/2026/07/30/grid-reforms-enabling-south-africas-energy-transition/",
+      "url": "https://renewablewatch.in/2026/06/29/renewables-impact-assessing-power-system-resilience-in-non-eu-mediterranean-countries/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -328,10 +328,30 @@
       ]
     },
     {
+      "title": "Datta Infra Group Signs 100 MW Wind PPA with SJVN - Asia Pacific | Energetica India Magazine",
+      "source_name": "Energetica India – Wind Power",
+      "published_at": "2026-11-09",
+      "url": "https://www.energetica-india.net/news/datta-infra-group-signs-100-mw-wind-ppa-with-sjvn",
+      "reasons": [
+        "无六类监测标签",
+        "标题明确风电"
+      ]
+    },
+    {
       "title": "Khởi công dự án Nhà máy Điện gió Vân Canh 2 (tỉnh Gia Lai)",
       "source_name": "Tạp chí Năng lượng Việt Nam（越南能源杂志）",
       "published_at": "2026-11-07",
       "url": "https://nangluongvietnam.vn/khoi-cong-du-an-nha-may-dien-gio-van-canh-2-tinh-gia-lai-36884.html",
+      "reasons": [
+        "无六类监测标签",
+        "标题明确风电"
+      ]
+    },
+    {
+      "title": "Datta Infra Signs 110 MW Wind PPA with SJVN - Asia Pacific | Energetica India Magazine",
+      "source_name": "Energetica India – Wind Power",
+      "published_at": "2026-11-06",
+      "url": "https://www.energetica-india.net/news/datta-infra-signs-110-mw-wind-ppa-with-sjvn",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -478,15 +498,6 @@
       ]
     },
     {
-      "title": "SEMINARIO VIA - 9 Dicembre 2026 - ANEV",
-      "source_name": "ANEV",
-      "published_at": "2026-09-29",
-      "url": "https://www.anev.org/2026/09/29/seminario-via-9-dicembre-2026/",
-      "reasons": [
-        "风电相关性不足"
-      ]
-    },
-    {
       "title": "Wind Offshore - CORSO DI FORMAZIONE 4/2026 - ANEV",
       "source_name": "ANEV",
       "published_at": "2026-09-29",
@@ -494,6 +505,15 @@
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
+      ]
+    },
+    {
+      "title": "SEMINARIO VIA - 9 Dicembre 2026 - ANEV",
+      "source_name": "ANEV",
+      "published_at": "2026-09-29",
+      "url": "https://www.anev.org/2026/09/29/seminario-via-9-dicembre-2026/",
+      "reasons": [
+        "风电相关性不足"
       ]
     },
     {
