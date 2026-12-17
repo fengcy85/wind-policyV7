@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T12:04:45+00:00",
+  "generated_at": "2026-12-17T06:08:05+00:00",
   "period": {
     "days": 7,
-    "start": "2026-12-10",
-    "end": "2026-12-16"
+    "start": "2026-12-11",
+    "end": "2026-12-17"
   },
   "selection_note": "仅从六类战略监测新闻中自动精选：政策与机制优先，其次为重大招标、竞对项目、电网与审批节点。",
   "count": 8,
@@ -99,7 +99,7 @@
       "source_name": "QazaqGreen",
       "title": "11.12.2026 Germany could connect up to 53.8 GW of offshore wind by 2038",
       "translated_title": "德国到2038年可连通高达53.8千兆瓦的近海风能",
-      "published_at": "2026-12-15",
+      "published_at": "2026-12-17",
       "url": "https://qazaqgreen.com/en/news/world/4064/",
       "tags": [
         "电网建设"
@@ -113,6 +113,29 @@
       ],
       "rank": 4,
       "importance_reason": "53.8 GW · 电网建设 · 项目涉及电网/送出"
+    },
+    {
+      "country": "哈萨克斯坦",
+      "source_name": "QazaqGreen",
+      "title": "08.12.2026 Neoenergia to place batteries next to its wind and solar plants in Brazil",
+      "translated_title": "2026年12月8日,Neoenergia在巴西风能和太阳能厂旁边放置电池",
+      "published_at": "2026-12-17",
+      "url": "https://qazaqgreen.com/en/news/world/4041/",
+      "tags": [
+        "竞对资讯",
+        "招标采购"
+      ],
+      "competitors": [
+        "Iberdrola"
+      ],
+      "monitor_reason": "正文含招标/采购 · 竞对项目动态 · 标题明确风电",
+      "signals": [
+        "210 MW",
+        "竞对资讯",
+        "招标采购"
+      ],
+      "rank": 5,
+      "importance_reason": "210 MW · 竞对资讯 · 招标采购"
     },
     {
       "country": "全球",
@@ -134,38 +157,15 @@
         "竞对资讯",
         "招标采购"
       ],
-      "rank": 5,
-      "importance_reason": "840 MW · 竞对资讯 · 招标采购"
-    },
-    {
-      "country": "哈萨克斯坦",
-      "source_name": "QazaqGreen",
-      "title": "Neoenergia to place batteries next to its wind and solar plants in Brazil",
-      "translated_title": "2026年12月8日,Neoenergia在巴西风能和太阳能厂旁边放置电池",
-      "published_at": "2026-12-15",
-      "url": "https://qazaqgreen.com/en/news/world/4041/",
-      "tags": [
-        "竞对资讯",
-        "招标采购"
-      ],
-      "competitors": [
-        "Iberdrola"
-      ],
-      "monitor_reason": "正文含招标/采购 · 竞对项目动态 · 标题明确风电",
-      "signals": [
-        "210 MW",
-        "竞对资讯",
-        "招标采购"
-      ],
       "rank": 6,
-      "importance_reason": "210 MW · 竞对资讯 · 招标采购"
+      "importance_reason": "840 MW · 竞对资讯 · 招标采购"
     },
     {
       "country": "哈萨克斯坦",
       "source_name": "QazaqGreen",
       "title": "11.12.2026 Denmark raises support ceiling for Nordsøen Syd offshore wind farm",
       "translated_title": "丹麦提高Nordsøen Syd岸外风力场的支助上限",
-      "published_at": "2026-12-15",
+      "published_at": "2026-12-17",
       "url": "https://qazaqgreen.com/en/news/world/4063/",
       "tags": [
         "招标采购"
