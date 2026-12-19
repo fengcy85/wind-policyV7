@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T05:38:14+00:00",
+  "generated_at": "2026-12-19T05:28:48+00:00",
   "period": {
     "days": 7,
-    "start": "2026-12-12",
-    "end": "2026-12-18"
+    "start": "2026-12-13",
+    "end": "2026-12-19"
   },
   "selection_note": "仅从六类战略监测新闻中自动精选：政策与机制优先，其次为重大招标、竞对项目、电网与审批节点。",
   "count": 7,
@@ -17,9 +17,9 @@
   ],
   "tag_counts": {
     "竞对资讯": 5,
-    "招标采购": 4,
+    "招标采购": 3,
     "市场机制": 1,
-    "电网建设": 1,
+    "电网建设": 2,
     "宏观政策": 0,
     "审批政策": 1
   },
@@ -98,54 +98,36 @@
       "importance_reason": "135 MW · 竞对资讯 · 审批政策"
     },
     {
-      "country": "哈萨克斯坦",
-      "source_name": "QazaqGreen",
-      "title": "11.12.2026 Germany could connect up to 53.8 GW of offshore wind by 2038",
-      "translated_title": "德国到2038年可连通高达53.8千兆瓦的近海风能",
-      "published_at": "2026-12-17",
-      "url": "https://qazaqgreen.com/en/news/world/4064/",
-      "tags": [
-        "电网建设"
-      ],
-      "competitors": [],
-      "monitor_reason": "项目涉及电网/送出 · GW级项目 · 标题明确风电",
-      "signals": [
-        "53.8 GW",
-        "电网建设",
-        "项目涉及电网/送出"
-      ],
-      "rank": 4,
-      "importance_reason": "53.8 GW · 电网建设 · 项目涉及电网/送出"
-    },
-    {
       "country": "全球",
       "source_name": "Recharge",
-      "title": "Orsted tipped for success in Taiwan offshore wind auction",
-      "translated_title": "在台湾岸外风情拍卖会上 被吹的风声所吸引",
-      "published_at": "2026-12-14",
-      "url": "https://www.rechargenews.com/auctions/orsted-tipped-for-success-in-taiwan-offshore-wind-auction/2-1-2088249",
+      "title": "Orsted hits 1.8GW finish line to cap big week in Asia offshore wind 18.12.2026",
+      "translated_title": "Orsted 命中1.8GW终点 亚洲岸外风大周封顶 2026年12月18日",
+      "published_at": "2026-12-18",
+      "url": "https://www.rechargenews.com/offshore-wind/orsted-hits-1-8gw-finish-line-to-cap-big-week-in-asia/2-1-2091114",
       "tags": [
         "竞对资讯",
-        "招标采购"
+        "电网建设"
       ],
       "competitors": [
-        "Orsted"
+        "Orsted",
+        "TotalEnergies",
+        "Skyborn"
       ],
-      "monitor_reason": "招标/采购节点 · 竞对项目动态 · GW级项目 · 标题明确风电",
+      "monitor_reason": "项目涉及电网/送出 · 竞对项目动态 · GW级项目 · 标题明确风电",
       "signals": [
-        "13 GW",
+        "1.8 GW",
         "竞对资讯",
-        "招标采购"
+        "电网建设"
       ],
-      "rank": 5,
-      "importance_reason": "13 GW · 竞对资讯 · 招标采购"
+      "rank": 4,
+      "importance_reason": "1.8 GW · 竞对资讯 · 电网建设"
     },
     {
       "country": "哈萨克斯坦",
       "source_name": "QazaqGreen",
       "title": "08.12.2026 Neoenergia to place batteries next to its wind and solar plants in Brazil",
       "translated_title": "2026年12月8日,Neoenergia在巴西风能和太阳能厂旁边放置电池",
-      "published_at": "2026-12-17",
+      "published_at": "2026-12-18",
       "url": "https://qazaqgreen.com/en/news/world/4041/",
       "tags": [
         "竞对资讯",
@@ -160,7 +142,7 @@
         "竞对资讯",
         "招标采购"
       ],
-      "rank": 6,
+      "rank": 5,
       "importance_reason": "210 MW · 竞对资讯 · 招标采购"
     },
     {
@@ -168,7 +150,7 @@
       "source_name": "QazaqGreen",
       "title": "11.12.2026 Denmark raises support ceiling for Nordsøen Syd offshore wind farm",
       "translated_title": "丹麦提高Nordsøen Syd岸外风力场的支助上限",
-      "published_at": "2026-12-17",
+      "published_at": "2026-12-18",
       "url": "https://qazaqgreen.com/en/news/world/4063/",
       "tags": [
         "招标采购"
@@ -180,8 +162,28 @@
         "招标采购",
         "正文含招标/采购"
       ],
-      "rank": 7,
+      "rank": 6,
       "importance_reason": "1 GW · 招标采购 · 正文含招标/采购"
+    },
+    {
+      "country": "哈萨克斯坦",
+      "source_name": "QazaqGreen",
+      "title": "11.12.2026 Germany could connect up to 53.8 GW of offshore wind by 2038",
+      "translated_title": "德国到2038年可连通高达53.8千兆瓦的近海风能",
+      "published_at": "2026-12-18",
+      "url": "https://qazaqgreen.com/en/news/world/4064/",
+      "tags": [
+        "电网建设"
+      ],
+      "competitors": [],
+      "monitor_reason": "项目涉及电网/送出 · GW级项目 · 标题明确风电",
+      "signals": [
+        "53.8 GW",
+        "电网建设",
+        "项目涉及电网/送出"
+      ],
+      "rank": 7,
+      "importance_reason": "53.8 GW · 电网建设 · 项目涉及电网/送出"
     }
   ]
 }
