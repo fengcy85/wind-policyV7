@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T05:41:53+00:00",
+  "generated_at": "2026-12-21T05:57:41+00:00",
   "period": {
     "days": 7,
-    "start": "2026-12-14",
-    "end": "2026-12-20"
+    "start": "2026-12-15",
+    "end": "2026-12-21"
   },
   "selection_note": "仅从六类战略监测新闻中自动精选：政策与机制优先，其次为重大招标、竞对项目、电网与审批节点。",
-  "count": 7,
+  "count": 6,
   "tag_order": [
     "竞对资讯",
     "招标采购",
@@ -16,10 +16,10 @@
     "审批政策"
   ],
   "tag_counts": {
-    "竞对资讯": 5,
-    "招标采购": 3,
+    "竞对资讯": 3,
+    "招标采购": 5,
     "市场机制": 1,
-    "电网建设": 2,
+    "电网建设": 1,
     "宏观政策": 0,
     "审批政策": 1
   },
@@ -27,25 +27,26 @@
     {
       "country": "全球",
       "source_name": "Recharge",
-      "title": "TotalEnergies takes major stake in wind giant to tap data centre power market",
-      "translated_title": "能源在风力巨头中占据重要地位,开发数据中心电力市场",
-      "published_at": "2026-12-14",
-      "url": "https://www.rechargenews.com/onshore-wind/totalenergies-takes-major-stake-in-wind-giant-to-tap-data-centre-power-market/2-1-2088399",
+      "title": "Burnham's 10-year plan: six takeaways for the UK's wind and power sector",
+      "translated_title": "伯纳姆的十年计划:英国风电部门六次外卖",
+      "published_at": "2026-12-17",
+      "url": "https://www.rechargenews.com/analysis/burnhams-10-year-plan-six-takeaways-for-the-uks-wind-and-power-sector/2-1-2090802",
       "tags": [
         "竞对资讯",
+        "招标采购",
         "市场机制"
       ],
       "competitors": [
-        "TotalEnergies"
+        "ReNew"
       ],
-      "monitor_reason": "电价/市场机制 · 竞对项目动态 · GW级项目 · 标题明确风电",
+      "monitor_reason": "正文含招标/采购 · 政策正文涉及市场机制 · 竞对项目动态 · 标题明确风电",
       "signals": [
-        "3 GW",
         "竞对资讯",
-        "市场机制"
+        "招标采购",
+        "ReNew"
       ],
       "rank": 1,
-      "importance_reason": "3 GW · 竞对资讯 · 市场机制"
+      "importance_reason": "竞对资讯 · 招标采购 · ReNew"
     },
     {
       "country": "全球",
@@ -74,53 +75,45 @@
       "importance_reason": "1.3 GW · 竞对资讯 · 招标采购"
     },
     {
-      "country": "印度",
-      "source_name": "Energetica India – Wind Power",
-      "title": "Renewable energy > Wind Power - News | Energetica India Magazine",
-      "translated_title": "可再生能源 > 风能 -- -- 新闻 -- -- 印度能源杂志",
-      "published_at": "2026-12-14",
-      "url": "https://www.energetica-india.net/news/renewable-energy/wind-power?page=176",
-      "tags": [
-        "竞对资讯",
-        "审批政策"
-      ],
-      "competitors": [
-        "Suzlon",
-        "ReNew"
-      ],
-      "monitor_reason": "正文涉及审批/许可 · 竞对项目动态 · 标题明确风电",
-      "signals": [
-        "135 MW",
-        "竞对资讯",
-        "审批政策"
-      ],
-      "rank": 3,
-      "importance_reason": "135 MW · 竞对资讯 · 审批政策"
-    },
-    {
       "country": "全球",
       "source_name": "Recharge",
-      "title": "Orsted hits 1.8GW finish line to cap big week in Asia offshore wind 18.12.2026",
-      "translated_title": "Orsted 命中1.8GW终点 亚洲岸外风大周封顶 2026年12月18日",
-      "published_at": "2026-12-18",
-      "url": "https://www.rechargenews.com/offshore-wind/orsted-hits-1-8gw-finish-line-to-cap-big-week-in-asia/2-1-2091114",
+      "title": "Offshore wind FIDs to surge in 2027: report",
+      "translated_title": "2027年近海风速激增:报告",
+      "published_at": "2026-12-15",
+      "url": "https://www.rechargenews.com/offshore-wind/offshore-wind-fids-to-surge-in-2027-report/2-1-2088941",
       "tags": [
-        "竞对资讯",
-        "电网建设"
+        "招标采购",
+        "审批政策"
       ],
-      "competitors": [
-        "Orsted",
-        "TotalEnergies",
-        "Skyborn"
-      ],
-      "monitor_reason": "项目涉及电网/送出 · 竞对项目动态 · GW级项目 · 标题明确风电",
+      "competitors": [],
+      "monitor_reason": "正文含招标/采购 · 正文涉及审批/许可 · 标题明确风电",
       "signals": [
-        "1.8 GW",
-        "竞对资讯",
+        "招标采购",
+        "审批政策",
+        "正文含招标/采购"
+      ],
+      "rank": 3,
+      "importance_reason": "招标采购 · 审批政策 · 正文含招标/采购"
+    },
+    {
+      "country": "哈萨克斯坦",
+      "source_name": "QazaqGreen",
+      "title": "11.12.2026 Germany could connect up to 53.8 GW of offshore wind by 2038",
+      "translated_title": "德国到2038年可连通高达53.8千兆瓦的近海风能",
+      "published_at": "2026-12-21",
+      "url": "https://qazaqgreen.com/en/news/world/4064/",
+      "tags": [
         "电网建设"
+      ],
+      "competitors": [],
+      "monitor_reason": "项目涉及电网/送出 · GW级项目 · 标题明确风电",
+      "signals": [
+        "53.8 GW",
+        "电网建设",
+        "项目涉及电网/送出"
       ],
       "rank": 4,
-      "importance_reason": "1.8 GW · 竞对资讯 · 电网建设"
+      "importance_reason": "53.8 GW · 电网建设 · 项目涉及电网/送出"
     },
     {
       "country": "哈萨克斯坦",
@@ -150,7 +143,7 @@
       "source_name": "QazaqGreen",
       "title": "11.12.2026 Denmark raises support ceiling for Nordsøen Syd offshore wind farm",
       "translated_title": "丹麦提高Nordsøen Syd岸外风力场的支助上限",
-      "published_at": "2026-12-18",
+      "published_at": "2026-12-21",
       "url": "https://qazaqgreen.com/en/news/world/4063/",
       "tags": [
         "招标采购"
@@ -164,26 +157,6 @@
       ],
       "rank": 6,
       "importance_reason": "1 GW · 招标采购 · 正文含招标/采购"
-    },
-    {
-      "country": "哈萨克斯坦",
-      "source_name": "QazaqGreen",
-      "title": "11.12.2026 Germany could connect up to 53.8 GW of offshore wind by 2038",
-      "translated_title": "德国到2038年可连通高达53.8千兆瓦的近海风能",
-      "published_at": "2026-12-18",
-      "url": "https://qazaqgreen.com/en/news/world/4064/",
-      "tags": [
-        "电网建设"
-      ],
-      "competitors": [],
-      "monitor_reason": "项目涉及电网/送出 · GW级项目 · 标题明确风电",
-      "signals": [
-        "53.8 GW",
-        "电网建设",
-        "项目涉及电网/送出"
-      ],
-      "rank": 7,
-      "importance_reason": "53.8 GW · 电网建设 · 项目涉及电网/送出"
     }
   ]
 }
