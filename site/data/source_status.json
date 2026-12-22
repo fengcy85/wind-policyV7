@@ -7,7 +7,7 @@
     "adapter": "Wind Power 专栏 + RSS + 站内搜索",
     "status": "success",
     "found_count": 12,
-    "checked_at": "2026-12-21T05:50:23+00:00",
+    "checked_at": "2026-12-22T06:55:33+00:00",
     "error": "",
     "attempts": [
       {
@@ -43,16 +43,16 @@
     "name": "Energetica India – Wind Power",
     "role": "风电行业/项目",
     "adapter": "Wind Power 专栏 + 链接纠正",
-    "status": "no_news",
-    "found_count": 0,
-    "checked_at": "2026-12-21T05:50:24+00:00",
+    "status": "success",
+    "found_count": 12,
+    "checked_at": "2026-12-22T06:55:44+00:00",
     "error": "",
     "attempts": [
       {
         "strategy": "entry:requests",
         "url": "https://www.energetica-india.net/news/renewable-energy/wind-power",
         "ok": true,
-        "candidates": 0
+        "candidates": 20
       }
     ],
     "strategic_kept_total": 28
@@ -65,7 +65,7 @@
     "adapter": "News 列表 + 详情页核验 + 标题过滤",
     "status": "success",
     "found_count": 5,
-    "checked_at": "2026-12-21T05:50:40+00:00",
+    "checked_at": "2026-12-22T06:56:01+00:00",
     "error": "",
     "attempts": [
       {
@@ -85,27 +85,20 @@
     "adapter": "All News + Chromium 强制渲染 + 详情页风电过滤",
     "status": "no_news",
     "found_count": 0,
-    "checked_at": "2026-12-21T05:51:54+00:00",
+    "checked_at": "2026-12-22T06:56:12+00:00",
     "error": "",
     "attempts": [
       {
         "strategy": "entry:browser",
         "url": "https://gov.uz/en/minenergy/news/news",
         "ok": true,
-        "candidates": 20
+        "candidates": 0
       },
       {
         "strategy": "entry:browser",
         "url": "https://gov.uz/en/minenergy",
         "ok": true,
-        "candidates": 19
-      },
-      {
-        "strategy": "budget",
-        "url": "",
-        "ok": true,
-        "candidates": 0,
-        "note": "单站达到时间上限，已停止继续深挖。"
+        "candidates": 0
       }
     ],
     "strategic_kept_total": 2
@@ -118,7 +111,7 @@
     "adapter": "News + RSS + 站内搜索",
     "status": "no_news",
     "found_count": 0,
-    "checked_at": "2026-12-21T05:52:42+00:00",
+    "checked_at": "2026-12-22T06:57:15+00:00",
     "error": "",
     "attempts": [
       {
@@ -143,7 +136,7 @@
         "strategy": "search",
         "url": "https://powerphilippines.com/?s=offshore+wind",
         "ok": false,
-        "error": "RetryError: HTTPSConnectionPool(host='powerphilippines.com', port=443): Max retries exceeded with url: /?s=offshore+wind (Caused by ResponseError('too many 503 error responses'))"
+        "error": "ConnectionError: HTTPSConnectionPool(host='powerphilippines.com', port=443): Max retries exceeded with url: /?s=offshore+wind (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='powerphilippines.com', port=443): Read timed out. (read timeout=15)\"))"
       }
     ],
     "strategic_kept_total": 0
@@ -156,7 +149,7 @@
     "adapter": "可再生能源栏目 + 越南语关键词 + 单层文章链接识别",
     "status": "success",
     "found_count": 10,
-    "checked_at": "2026-12-21T05:52:56+00:00",
+    "checked_at": "2026-12-22T06:57:30+00:00",
     "error": "",
     "attempts": [
       {
@@ -174,29 +167,28 @@
     "name": "MME",
     "role": "政府政策/规划",
     "adapter": "MME Notícias + 葡语站内搜索 + 浏览器兜底",
-    "status": "no_news",
-    "found_count": 0,
-    "checked_at": "2026-12-21T05:54:40+00:00",
+    "status": "success",
+    "found_count": 1,
+    "checked_at": "2026-12-22T06:57:52+00:00",
     "error": "",
     "attempts": [
       {
-        "strategy": "entry",
+        "strategy": "entry:requests",
         "url": "https://www.gov.br/mme/pt-br/assuntos/noticias",
-        "ok": false,
-        "error": "RuntimeError: requests=HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /mme/pt-br/assuntos/noticias (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")); browser=Page.goto: Timeout 22000ms exceeded.\nCall log:\n  - navigating to \"https://www.gov.br/mme/pt-br/assuntos/noticias\", waiting until \"domcontentloaded\"\n"
-      },
-      {
-        "strategy": "search",
-        "url": "https://www.gov.br/mme/pt-br/@@search?SearchableText=energia+eolica",
-        "ok": false,
-        "error": "RuntimeError: requests=HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /mme/pt-br/@@search?SearchableText=energia+eolica (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")); browser=Page.goto: Timeout 22000ms exceeded.\nCall log:\n  - navigating to \"https://www.gov.br/mme/pt-br/@@search?SearchableText=energia+eolica\", waiting until \"domcontentloaded\"\n"
-      },
-      {
-        "strategy": "budget",
-        "url": "",
         "ok": true,
-        "candidates": 0,
-        "note": "单站达到时间上限，已停止继续深挖。"
+        "candidates": 20
+      },
+      {
+        "strategy": "search:requests",
+        "url": "https://www.gov.br/mme/pt-br/@@search?SearchableText=energia+eolica",
+        "ok": true,
+        "candidates": 1
+      },
+      {
+        "strategy": "search:requests",
+        "url": "https://www.gov.br/mme/pt-br/@@search?SearchableText=eolica",
+        "ok": true,
+        "candidates": 1
       }
     ],
     "strategic_kept_total": 1
@@ -209,7 +201,7 @@
     "adapter": "首页 + RSS + 站内搜索",
     "status": "no_news",
     "found_count": 0,
-    "checked_at": "2026-12-21T05:55:02+00:00",
+    "checked_at": "2026-12-22T06:58:28+00:00",
     "error": "",
     "attempts": [
       {
@@ -247,7 +239,7 @@
     "adapter": "News + RSS + 站内搜索",
     "status": "success",
     "found_count": 12,
-    "checked_at": "2026-12-21T05:55:13+00:00",
+    "checked_at": "2026-12-22T06:58:39+00:00",
     "error": "",
     "attempts": [
       {
@@ -285,7 +277,7 @@
     "adapter": "Media & News 列表 + 日期提示 + 详情页兜底",
     "status": "success",
     "found_count": 12,
-    "checked_at": "2026-12-21T05:55:24+00:00",
+    "checked_at": "2026-12-22T06:58:49+00:00",
     "error": "",
     "attempts": [
       {
@@ -305,7 +297,7 @@
     "adapter": "News + Chromium 动态渲染 + 宽入口详情核验",
     "status": "no_news",
     "found_count": 0,
-    "checked_at": "2026-12-21T05:55:46+00:00",
+    "checked_at": "2026-12-22T06:59:12+00:00",
     "error": "",
     "attempts": [
       {
@@ -331,7 +323,7 @@
     "adapter": "Wind 专栏",
     "status": "success",
     "found_count": 12,
-    "checked_at": "2026-12-21T05:55:58+00:00",
+    "checked_at": "2026-12-22T06:59:25+00:00",
     "error": "",
     "attempts": [
       {
@@ -349,40 +341,40 @@
     "name": "ANEV",
     "role": "风电行业/政策",
     "adapter": "NEWS + Comunicati Stampa + 意大利语搜索",
-    "status": "no_news",
-    "found_count": 0,
-    "checked_at": "2026-12-21T05:56:01+00:00",
+    "status": "success",
+    "found_count": 5,
+    "checked_at": "2026-12-22T06:59:49+00:00",
     "error": "",
     "attempts": [
       {
         "strategy": "rss",
         "url": "https://www.anev.org/feed/",
         "ok": true,
-        "candidates": 0
+        "candidates": 10
       },
       {
         "strategy": "entry:requests",
         "url": "https://www.anev.org/category/notizie/",
         "ok": true,
-        "candidates": 0
+        "candidates": 13
       },
       {
         "strategy": "entry:requests",
         "url": "https://www.anev.org/category/comunicati-stampa/",
         "ok": true,
-        "candidates": 0
+        "candidates": 13
       },
       {
         "strategy": "search:requests",
         "url": "https://www.anev.org/?s=eolico",
         "ok": true,
-        "candidates": 0
+        "candidates": 11
       },
       {
         "strategy": "search:requests",
         "url": "https://www.anev.org/?s=eolica",
         "ok": true,
-        "candidates": 0
+        "candidates": 13
       }
     ],
     "strategic_kept_total": 0
@@ -395,7 +387,7 @@
     "adapter": "Latest + 首页 + 浏览器兜底（不绕过付费墙）",
     "status": "success",
     "found_count": 12,
-    "checked_at": "2026-12-21T05:57:03+00:00",
+    "checked_at": "2026-12-22T07:00:42+00:00",
     "error": "",
     "attempts": [
       {
@@ -411,7 +403,7 @@
         "candidates": 13
       }
     ],
-    "strategic_kept_total": 204
+    "strategic_kept_total": 205
   },
   {
     "id": "windeurope",
@@ -421,7 +413,7 @@
     "adapter": "News 专页 + 详情页",
     "status": "success",
     "found_count": 9,
-    "checked_at": "2026-12-21T05:57:18+00:00",
+    "checked_at": "2026-12-22T07:00:57+00:00",
     "error": "",
     "attempts": [
       {
@@ -441,7 +433,7 @@
     "adapter": "月度归档 → 日期归档 → 风电文章（403 时使用列表信息）",
     "status": "no_news",
     "found_count": 0,
-    "checked_at": "2026-12-21T05:57:28+00:00",
+    "checked_at": "2026-12-22T07:01:08+00:00",
     "error": "",
     "attempts": [
       {

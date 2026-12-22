@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-21T05:57:41+00:00",
-  "before": 571,
-  "kept": 523,
-  "filtered_out": 48,
+  "generated_at": "2026-12-22T07:01:27+00:00",
+  "before": 585,
+  "kept": 524,
+  "filtered_out": 61,
   "tag_counts": {
-    "招标采购": 131,
-    "电网建设": 39,
     "竞对资讯": 437,
+    "招标采购": 133,
+    "宏观政策": 6,
+    "电网建设": 38,
     "市场机制": 21,
-    "审批政策": 58,
-    "宏观政策": 5
+    "审批政策": 58
   },
   "rejected_examples": [
     {
-      "title": "Khởi công dự án Nhà máy Điện gió SCI Hướng Việt (Quảng Trị)",
-      "source_name": "Tạp chí Năng lượng Việt Nam（越南能源杂志）",
-      "published_at": "2026-12-21",
-      "url": "https://nangluongvietnam.vn/khoi-cong-du-an-nha-may-dien-gio-sci-huong-viet-quang-tri-37070.html",
+      "title": "EDPR eyes new lease of life for Texas wind farms as data centre plan advances",
+      "source_name": "Recharge",
+      "published_at": "2026-12-22",
+      "url": "https://www.rechargenews.com/onshore-wind/edpr-eyes-new-lease-of-life-for-texas-wind-farms-as-data-centre-plan-advances/2-1-2092305",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -25,8 +25,28 @@
     {
       "title": "17.12.2026 Kazakhstan commissions 200 MW wind farm in Aktobe region",
       "source_name": "QazaqGreen",
-      "published_at": "2026-12-21",
+      "published_at": "2026-12-22",
       "url": "https://qazaqgreen.com/en/news/kazakhstan/4077/",
+      "reasons": [
+        "无六类监测标签",
+        "标题明确风电"
+      ]
+    },
+    {
+      "title": "MME encaminha decreto que regulamenta o marco legal das eólicas offshore e destrava primeiras rodadas de cessão no Brasil",
+      "source_name": "MME",
+      "published_at": "2026-12-21",
+      "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-encaminha-decreto-que-regulamenta-o-marco-legal-das-eolicas-offshore-e-destrava-primeiras-rodadas-de-cessao-no-brasil",
+      "reasons": [
+        "无六类监测标签",
+        "标题明确风电"
+      ]
+    },
+    {
+      "title": "Khởi công dự án Nhà máy Điện gió SCI Hướng Việt (Quảng Trị)",
+      "source_name": "Tạp chí Năng lượng Việt Nam（越南能源杂志）",
+      "published_at": "2026-12-21",
+      "url": "https://nangluongvietnam.vn/khoi-cong-du-an-nha-may-dien-gio-sci-huong-viet-quang-tri-37070.html",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -49,6 +69,25 @@
       "url": "https://windeurope.org/news/circular-economy-act-europe-must-support-circularity-without-creating-needless-costs-and-red-tape/",
       "reasons": [
         "正文明确涉及风电"
+      ]
+    },
+    {
+      "title": "Free subscription magazine",
+      "source_name": "Energetica India – Wind Power",
+      "published_at": "2026-12-14",
+      "url": "https://www.energetica-india.net/news/renewable-energy/subscriptions/printed-magazine",
+      "reasons": [
+        "正文明确涉及风电"
+      ]
+    },
+    {
+      "title": "Juniper Green Energy Secures 25-Year PPA for 50 MW Wind Project in Gujarat - Asia Pacific | Energetica India Magazine",
+      "source_name": "Energetica India – Wind Power",
+      "published_at": "2026-12-14",
+      "url": "https://www.energetica-india.net/news/juniper-green-energy-secures-25-year-ppa-for-50-mw-wind-project-in-gujarat",
+      "reasons": [
+        "无六类监测标签",
+        "标题明确风电"
       ]
     },
     {
@@ -89,6 +128,25 @@
       ]
     },
     {
+      "title": "Suzlon to Set Up 1 GW Smart Blade Manufacturing Plant in Tamil Nadu - Asia Pacific | Energetica India Magazine",
+      "source_name": "Energetica India – Wind Power",
+      "published_at": "2026-11-25",
+      "url": "https://www.energetica-india.net/news/suzlon-to-set-up-1-gw-smart-blade-manufacturing-plant-in-tamil-nadu",
+      "reasons": [
+        "正文明确涉及风电"
+      ]
+    },
+    {
+      "title": "IWTMA Partners with Germany’s BWE to Advance Wind Turbine Repowering in India - Asia Pacific | Energetica India Magazine",
+      "source_name": "Energetica India – Wind Power",
+      "published_at": "2026-11-25",
+      "url": "https://www.energetica-india.net/news/iwtma-partners-with-germanys-bwe-to-advance-wind-turbine-repowering-in-india",
+      "reasons": [
+        "无六类监测标签",
+        "标题明确风电"
+      ]
+    },
+    {
       "title": "Europe’s circular Economy Act should build on wind industry’s best practices",
       "source_name": "WindEurope",
       "published_at": "2026-11-24",
@@ -99,20 +157,20 @@
       ]
     },
     {
-      "title": "PTSC M&C và SEMCO Maritime ký hợp đồng EPC trạm biến áp ngoài khơi thuộc dự án điện gió Fengmiao 2 tại Đài Loan",
+      "title": "Khởi công dự án Điện gió Tây Hồ - Chư Prông và Điện mặt trời nổi Bàu Cạn (tại Gia Lai)",
       "source_name": "Tạp chí Năng lượng Việt Nam（越南能源杂志）",
       "published_at": "2026-11-18",
-      "url": "https://nangluongvietnam.vn/ptsc-mc-va-semco-maritime-ky-hop-dong-epc-tram-bien-ap-ngoai-khoi-thuoc-du-an-dien-gio-fengmiao-2-tai-dai-loan-36935.html",
+      "url": "https://nangluongvietnam.vn/khoi-cong-du-an-dien-gio-tay-ho-chu-prong-va-dien-mat-troi-noi-bau-can-tai-gia-lai-36938.html",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
       ]
     },
     {
-      "title": "Khởi công dự án Điện gió Tây Hồ - Chư Prông và Điện mặt trời nổi Bàu Cạn (tại Gia Lai)",
+      "title": "PTSC M&C và SEMCO Maritime ký hợp đồng EPC trạm biến áp ngoài khơi thuộc dự án điện gió Fengmiao 2 tại Đài Loan",
       "source_name": "Tạp chí Năng lượng Việt Nam（越南能源杂志）",
       "published_at": "2026-11-18",
-      "url": "https://nangluongvietnam.vn/khoi-cong-du-an-dien-gio-tay-ho-chu-prong-va-dien-mat-troi-noi-bau-can-tai-gia-lai-36938.html",
+      "url": "https://nangluongvietnam.vn/ptsc-mc-va-semco-maritime-ky-hop-dong-epc-tram-bien-ap-ngoai-khoi-thuoc-du-an-dien-gio-fengmiao-2-tai-dai-loan-36935.html",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -165,20 +223,20 @@
       ]
     },
     {
-      "title": "Kazakhstan Takes Another Step Toward Local Wind Energy Manufacturing",
+      "title": "PetroEnergy Completes Full Acquisition of PetroWind’s 49.2 MW Wind Portfolio in the Philippines",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=390",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=391",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
       ]
     },
     {
-      "title": "PetroEnergy Completes Full Acquisition of PetroWind’s 49.2 MW Wind Portfolio in the Philippines",
+      "title": "Kazakhstan Takes Another Step Toward Local Wind Energy Manufacturing",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=391",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=390",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -195,20 +253,20 @@
       ]
     },
     {
-      "title": "From Guangzhou to Bangkok: Bringing the Global Wind Industry to Southeast Asia",
+      "title": "Vietnam Offshore Wind Update | Pacifico Energy Advances 1.8 GW Pipeline",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=402",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=421",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
       ]
     },
     {
-      "title": "Vietnam Offshore Wind Update | Pacifico Energy Advances 1.8 GW Pipeline",
+      "title": "From Guangzhou to Bangkok: Bringing the Global Wind Industry to Southeast Asia",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=421",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=402",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -319,6 +377,16 @@
       ]
     },
     {
+      "title": "Datta Infra Group Signs 100 MW Wind PPA with SJVN - Asia Pacific | Energetica India Magazine",
+      "source_name": "Energetica India – Wind Power",
+      "published_at": "2026-11-09",
+      "url": "https://www.energetica-india.net/news/datta-infra-group-signs-100-mw-wind-ppa-with-sjvn",
+      "reasons": [
+        "无六类监测标签",
+        "标题明确风电"
+      ]
+    },
+    {
       "title": "Khởi công dự án Nhà máy Điện gió Vân Canh 2 (tỉnh Gia Lai)",
       "source_name": "Tạp chí Năng lượng Việt Nam（越南能源杂志）",
       "published_at": "2026-11-07",
@@ -329,10 +397,20 @@
       ]
     },
     {
-      "title": "Anadolu Agency",
-      "source_name": "Anadolu Agency Energy – Wind",
+      "title": "Datta Infra Signs 110 MW Wind PPA with SJVN - Asia Pacific | Energetica India Magazine",
+      "source_name": "Energetica India – Wind Power",
+      "published_at": "2026-11-06",
+      "url": "https://www.energetica-india.net/news/datta-infra-signs-110-mw-wind-ppa-with-sjvn",
+      "reasons": [
+        "无六类监测标签",
+        "标题明确风电"
+      ]
+    },
+    {
+      "title": "MANOVRA 2027, APPROCCIO DEL GOVERNO ANCORA UNA VOLTA PUNITIVO PER LE AZIENDE DEL SETTORE ELETTRICO. FER X, RINNOVABILI A RISCHIO - ANEV",
+      "source_name": "ANEV",
       "published_at": "2026-11-04",
-      "url": "https://www.aa.com.tr/en/energy/finance",
+      "url": "https://www.anev.org/2026/11/04/manovra-2027-approccio-del-governo-ancora-una-volta-punitivo-per-le-aziende-del-settore-elettrico-fer-x-rinnovabili-a-rischio/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -342,6 +420,15 @@
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-11-04",
       "url": "https://www.aa.com.tr/en/energy/renewable",
+      "reasons": [
+        "风电相关性不足"
+      ]
+    },
+    {
+      "title": "Anadolu Agency",
+      "source_name": "Anadolu Agency Energy – Wind",
+      "published_at": "2026-11-04",
+      "url": "https://www.aa.com.tr/en/energy/finance",
       "reasons": [
         "风电相关性不足"
       ]
@@ -359,7 +446,7 @@
       "title": "Anadolu Agency",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-10-14",
-      "url": "https://www.aa.com.tr/en/energy/electricity",
+      "url": "https://www.aa.com.tr/en/energy/regulation-renewable",
       "reasons": [
         "风电相关性不足"
       ]
@@ -368,7 +455,7 @@
       "title": "Anadolu Agency",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-10-14",
-      "url": "https://www.aa.com.tr/en/energy/regulation-renewable",
+      "url": "https://www.aa.com.tr/en/energy/electricity",
       "reasons": [
         "风电相关性不足"
       ]
@@ -448,6 +535,43 @@
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
+      ]
+    },
+    {
+      "title": "SEMINARIO VIA - 9 Dicembre 2026 - ANEV",
+      "source_name": "ANEV",
+      "published_at": "2026-09-29",
+      "url": "https://www.anev.org/2026/09/29/seminario-via-9-dicembre-2026/",
+      "reasons": [
+        "风电相关性不足"
+      ]
+    },
+    {
+      "title": "Wind Offshore - CORSO DI FORMAZIONE 4/2026 - ANEV",
+      "source_name": "ANEV",
+      "published_at": "2026-09-29",
+      "url": "https://www.anev.org/2026/09/29/wind-offshore-corso-di-formazione-4-2026/",
+      "reasons": [
+        "无六类监测标签",
+        "标题明确风电"
+      ]
+    },
+    {
+      "title": "28 Ottobre 2026 - SEMINARIO 4 - Power Purchase Agreement per le Rinnovabili per supportare gli obiettivi di crescita del PNIEC - ANEV",
+      "source_name": "ANEV",
+      "published_at": "2026-09-28",
+      "url": "https://www.anev.org/2026/09/28/seminario-4-2026-power-purchase-agreement-per-le-rinnovabili-per-supportare-gli-obiettivi-di-crescita-del-pniec/",
+      "reasons": [
+        "风电相关性不足"
+      ]
+    },
+    {
+      "title": "14 Ottobre 2026 - SEMINARIO 3/2026 - IMPIANTI EOLICI-Interventi sugli impianti in esercizio e nuove opportunità del DM FER X definitivo - ANEV",
+      "source_name": "ANEV",
+      "published_at": "2026-09-27",
+      "url": "https://www.anev.org/2026/09/27/seminario-3-2026-impianti-eolici-interventi-sugli-impianti-in-esercizio-e-nuove-opportunita-del-dm-fer-x-definitivo/",
+      "reasons": [
+        "风电相关性不足"
       ]
     },
     {
