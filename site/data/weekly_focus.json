@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T07:01:27+00:00",
+  "generated_at": "2026-12-23T06:19:13+00:00",
   "period": {
     "days": 7,
-    "start": "2026-12-16",
-    "end": "2026-12-22"
+    "start": "2026-12-17",
+    "end": "2026-12-23"
   },
   "selection_note": "仅从六类战略监测新闻中自动精选：政策与机制优先，其次为重大招标、竞对项目、电网与审批节点。",
   "count": 6,
@@ -60,8 +60,9 @@
         "招标采购"
       ],
       "competitors": [
+        "Nordex",
         "Orsted",
-        "Skyborn"
+        "CIP"
       ],
       "monitor_reason": "正文含招标/采购 · 竞对项目动态 · GW级项目 · 标题明确风电",
       "signals": [
@@ -116,9 +117,9 @@
     {
       "country": "哈萨克斯坦",
       "source_name": "QazaqGreen",
-      "title": "East Anglia THREE offshore wind farm delivers first power to UK grid",
+      "title": "17.12.2026 East Anglia THREE offshore wind farm delivers first power to UK grid",
       "translated_title": "17.12.2026 东安格利亚THREE近海风力发电场向英国电网提供第一电源",
-      "published_at": "2026-12-22",
+      "published_at": "2026-12-23",
       "url": "https://qazaqgreen.com/en/news/world/4080/",
       "tags": [
         "竞对资讯"
