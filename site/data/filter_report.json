@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23T06:19:13+00:00",
-  "before": 590,
-  "kept": 529,
+  "generated_at": "2026-12-24T06:18:51+00:00",
+  "before": 591,
+  "kept": 530,
   "filtered_out": 61,
   "tag_counts": {
-    "竞对资讯": 442,
-    "招标采购": 134,
+    "竞对资讯": 443,
+    "招标采购": 133,
     "宏观政策": 6,
     "电网建设": 38,
     "市场机制": 21,
@@ -13,20 +13,30 @@
   },
   "rejected_examples": [
     {
-      "title": "EDPR eyes new lease of life for Texas wind farms as data centre plan advances",
+      "title": "Brazil boosts offshore wind hopes and seeks export route for surplus green power",
       "source_name": "Recharge",
-      "published_at": "2026-12-22",
-      "url": "https://www.rechargenews.com/onshore-wind/edpr-eyes-new-lease-of-life-for-texas-wind-farms-as-data-centre-plan-advances/2-1-2092305",
+      "published_at": "2026-12-23",
+      "url": "https://www.rechargenews.com/offshore-wind/brazil-boosts-offshore-wind-hopes-and-seeks-export-route-for-surplus-green-power/2-1-2093139",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
       ]
     },
     {
-      "title": "Military shoots down onshore wind on Baltic Sea's largest island: 'Complete disaster'",
+      "title": "New wind in Trump ally Burgum’s oil-rich home state despite federal roadblocks",
       "source_name": "Recharge",
-      "published_at": "2026-12-21",
-      "url": "https://www.rechargenews.com/energy-security/military-shoots-down-onshore-wind-on-baltic-seas-largest-island-complete-disaster/2-1-2091975",
+      "published_at": "2026-12-23",
+      "url": "https://www.rechargenews.com/onshore-wind/new-wind-in-trump-ally-burgum-s-oil-rich-home-state-despite-federal-roadblocks/2-1-2093260",
+      "reasons": [
+        "无六类监测标签",
+        "标题明确风电"
+      ]
+    },
+    {
+      "title": "EDPR eyes new lease of life for Texas wind farms as data centre plan advances",
+      "source_name": "Recharge",
+      "published_at": "2026-12-22",
+      "url": "https://www.rechargenews.com/onshore-wind/edpr-eyes-new-lease-of-life-for-texas-wind-farms-as-data-centre-plan-advances/2-1-2092305",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -167,20 +177,20 @@
       ]
     },
     {
-      "title": "Nhà máy Điện gió Công Hải 1 (giai đoạn 2) chính thức hòa lưới điện quốc gia",
+      "title": "Khởi công dự án Điện gió Tây Hồ - Chư Prông và Điện mặt trời nổi Bàu Cạn (tại Gia Lai)",
       "source_name": "Tạp chí Năng lượng Việt Nam（越南能源杂志）",
       "published_at": "2026-11-18",
-      "url": "https://nangluongvietnam.vn/nha-may-dien-gio-cong-hai-1-giai-doan-2-chinh-thuc-hoa-luoi-dien-quoc-gia-36939.html",
+      "url": "https://nangluongvietnam.vn/khoi-cong-du-an-dien-gio-tay-ho-chu-prong-va-dien-mat-troi-noi-bau-can-tai-gia-lai-36938.html",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
       ]
     },
     {
-      "title": "Khởi công dự án Điện gió Tây Hồ - Chư Prông và Điện mặt trời nổi Bàu Cạn (tại Gia Lai)",
+      "title": "Nhà máy Điện gió Công Hải 1 (giai đoạn 2) chính thức hòa lưới điện quốc gia",
       "source_name": "Tạp chí Năng lượng Việt Nam（越南能源杂志）",
       "published_at": "2026-11-18",
-      "url": "https://nangluongvietnam.vn/khoi-cong-du-an-dien-gio-tay-ho-chu-prong-va-dien-mat-troi-noi-bau-can-tai-gia-lai-36938.html",
+      "url": "https://nangluongvietnam.vn/nha-may-dien-gio-cong-hai-1-giai-doan-2-chinh-thuc-hoa-luoi-dien-quoc-gia-36939.html",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -214,16 +224,6 @@
       ]
     },
     {
-      "title": "Kazakhstan Takes Another Step Toward Local Wind Energy Manufacturing",
-      "source_name": "ASEAN Wind Energy Expo",
-      "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=390",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
-    {
       "title": "New Chapter – International Promotion of ASEE 2027–Australia",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
@@ -243,20 +243,20 @@
       ]
     },
     {
-      "title": "Offshore Wind Spotlight | Formosa 4, Taiwan",
+      "title": "Kazakhstan Takes Another Step Toward Local Wind Energy Manufacturing",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=395",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=390",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
       ]
     },
     {
-      "title": "From Guangzhou to Bangkok: Bringing the Global Wind Industry to Southeast Asia",
+      "title": "Offshore Wind Spotlight | Formosa 4, Taiwan",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=402",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=395",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -273,6 +273,16 @@
       ]
     },
     {
+      "title": "From Guangzhou to Bangkok: Bringing the Global Wind Industry to Southeast Asia",
+      "source_name": "ASEAN Wind Energy Expo",
+      "published_at": "2026-11-16",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=402",
+      "reasons": [
+        "无六类监测标签",
+        "标题明确风电"
+      ]
+    },
+    {
       "title": "Vietnam–Norway Cooperation Opens New Opportunities for the Offshore Wind Industry",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
@@ -283,20 +293,20 @@
       ]
     },
     {
-      "title": "Vietnam's Wind Energy Sector Gains Momentum: Kinh Bac Breaks Ground on a US$301 Million Wind Project!",
+      "title": "Philippines Takes Another Step Forward in Wind Energy Development!",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=429",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=428",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
       ]
     },
     {
-      "title": "Philippines Takes Another Step Forward in Wind Energy Development!",
+      "title": "Vietnam's Wind Energy Sector Gains Momentum: Kinh Bac Breaks Ground on a US$301 Million Wind Project!",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=428",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=429",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -387,16 +397,6 @@
       ]
     },
     {
-      "title": "Khởi công dự án Nhà máy Điện gió Vân Canh 2 (tỉnh Gia Lai)",
-      "source_name": "Tạp chí Năng lượng Việt Nam（越南能源杂志）",
-      "published_at": "2026-11-07",
-      "url": "https://nangluongvietnam.vn/khoi-cong-du-an-nha-may-dien-gio-van-canh-2-tinh-gia-lai-36884.html",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
-    {
       "title": "Datta Infra Signs 110 MW Wind PPA with SJVN - Asia Pacific | Energetica India Magazine",
       "source_name": "Energetica India – Wind Power",
       "published_at": "2026-11-06",
@@ -452,6 +452,15 @@
       ]
     },
     {
+      "title": "Anadolu Agency",
+      "source_name": "Anadolu Agency Energy – Wind",
+      "published_at": "2026-10-14",
+      "url": "https://www.aa.com.tr/en/energy/electricity",
+      "reasons": [
+        "风电相关性不足"
+      ]
+    },
+    {
       "title": "Türkiye's wind power capacity could save $4B each year on natural gas imports",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-10-14",
@@ -459,15 +468,6 @@
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
-      ]
-    },
-    {
-      "title": "Anadolu Agency",
-      "source_name": "Anadolu Agency Energy – Wind",
-      "published_at": "2026-10-14",
-      "url": "https://www.aa.com.tr/en/energy/electricity",
-      "reasons": [
-        "风电相关性不足"
       ]
     },
     {
@@ -519,6 +519,15 @@
       ]
     },
     {
+      "title": "WindEurope backs Türkiye's focus on electrification at COP31",
+      "source_name": "Anadolu Agency Energy – Wind",
+      "published_at": "2026-09-30",
+      "url": "https://www.aa.com.tr/en/energy/energy-diplomacy/windeurope-backs-turkiyes-focus-on-electrification-at-cop31/59908",
+      "reasons": [
+        "正文明确涉及风电"
+      ]
+    },
+    {
       "title": "Denmark eyes new cooperation with Türkiye in wind energy, efficiency and water management",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-09-30",
@@ -526,15 +535,6 @@
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
-      ]
-    },
-    {
-      "title": "WindEurope backs Türkiye's focus on electrification at COP31",
-      "source_name": "Anadolu Agency Energy – Wind",
-      "published_at": "2026-09-30",
-      "url": "https://www.aa.com.tr/en/energy/energy-diplomacy/windeurope-backs-turkiyes-focus-on-electrification-at-cop31/59908",
-      "reasons": [
-        "正文明确涉及风电"
       ]
     },
     {

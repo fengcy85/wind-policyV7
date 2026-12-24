@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T06:19:13+00:00",
+  "generated_at": "2026-12-24T06:18:51+00:00",
   "period": {
     "days": 7,
-    "start": "2026-12-17",
-    "end": "2026-12-23"
+    "start": "2026-12-18",
+    "end": "2026-12-24"
   },
   "selection_note": "仅从六类战略监测新闻中自动精选：政策与机制优先，其次为重大招标、竞对项目、电网与审批节点。",
   "count": 6,
@@ -17,8 +17,8 @@
   ],
   "tag_counts": {
     "竞对资讯": 3,
-    "招标采购": 4,
-    "市场机制": 1,
+    "招标采购": 3,
+    "市场机制": 0,
     "电网建设": 1,
     "宏观政策": 1,
     "审批政策": 0
@@ -27,51 +27,26 @@
     {
       "country": "全球",
       "source_name": "Recharge",
-      "title": "Burnham's 10-year plan: six takeaways for the UK's wind and power sector",
-      "translated_title": "伯纳姆的十年计划:英国风电部门六次外卖",
-      "published_at": "2026-12-17",
-      "url": "https://www.rechargenews.com/analysis/burnhams-10-year-plan-six-takeaways-for-the-uks-wind-and-power-sector/2-1-2090802",
-      "tags": [
-        "竞对资讯",
-        "招标采购",
-        "市场机制"
-      ],
-      "competitors": [
-        "ReNew"
-      ],
-      "monitor_reason": "正文含招标/采购 · 政策正文涉及市场机制 · 竞对项目动态 · 标题明确风电",
-      "signals": [
-        "竞对资讯",
-        "招标采购",
-        "ReNew"
-      ],
-      "rank": 1,
-      "importance_reason": "竞对资讯 · 招标采购 · ReNew"
-    },
-    {
-      "country": "全球",
-      "source_name": "Recharge",
-      "title": "Orsted hits 1.8GW finish line to cap big week in Asia offshore wind 18.12.2026",
-      "translated_title": "Orsted 命中1.8GW终点 亚洲岸外风大周封顶 2026年12月18日",
+      "title": "CIP buys half of 1.4GW Scottish offshore wind project from SSE",
+      "translated_title": "CIP购买了1.4GW的一半 来自SSE的苏格兰近海风能项目",
       "published_at": "2026-12-22",
-      "url": "https://www.rechargenews.com/offshore-wind/orsted-hits-1-8gw-finish-line-to-cap-big-week-in-asia/2-1-2091114",
+      "url": "https://www.rechargenews.com/offshore-wind/cip-buys-half-of-1-4gw-scottish-offshore-wind-project-from-sse/2-1-2092403",
       "tags": [
         "竞对资讯",
         "招标采购"
       ],
       "competitors": [
-        "Nordex",
-        "Orsted",
-        "CIP"
+        "CIP",
+        "ReNew"
       ],
       "monitor_reason": "正文含招标/采购 · 竞对项目动态 · GW级项目 · 标题明确风电",
       "signals": [
-        "1.8 GW",
+        "1.4 GW",
         "竞对资讯",
         "招标采购"
       ],
-      "rank": 2,
-      "importance_reason": "1.8 GW · 竞对资讯 · 招标采购"
+      "rank": 1,
+      "importance_reason": "1.4 GW · 竞对资讯 · 招标采购"
     },
     {
       "country": "全球",
@@ -91,7 +66,7 @@
         "宏观政策",
         "招标/采购节点"
       ],
-      "rank": 3,
+      "rank": 2,
       "importance_reason": "招标采购 · 宏观政策 · 招标/采购节点"
     },
     {
@@ -111,31 +86,31 @@
         "电网建设",
         "项目涉及电网/送出"
       ],
-      "rank": 4,
+      "rank": 3,
       "importance_reason": "53.8 GW · 电网建设 · 项目涉及电网/送出"
     },
     {
       "country": "哈萨克斯坦",
       "source_name": "QazaqGreen",
-      "title": "17.12.2026 East Anglia THREE offshore wind farm delivers first power to UK grid",
-      "translated_title": "17.12.2026 东安格利亚THREE近海风力发电场向英国电网提供第一电源",
-      "published_at": "2026-12-23",
-      "url": "https://qazaqgreen.com/en/news/world/4080/",
+      "title": "CIP to acquire 50% stake in 1.4 GW UK offshore wind project",
+      "translated_title": "23.12.2026 CIP在1.4 GW联合王国近海风能项目中获得50%的股份",
+      "published_at": "2026-12-24",
+      "url": "https://qazaqgreen.com/en/news/world/4096/",
       "tags": [
         "竞对资讯"
       ],
       "competitors": [
-        "Masdar",
-        "ReNew"
+        "Copenhagen Infrastructure Partners",
+        "CIP"
       ],
       "monitor_reason": "竞对项目动态 · GW级项目 · 标题明确风电",
       "signals": [
         "1.4 GW",
         "竞对资讯",
-        "Masdar"
+        "Copenhagen Infrastructure Partners"
       ],
-      "rank": 5,
-      "importance_reason": "1.4 GW · 竞对资讯 · Masdar"
+      "rank": 4,
+      "importance_reason": "1.4 GW · 竞对资讯 · Copenhagen Infrastructure Partners"
     },
     {
       "country": "哈萨克斯坦",
@@ -154,8 +129,32 @@
         "招标采购",
         "正文含招标/采购"
       ],
-      "rank": 6,
+      "rank": 5,
       "importance_reason": "1 GW · 招标采购 · 正文含招标/采购"
+    },
+    {
+      "country": "全球",
+      "source_name": "Recharge",
+      "title": "Orsted hits 1.8GW finish line to cap big week in Asia offshore wind 18.12.2026",
+      "translated_title": "Orsted 命中1.8GW终点 亚洲岸外风大周封顶 2026年12月18日",
+      "published_at": "2026-12-23",
+      "url": "https://www.rechargenews.com/offshore-wind/orsted-hits-1-8gw-finish-line-to-cap-big-week-in-asia/2-1-2091114",
+      "tags": [
+        "竞对资讯"
+      ],
+      "competitors": [
+        "Nordex",
+        "Orsted",
+        "CIP"
+      ],
+      "monitor_reason": "竞对项目动态 · GW级项目 · 标题明确风电",
+      "signals": [
+        "1.8 GW",
+        "竞对资讯",
+        "Nordex"
+      ],
+      "rank": 6,
+      "importance_reason": "1.8 GW · 竞对资讯 · Nordex"
     }
   ]
 }
