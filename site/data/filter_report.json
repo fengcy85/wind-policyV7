@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T06:18:51+00:00",
-  "before": 591,
-  "kept": 530,
+  "generated_at": "2026-12-25T06:15:26+00:00",
+  "before": 593,
+  "kept": 532,
   "filtered_out": 61,
   "tag_counts": {
-    "竞对资讯": 443,
-    "招标采购": 133,
+    "竞对资讯": 444,
+    "招标采购": 134,
     "宏观政策": 6,
     "电网建设": 38,
     "市场机制": 21,
@@ -167,20 +167,20 @@
       ]
     },
     {
-      "title": "PTSC M&C và SEMCO Maritime ký hợp đồng EPC trạm biến áp ngoài khơi thuộc dự án điện gió Fengmiao 2 tại Đài Loan",
+      "title": "Khởi công dự án Điện gió Tây Hồ - Chư Prông và Điện mặt trời nổi Bàu Cạn (tại Gia Lai)",
       "source_name": "Tạp chí Năng lượng Việt Nam（越南能源杂志）",
       "published_at": "2026-11-18",
-      "url": "https://nangluongvietnam.vn/ptsc-mc-va-semco-maritime-ky-hop-dong-epc-tram-bien-ap-ngoai-khoi-thuoc-du-an-dien-gio-fengmiao-2-tai-dai-loan-36935.html",
+      "url": "https://nangluongvietnam.vn/khoi-cong-du-an-dien-gio-tay-ho-chu-prong-va-dien-mat-troi-noi-bau-can-tai-gia-lai-36938.html",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
       ]
     },
     {
-      "title": "Khởi công dự án Điện gió Tây Hồ - Chư Prông và Điện mặt trời nổi Bàu Cạn (tại Gia Lai)",
+      "title": "PTSC M&C và SEMCO Maritime ký hợp đồng EPC trạm biến áp ngoài khơi thuộc dự án điện gió Fengmiao 2 tại Đài Loan",
       "source_name": "Tạp chí Năng lượng Việt Nam（越南能源杂志）",
       "published_at": "2026-11-18",
-      "url": "https://nangluongvietnam.vn/khoi-cong-du-an-dien-gio-tay-ho-chu-prong-va-dien-mat-troi-noi-bau-can-tai-gia-lai-36938.html",
+      "url": "https://nangluongvietnam.vn/ptsc-mc-va-semco-maritime-ky-hop-dong-epc-tram-bien-ap-ngoai-khoi-thuoc-du-an-dien-gio-fengmiao-2-tai-dai-loan-36935.html",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -427,7 +427,7 @@
     {
       "title": "Anadolu Agency",
       "source_name": "Anadolu Agency Energy – Wind",
-      "published_at": "2026-11-04",
+      "published_at": "2026-11-03",
       "url": "https://www.aa.com.tr/en/energy/renewable",
       "reasons": [
         "风电相关性不足"
@@ -446,7 +446,7 @@
       "title": "Anadolu Agency",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-10-14",
-      "url": "https://www.aa.com.tr/en/energy/regulation-renewable",
+      "url": "https://www.aa.com.tr/en/energy/electricity",
       "reasons": [
         "风电相关性不足"
       ]
@@ -455,7 +455,7 @@
       "title": "Anadolu Agency",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-10-14",
-      "url": "https://www.aa.com.tr/en/energy/electricity",
+      "url": "https://www.aa.com.tr/en/energy/regulation-renewable",
       "reasons": [
         "风电相关性不足"
       ]

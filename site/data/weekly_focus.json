@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T06:18:51+00:00",
+  "generated_at": "2026-12-25T06:15:26+00:00",
   "period": {
     "days": 7,
-    "start": "2026-12-18",
-    "end": "2026-12-24"
+    "start": "2026-12-19",
+    "end": "2026-12-25"
   },
   "selection_note": "仅从六类战略监测新闻中自动精选：政策与机制优先，其次为重大招标、竞对项目、电网与审批节点。",
   "count": 6,
@@ -92,7 +92,7 @@
     {
       "country": "哈萨克斯坦",
       "source_name": "QazaqGreen",
-      "title": "CIP to acquire 50% stake in 1.4 GW UK offshore wind project",
+      "title": "23.12.2026 CIP to acquire 50% stake in 1.4 GW UK offshore wind project",
       "translated_title": "23.12.2026 CIP在1.4 GW联合王国近海风能项目中获得50%的股份",
       "published_at": "2026-12-24",
       "url": "https://qazaqgreen.com/en/news/world/4096/",
