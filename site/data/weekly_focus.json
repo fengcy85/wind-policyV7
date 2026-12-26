@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T06:15:26+00:00",
+  "generated_at": "2026-12-26T06:09:00+00:00",
   "period": {
     "days": 7,
-    "start": "2026-12-19",
-    "end": "2026-12-25"
+    "start": "2026-12-20",
+    "end": "2026-12-26"
   },
   "selection_note": "仅从六类战略监测新闻中自动精选：政策与机制优先，其次为重大招标、竞对项目、电网与审批节点。",
   "count": 6,
@@ -17,11 +17,11 @@
   ],
   "tag_counts": {
     "竞对资讯": 3,
-    "招标采购": 3,
+    "招标采购": 2,
     "市场机制": 0,
     "电网建设": 1,
     "宏观政策": 1,
-    "审批政策": 0
+    "审批政策": 1
   },
   "items": [
     {
@@ -72,6 +72,26 @@
     {
       "country": "哈萨克斯坦",
       "source_name": "QazaqGreen",
+      "title": "Brazil to build a 167.4 MW wind farm",
+      "translated_title": "巴西建造167.4兆瓦风力发电场",
+      "published_at": "2026-12-25",
+      "url": "https://qazaqgreen.com/en/news/world/4106/",
+      "tags": [
+        "审批政策"
+      ],
+      "competitors": [],
+      "monitor_reason": "正文涉及审批/许可 · 标题明确风电",
+      "signals": [
+        "167 MW",
+        "审批政策",
+        "正文涉及审批/许可"
+      ],
+      "rank": 3,
+      "importance_reason": "167 MW · 审批政策 · 正文涉及审批/许可"
+    },
+    {
+      "country": "哈萨克斯坦",
+      "source_name": "QazaqGreen",
       "title": "Germany could connect up to 53.8 GW of offshore wind by 2038",
       "translated_title": "德国到2038年可连通高达53.8千兆瓦的近海风能",
       "published_at": "2026-12-22",
@@ -86,15 +106,15 @@
         "电网建设",
         "项目涉及电网/送出"
       ],
-      "rank": 3,
+      "rank": 4,
       "importance_reason": "53.8 GW · 电网建设 · 项目涉及电网/送出"
     },
     {
       "country": "哈萨克斯坦",
       "source_name": "QazaqGreen",
-      "title": "23.12.2026 CIP to acquire 50% stake in 1.4 GW UK offshore wind project",
+      "title": "CIP to acquire 50% stake in 1.4 GW UK offshore wind project",
       "translated_title": "23.12.2026 CIP在1.4 GW联合王国近海风能项目中获得50%的股份",
-      "published_at": "2026-12-24",
+      "published_at": "2026-12-25",
       "url": "https://qazaqgreen.com/en/news/world/4096/",
       "tags": [
         "竞对资讯"
@@ -109,28 +129,8 @@
         "竞对资讯",
         "Copenhagen Infrastructure Partners"
       ],
-      "rank": 4,
-      "importance_reason": "1.4 GW · 竞对资讯 · Copenhagen Infrastructure Partners"
-    },
-    {
-      "country": "哈萨克斯坦",
-      "source_name": "QazaqGreen",
-      "title": "Denmark raises support ceiling for Nordsøen Syd offshore wind farm",
-      "translated_title": "丹麦提高Nordsøen Syd岸外风力场的支助上限",
-      "published_at": "2026-12-22",
-      "url": "https://qazaqgreen.com/en/news/world/4063/",
-      "tags": [
-        "招标采购"
-      ],
-      "competitors": [],
-      "monitor_reason": "正文含招标/采购 · GW级项目 · 标题明确风电",
-      "signals": [
-        "1 GW",
-        "招标采购",
-        "正文含招标/采购"
-      ],
       "rank": 5,
-      "importance_reason": "1 GW · 招标采购 · 正文含招标/采购"
+      "importance_reason": "1.4 GW · 竞对资讯 · Copenhagen Infrastructure Partners"
     },
     {
       "country": "全球",
