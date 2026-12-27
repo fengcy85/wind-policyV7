@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:09:00+00:00",
+  "generated_at": "2026-12-27T06:23:14+00:00",
   "before": 594,
   "kept": 533,
   "filtered_out": 61,
@@ -13,7 +13,7 @@
   },
   "rejected_examples": [
     {
-      "title": "Uzbekistan’s daily wind power output rises 120.9% year on year",
+      "title": "25.12.2026 Uzbekistan’s daily wind power output rises 120.9% year on year",
       "source_name": "QazaqGreen",
       "published_at": "2026-12-25",
       "url": "https://qazaqgreen.com/en/news/central-asia/4105/",
@@ -219,7 +219,7 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-17",
-      "url": "https://renewablewatch.in/2026/08/24/freyr-energy-unveils-solar-inverters-with-sic-technology/",
+      "url": "https://renewablewatch.in/2026/09/10/vsl-powerhive-launches-liquid-cooled-bess-for-ci-applications/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -228,7 +228,7 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-17",
-      "url": "https://renewablewatch.in/2026/09/10/vsl-powerhive-launches-liquid-cooled-bess-for-ci-applications/",
+      "url": "https://renewablewatch.in/2026/08/24/freyr-energy-unveils-solar-inverters-with-sic-technology/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -437,7 +437,7 @@
       "title": "Anadolu Agency",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-10-14",
-      "url": "https://www.aa.com.tr/en/energy/energy-diplomacy",
+      "url": "https://www.aa.com.tr/en/energy/regulation-renewable",
       "reasons": [
         "风电相关性不足"
       ]
@@ -446,7 +446,7 @@
       "title": "Anadolu Agency",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-10-14",
-      "url": "https://www.aa.com.tr/en/energy/regulation-renewable",
+      "url": "https://www.aa.com.tr/en/energy/energy-diplomacy",
       "reasons": [
         "风电相关性不足"
       ]
@@ -538,6 +538,15 @@
       ]
     },
     {
+      "title": "SEMINARIO VIA - 9 Dicembre 2026 - ANEV",
+      "source_name": "ANEV",
+      "published_at": "2026-09-29",
+      "url": "https://www.anev.org/2026/09/29/seminario-via-9-dicembre-2026/",
+      "reasons": [
+        "风电相关性不足"
+      ]
+    },
+    {
       "title": "Wind Offshore - CORSO DI FORMAZIONE 4/2026 - ANEV",
       "source_name": "ANEV",
       "published_at": "2026-09-29",
@@ -545,15 +554,6 @@
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
-      ]
-    },
-    {
-      "title": "SEMINARIO VIA - 9 Dicembre 2026 - ANEV",
-      "source_name": "ANEV",
-      "published_at": "2026-09-29",
-      "url": "https://www.anev.org/2026/09/29/seminario-via-9-dicembre-2026/",
-      "reasons": [
-        "风电相关性不足"
       ]
     },
     {
