@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T06:23:14+00:00",
+  "generated_at": "2026-12-28T06:43:02+00:00",
   "before": 594,
   "kept": 533,
   "filtered_out": 61,
@@ -15,7 +15,7 @@
     {
       "title": "25.12.2026 Uzbekistan’s daily wind power output rises 120.9% year on year",
       "source_name": "QazaqGreen",
-      "published_at": "2026-12-25",
+      "published_at": "2026-12-28",
       "url": "https://qazaqgreen.com/en/news/central-asia/4105/",
       "reasons": [
         "无六类监测标签",
@@ -219,7 +219,7 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-17",
-      "url": "https://renewablewatch.in/2026/09/10/vsl-powerhive-launches-liquid-cooled-bess-for-ci-applications/",
+      "url": "https://renewablewatch.in/2026/08/24/freyr-energy-unveils-solar-inverters-with-sic-technology/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -228,7 +228,7 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-17",
-      "url": "https://renewablewatch.in/2026/08/24/freyr-energy-unveils-solar-inverters-with-sic-technology/",
+      "url": "https://renewablewatch.in/2026/09/10/vsl-powerhive-launches-liquid-cooled-bess-for-ci-applications/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -243,20 +243,20 @@
       ]
     },
     {
-      "title": "Kazakhstan Takes Another Step Toward Local Wind Energy Manufacturing",
+      "title": "PetroEnergy Completes Full Acquisition of PetroWind’s 49.2 MW Wind Portfolio in the Philippines",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=390",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=391",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
       ]
     },
     {
-      "title": "PetroEnergy Completes Full Acquisition of PetroWind’s 49.2 MW Wind Portfolio in the Philippines",
+      "title": "Kazakhstan Takes Another Step Toward Local Wind Energy Manufacturing",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=391",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=390",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -273,20 +273,20 @@
       ]
     },
     {
-      "title": "From Guangzhou to Bangkok: Bringing the Global Wind Industry to Southeast Asia",
+      "title": "Vietnam Offshore Wind Update | Pacifico Energy Advances 1.8 GW Pipeline",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=402",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=421",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
       ]
     },
     {
-      "title": "Vietnam Offshore Wind Update | Pacifico Energy Advances 1.8 GW Pipeline",
+      "title": "From Guangzhou to Bangkok: Bringing the Global Wind Industry to Southeast Asia",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=421",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=402",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -363,7 +363,7 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-10",
-      "url": "https://renewablewatch.in/2026/07/30/grid-reforms-enabling-south-africas-energy-transition/",
+      "url": "https://renewablewatch.in/2026/09/25/global-impetus-policies-and-incentives-for-scaling-up-floating-solar/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -372,7 +372,7 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-10",
-      "url": "https://renewablewatch.in/2026/09/25/global-impetus-policies-and-incentives-for-scaling-up-floating-solar/",
+      "url": "https://renewablewatch.in/2026/07/30/grid-reforms-enabling-south-africas-energy-transition/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -437,15 +437,6 @@
       "title": "Anadolu Agency",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-10-14",
-      "url": "https://www.aa.com.tr/en/energy/regulation-renewable",
-      "reasons": [
-        "风电相关性不足"
-      ]
-    },
-    {
-      "title": "Anadolu Agency",
-      "source_name": "Anadolu Agency Energy – Wind",
-      "published_at": "2026-10-14",
       "url": "https://www.aa.com.tr/en/energy/energy-diplomacy",
       "reasons": [
         "风电相关性不足"
@@ -455,7 +446,7 @@
       "title": "Anadolu Agency",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-10-14",
-      "url": "https://www.aa.com.tr/en/energy/electricity",
+      "url": "https://www.aa.com.tr/en/energy/regulation-renewable",
       "reasons": [
         "风电相关性不足"
       ]
@@ -468,6 +459,15 @@
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
+      ]
+    },
+    {
+      "title": "Anadolu Agency",
+      "source_name": "Anadolu Agency Energy – Wind",
+      "published_at": "2026-10-14",
+      "url": "https://www.aa.com.tr/en/energy/electricity",
+      "reasons": [
+        "风电相关性不足"
       ]
     },
     {
@@ -519,6 +519,16 @@
       ]
     },
     {
+      "title": "Denmark eyes new cooperation with Türkiye in wind energy, efficiency and water management",
+      "source_name": "Anadolu Agency Energy – Wind",
+      "published_at": "2026-09-30",
+      "url": "https://www.aa.com.tr/en/energy/energy-diplomacy/denmark-eyes-new-cooperation-with-turkiye-in-wind-energy-efficiency-and-water-management/59925",
+      "reasons": [
+        "无六类监测标签",
+        "标题明确风电"
+      ]
+    },
+    {
       "title": "WindEurope backs Türkiye's focus on electrification at COP31",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-09-30",
@@ -528,10 +538,10 @@
       ]
     },
     {
-      "title": "Denmark eyes new cooperation with Türkiye in wind energy, efficiency and water management",
-      "source_name": "Anadolu Agency Energy – Wind",
-      "published_at": "2026-09-30",
-      "url": "https://www.aa.com.tr/en/energy/energy-diplomacy/denmark-eyes-new-cooperation-with-turkiye-in-wind-energy-efficiency-and-water-management/59925",
+      "title": "Wind Offshore - CORSO DI FORMAZIONE 4/2026 - ANEV",
+      "source_name": "ANEV",
+      "published_at": "2026-09-29",
+      "url": "https://www.anev.org/2026/09/29/wind-offshore-corso-di-formazione-4-2026/",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -544,16 +554,6 @@
       "url": "https://www.anev.org/2026/09/29/seminario-via-9-dicembre-2026/",
       "reasons": [
         "风电相关性不足"
-      ]
-    },
-    {
-      "title": "Wind Offshore - CORSO DI FORMAZIONE 4/2026 - ANEV",
-      "source_name": "ANEV",
-      "published_at": "2026-09-29",
-      "url": "https://www.anev.org/2026/09/29/wind-offshore-corso-di-formazione-4-2026/",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
       ]
     },
     {

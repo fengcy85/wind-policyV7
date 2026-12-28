@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-27T06:18:09+00:00",
-  "finished_at": "2026-12-27T06:23:12+00:00",
+  "started_at": "2026-12-28T06:38:12+00:00",
+  "finished_at": "2026-12-28T06:43:00+00:00",
   "source_total": 16,
   "success_sources": 11,
   "no_news_sources": 5,
@@ -10,7 +10,7 @@
   "title_translations_attempted": 61,
   "schedule_note": "GitHub Actions 每日 00:00 UTC 触发，约等于北京时间 08:00；实际时间可能因排队略有延迟。",
   "version": "4.4",
-  "strategic_filter_at": "2026-12-27T06:23:14+00:00",
+  "strategic_filter_at": "2026-12-28T06:43:02+00:00",
   "articles_before_strategic_filter": 594,
   "articles_after_strategic_filter": 533,
   "articles_filtered_out": 61,

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T06:17:35.749390+00:00",
+  "generated_at": "2026-12-28T06:37:41.248376+00:00",
   "warning": "国内不强制证明整段时间覆盖；已发现政策和正常目录读取才是采集结果，媒体线索不是官方法规，仍需留意漏抓风险",
   "province_count": 31,
   "provinces": [
@@ -644,7 +644,7 @@
       "readable_official_catalogues": 6,
       "successful_source_feeds": 6,
       "domestic_date_coverage_required": false,
-      "official_policy_records": 17,
+      "official_policy_records": 18,
       "media_clues": 2,
       "issues": []
     },
@@ -901,8 +901,8 @@
         },
         {
           "name": "西藏人民政府",
-          "status": "timeout",
-          "reason": "官方来源请求超时；有限重试后保留状态，待跨网络复核；提醒：动态分页/日期排序不完整"
+          "status": "http_error",
+          "reason": "官方入口返回 HTTP 404：已失效或迁移；须核对网址及备用入口；提醒：动态分页/日期排序不完整"
         }
       ]
     },
