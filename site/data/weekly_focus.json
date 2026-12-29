@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T06:43:02+00:00",
+  "generated_at": "2026-12-29T07:21:17+00:00",
   "period": {
     "days": 7,
-    "start": "2026-12-22",
-    "end": "2026-12-28"
+    "start": "2026-12-23",
+    "end": "2026-12-29"
   },
   "selection_note": "仅从六类战略监测新闻中自动精选：政策与机制优先，其次为重大招标、竞对项目、电网与审批节点。",
-  "count": 6,
+  "count": 8,
   "tag_order": [
     "竞对资讯",
     "招标采购",
@@ -16,65 +16,39 @@
     "审批政策"
   ],
   "tag_counts": {
-    "竞对资讯": 3,
-    "招标采购": 2,
+    "竞对资讯": 6,
+    "招标采购": 1,
     "市场机制": 0,
-    "电网建设": 1,
-    "宏观政策": 1,
+    "电网建设": 0,
+    "宏观政策": 0,
     "审批政策": 1
   },
   "items": [
     {
-      "country": "全球",
-      "source_name": "Recharge",
-      "title": "CIP buys half of 1.4GW Scottish offshore wind project from SSE",
-      "translated_title": "CIP购买了1.4GW的一半 来自SSE的苏格兰近海风能项目",
-      "published_at": "2026-12-22",
-      "url": "https://www.rechargenews.com/offshore-wind/cip-buys-half-of-1-4gw-scottish-offshore-wind-project-from-sse/2-1-2092403",
+      "country": "印度",
+      "source_name": "Energetica India – Wind Power",
+      "title": "Senvion India Secures First 51.3 MW Wind Turbine Order from AMPIN in Karnataka - Asia Pacific | Energetica India Magazine",
+      "translated_title": "Senvion India Secures First 51.3 MW Wind Turbine Order from AMPIN in Karnataka - 亚太 能源印度杂志",
+      "published_at": "2026-12-29",
+      "url": "https://www.energetica-india.net/news/senvion-india-secures-first-51-3-mw-wind-turbine-order-from-ampin-in-karnataka",
       "tags": [
-        "竞对资讯",
         "招标采购"
-      ],
-      "competitors": [
-        "CIP",
-        "ReNew"
-      ],
-      "monitor_reason": "正文含招标/采购 · 竞对项目动态 · GW级项目 · 标题明确风电",
-      "signals": [
-        "1.4 GW",
-        "竞对资讯",
-        "招标采购"
-      ],
-      "rank": 1,
-      "importance_reason": "1.4 GW · 竞对资讯 · 招标采购"
-    },
-    {
-      "country": "全球",
-      "source_name": "Recharge",
-      "title": "Won at auction, stuck in planning: Ireland's offshore wind target slipping away",
-      "translated_title": "在拍卖中赢了,在策划中困住了: 爱尔兰的近海风力目标消失",
-      "published_at": "2026-12-22",
-      "url": "https://www.rechargenews.com/offshore-wind/won-at-auction-stuck-in-planning-irelands-offshore-wind-target-slipping-away/2-1-2092234",
-      "tags": [
-        "招标采购",
-        "宏观政策"
       ],
       "competitors": [],
-      "monitor_reason": "招标/采购节点 · 宏观/产业政策 · 标题明确风电",
+      "monitor_reason": "招标/采购节点 · 标题明确风电",
       "signals": [
         "招标采购",
-        "宏观政策",
         "招标/采购节点"
       ],
-      "rank": 2,
-      "importance_reason": "招标采购 · 宏观政策 · 招标/采购节点"
+      "rank": 1,
+      "importance_reason": "招标采购 · 招标/采购节点"
     },
     {
       "country": "哈萨克斯坦",
       "source_name": "QazaqGreen",
-      "title": "25.12.2026 Brazil to build a 167.4 MW wind farm",
+      "title": "Brazil to build a 167.4 MW wind farm",
       "translated_title": "巴西建造167.4兆瓦风力发电场",
-      "published_at": "2026-12-28",
+      "published_at": "2026-12-29",
       "url": "https://qazaqgreen.com/en/news/world/4106/",
       "tags": [
         "审批政策"
@@ -86,35 +60,37 @@
         "审批政策",
         "正文涉及审批/许可"
       ],
-      "rank": 3,
+      "rank": 2,
       "importance_reason": "167 MW · 审批政策 · 正文涉及审批/许可"
     },
     {
-      "country": "哈萨克斯坦",
-      "source_name": "QazaqGreen",
-      "title": "Germany could connect up to 53.8 GW of offshore wind by 2038",
-      "translated_title": "德国到2038年可连通高达53.8千兆瓦的近海风能",
-      "published_at": "2026-12-22",
-      "url": "https://qazaqgreen.com/en/news/world/4064/",
+      "country": "中东、南亚、北非",
+      "source_name": "WindInsider",
+      "title": "India Assesses 25 GW of Legacy Wind Projects for Repowering",
+      "translated_title": "印度评估了25 GW 遗留风力发电项目",
+      "published_at": "2026-12-29",
+      "url": "https://windinsider.com/2026/12/29/india-begins-assessment-of-25-gw-legacy-wind-energy-projects-for-repowering/",
       "tags": [
-        "电网建设"
+        "竞对资讯"
       ],
-      "competitors": [],
-      "monitor_reason": "项目涉及电网/送出 · GW级项目 · 标题明确风电",
+      "competitors": [
+        "ReNew"
+      ],
+      "monitor_reason": "竞对项目动态 · GW级项目 · 标题明确风电",
       "signals": [
-        "53.8 GW",
-        "电网建设",
-        "项目涉及电网/送出"
+        "25 GW",
+        "竞对资讯",
+        "ReNew"
       ],
-      "rank": 4,
-      "importance_reason": "53.8 GW · 电网建设 · 项目涉及电网/送出"
+      "rank": 3,
+      "importance_reason": "25 GW · 竞对资讯 · ReNew"
     },
     {
       "country": "哈萨克斯坦",
       "source_name": "QazaqGreen",
-      "title": "23.12.2026 CIP to acquire 50% stake in 1.4 GW UK offshore wind project",
+      "title": "CIP to acquire 50% stake in 1.4 GW UK offshore wind project",
       "translated_title": "23.12.2026 CIP在1.4 GW联合王国近海风能项目中获得50%的股份",
-      "published_at": "2026-12-28",
+      "published_at": "2026-12-29",
       "url": "https://qazaqgreen.com/en/news/world/4096/",
       "tags": [
         "竞对资讯"
@@ -129,8 +105,30 @@
         "竞对资讯",
         "Copenhagen Infrastructure Partners"
       ],
-      "rank": 5,
+      "rank": 4,
       "importance_reason": "1.4 GW · 竞对资讯 · Copenhagen Infrastructure Partners"
+    },
+    {
+      "country": "哈萨克斯坦",
+      "source_name": "QazaqGreen",
+      "title": "Australian data centre campus to be supported by new wind and solar projects",
+      "translated_title": "澳大利亚数据中心校园由新的风和太阳能项目支持",
+      "published_at": "2026-12-29",
+      "url": "https://qazaqgreen.com/en/news/world/4100/",
+      "tags": [
+        "竞对资讯"
+      ],
+      "competitors": [
+        "ReNew"
+      ],
+      "monitor_reason": "竞对项目动态 · 500MW+项目 · 标题明确风电",
+      "signals": [
+        "650 MW",
+        "竞对资讯",
+        "ReNew"
+      ],
+      "rank": 5,
+      "importance_reason": "650 MW · 竞对资讯 · ReNew"
     },
     {
       "country": "全球",
@@ -155,6 +153,51 @@
       ],
       "rank": 6,
       "importance_reason": "1.8 GW · 竞对资讯 · Nordex"
+    },
+    {
+      "country": "印度",
+      "source_name": "Energetica India – Wind Power",
+      "title": "Renewable energy > Wind Power - News | Energetica India Magazine",
+      "translated_title": "可再生能源 > 风能 -- -- 新闻 -- -- 印度能源杂志",
+      "published_at": "2026-12-29",
+      "url": "https://www.energetica-india.net/news/renewable-energy/wind-power?page=176",
+      "tags": [
+        "竞对资讯"
+      ],
+      "competitors": [
+        "ReNew"
+      ],
+      "monitor_reason": "竞对项目动态 · 标题明确风电",
+      "signals": [
+        "竞对资讯",
+        "ReNew",
+        "竞对项目动态"
+      ],
+      "rank": 7,
+      "importance_reason": "竞对资讯 · ReNew · 竞对项目动态"
+    },
+    {
+      "country": "全球",
+      "source_name": "Recharge",
+      "title": "CIP, Munich utility and steel giant push for joint offshore wind power and hydrogen production",
+      "translated_title": "CIP,慕尼黑公用事业和钢铁巨型推动联合出岸风能和氢能生产.",
+      "published_at": "2026-12-24",
+      "url": "https://www.rechargenews.com/offshore-wind/cip-munich-utility-and-steel-giant-push-for-joint-offshore-wind-power-and-hydrogen-production/2-1-2093295",
+      "tags": [
+        "竞对资讯"
+      ],
+      "competitors": [
+        "CIP",
+        "EnBW"
+      ],
+      "monitor_reason": "竞对项目动态 · 标题明确风电",
+      "signals": [
+        "竞对资讯",
+        "CIP",
+        "竞对项目动态"
+      ],
+      "rank": 8,
+      "importance_reason": "竞对资讯 · CIP · 竞对项目动态"
     }
   ]
 }
