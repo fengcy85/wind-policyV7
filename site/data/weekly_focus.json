@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-29T07:21:17+00:00",
+  "generated_at": "2026-12-30T06:40:10+00:00",
   "period": {
     "days": 7,
-    "start": "2026-12-23",
-    "end": "2026-12-29"
+    "start": "2026-12-24",
+    "end": "2026-12-30"
   },
   "selection_note": "仅从六类战略监测新闻中自动精选：政策与机制优先，其次为重大招标、竞对项目、电网与审批节点。",
   "count": 8,
@@ -17,7 +17,7 @@
   ],
   "tag_counts": {
     "竞对资讯": 6,
-    "招标采购": 1,
+    "招标采购": 2,
     "市场机制": 0,
     "电网建设": 0,
     "宏观政策": 0,
@@ -25,28 +25,33 @@
   },
   "items": [
     {
-      "country": "印度",
-      "source_name": "Energetica India – Wind Power",
-      "title": "Senvion India Secures First 51.3 MW Wind Turbine Order from AMPIN in Karnataka - Asia Pacific | Energetica India Magazine",
-      "translated_title": "Senvion India Secures First 51.3 MW Wind Turbine Order from AMPIN in Karnataka - 亚太 能源印度杂志",
-      "published_at": "2026-12-29",
-      "url": "https://www.energetica-india.net/news/senvion-india-secures-first-51-3-mw-wind-turbine-order-from-ampin-in-karnataka",
+      "country": "全球",
+      "source_name": "Recharge",
+      "title": "Vestas globe-trotting veteran promoted to head of worldwide sales onshore wind 30.12.2026",
+      "translated_title": "Vestas Global Trotting 退伍老兵升任全球岸风销售主管 2026年12月30日",
+      "published_at": "2026-12-30",
+      "url": "https://www.rechargenews.com/onshore-wind/vestas-globe-trotting-veteran-promoted-to-head-of-worldwide-sales/2-1-2094062",
       "tags": [
+        "竞对资讯",
         "招标采购"
       ],
-      "competitors": [],
-      "monitor_reason": "招标/采购节点 · 标题明确风电",
+      "competitors": [
+        "Vestas",
+        "CIP"
+      ],
+      "monitor_reason": "正文含招标/采购 · 竞对项目动态 · 标题明确风电",
       "signals": [
+        "竞对资讯",
         "招标采购",
-        "招标/采购节点"
+        "Vestas"
       ],
       "rank": 1,
-      "importance_reason": "招标采购 · 招标/采购节点"
+      "importance_reason": "竞对资讯 · 招标采购 · Vestas"
     },
     {
       "country": "哈萨克斯坦",
       "source_name": "QazaqGreen",
-      "title": "Brazil to build a 167.4 MW wind farm",
+      "title": "25.12.2026 Brazil to build a 167.4 MW wind farm",
       "translated_title": "巴西建造167.4兆瓦风力发电场",
       "published_at": "2026-12-29",
       "url": "https://qazaqgreen.com/en/news/world/4106/",
@@ -111,7 +116,7 @@
     {
       "country": "哈萨克斯坦",
       "source_name": "QazaqGreen",
-      "title": "Australian data centre campus to be supported by new wind and solar projects",
+      "title": "24.12.2026 Australian data centre campus to be supported by new wind and solar projects",
       "translated_title": "澳大利亚数据中心校园由新的风和太阳能项目支持",
       "published_at": "2026-12-29",
       "url": "https://qazaqgreen.com/en/news/world/4100/",
@@ -131,28 +136,46 @@
       "importance_reason": "650 MW · 竞对资讯 · ReNew"
     },
     {
+      "country": "印度",
+      "source_name": "Energetica India – Wind Power",
+      "title": "Senvion India Secures First 51.3 MW Wind Turbine Order from AMPIN in Karnataka - Asia Pacific | Energetica India Magazine",
+      "translated_title": "Senvion India Secures First 51.3 MW Wind Turbine Order from AMPIN in Karnataka - 亚太 能源印度杂志",
+      "published_at": "2026-12-29",
+      "url": "https://www.energetica-india.net/news/senvion-india-secures-first-51-3-mw-wind-turbine-order-from-ampin-in-karnataka",
+      "tags": [
+        "招标采购"
+      ],
+      "competitors": [],
+      "monitor_reason": "招标/采购节点 · 标题明确风电",
+      "signals": [
+        "招标采购",
+        "招标/采购节点"
+      ],
+      "rank": 6,
+      "importance_reason": "招标采购 · 招标/采购节点"
+    },
+    {
       "country": "全球",
       "source_name": "Recharge",
-      "title": "Orsted hits 1.8GW finish line to cap big week in Asia offshore wind 18.12.2026",
-      "translated_title": "Orsted 命中1.8GW终点 亚洲岸外风大周封顶 2026年12月18日",
-      "published_at": "2026-12-23",
-      "url": "https://www.rechargenews.com/offshore-wind/orsted-hits-1-8gw-finish-line-to-cap-big-week-in-asia/2-1-2091114",
+      "title": "Vestas turbines, a £1 offshore wind project and Dobby the house-elf: Recharge's best-read articles of 2026",
+      "translated_title": "Vestas风机 一个1英镑的岸外风力项目 和Dobby the house-elf: Rehear's best-reading articles of 2026 (英语).",
+      "published_at": "2026-12-30",
+      "url": "https://www.rechargenews.com/analysis/vestas-turbines-a-1-offshore-wind-project-and-dobby-the-house-elf-recharges-best-read-articles-of-2026/2-1-2092213",
       "tags": [
         "竞对资讯"
       ],
       "competitors": [
-        "Nordex",
-        "Orsted",
-        "CIP"
+        "Vestas",
+        "ReNew"
       ],
-      "monitor_reason": "竞对项目动态 · GW级项目 · 标题明确风电",
+      "monitor_reason": "竞对项目动态 · 标题明确风电",
       "signals": [
-        "1.8 GW",
         "竞对资讯",
-        "Nordex"
+        "Vestas",
+        "竞对项目动态"
       ],
-      "rank": 6,
-      "importance_reason": "1.8 GW · 竞对资讯 · Nordex"
+      "rank": 7,
+      "importance_reason": "竞对资讯 · Vestas · 竞对项目动态"
     },
     {
       "country": "印度",
@@ -173,31 +196,8 @@
         "ReNew",
         "竞对项目动态"
       ],
-      "rank": 7,
-      "importance_reason": "竞对资讯 · ReNew · 竞对项目动态"
-    },
-    {
-      "country": "全球",
-      "source_name": "Recharge",
-      "title": "CIP, Munich utility and steel giant push for joint offshore wind power and hydrogen production",
-      "translated_title": "CIP,慕尼黑公用事业和钢铁巨型推动联合出岸风能和氢能生产.",
-      "published_at": "2026-12-24",
-      "url": "https://www.rechargenews.com/offshore-wind/cip-munich-utility-and-steel-giant-push-for-joint-offshore-wind-power-and-hydrogen-production/2-1-2093295",
-      "tags": [
-        "竞对资讯"
-      ],
-      "competitors": [
-        "CIP",
-        "EnBW"
-      ],
-      "monitor_reason": "竞对项目动态 · 标题明确风电",
-      "signals": [
-        "竞对资讯",
-        "CIP",
-        "竞对项目动态"
-      ],
       "rank": 8,
-      "importance_reason": "竞对资讯 · CIP · 竞对项目动态"
+      "importance_reason": "竞对资讯 · ReNew · 竞对项目动态"
     }
   ]
 }

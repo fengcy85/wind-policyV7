@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:15:34.972089+00:00",
+  "generated_at": "2026-12-30T06:34:11.129441+00:00",
   "warning": "国内不强制证明整段时间覆盖；已发现政策和正常目录读取才是采集结果，媒体线索不是官方法规，仍需留意漏抓风险",
   "province_count": 31,
   "provinces": [
@@ -260,12 +260,18 @@
       "official_sources_scanned": 3,
       "official_sources_with_saved_history": 3,
       "verified_official_catalogues": 0,
-      "readable_official_catalogues": 3,
-      "successful_source_feeds": 3,
+      "readable_official_catalogues": 2,
+      "successful_source_feeds": 2,
       "domestic_date_coverage_required": false,
       "official_policy_records": 0,
       "media_clues": 0,
-      "issues": []
+      "issues": [
+        {
+          "name": "黑龙江发改委",
+          "status": "timeout",
+          "reason": "官方来源请求超时；有限重试后保留状态，待跨网络复核；提醒：动态分页/日期排序不完整"
+        }
+      ]
     },
     {
       "province": "上海",
@@ -381,7 +387,7 @@
       "successful_source_feeds": 0,
       "domestic_date_coverage_required": false,
       "official_policy_records": 0,
-      "media_clues": 2,
+      "media_clues": 3,
       "issues": [
         {
           "name": "安徽省发改委",
@@ -615,8 +621,8 @@
         },
         {
           "name": "湖南省人民政府",
-          "status": "timeout",
-          "reason": "官方来源请求超时；有限重试后保留状态，待跨网络复核；提醒：动态分页/日期排序不完整"
+          "status": "connection_error",
+          "reason": "TLS 握手失败；待境内外执行端比对；提醒：动态分页/日期排序不完整"
         }
       ]
     },
