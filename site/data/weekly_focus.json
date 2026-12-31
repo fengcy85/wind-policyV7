@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T06:40:10+00:00",
+  "generated_at": "2026-12-31T06:34:52+00:00",
   "period": {
     "days": 7,
-    "start": "2026-12-24",
-    "end": "2026-12-30"
+    "start": "2026-12-25",
+    "end": "2026-12-31"
   },
   "selection_note": "仅从六类战略监测新闻中自动精选：政策与机制优先，其次为重大招标、竞对项目、电网与审批节点。",
   "count": 8,
@@ -27,17 +27,16 @@
     {
       "country": "全球",
       "source_name": "Recharge",
-      "title": "Vestas globe-trotting veteran promoted to head of worldwide sales onshore wind 30.12.2026",
+      "title": "Globe-trotting veteran promoted to head of worldwide sales at Vestas onshore wind 30.12.2026",
       "translated_title": "Vestas Global Trotting 退伍老兵升任全球岸风销售主管 2026年12月30日",
-      "published_at": "2026-12-30",
+      "published_at": "2026-12-31",
       "url": "https://www.rechargenews.com/onshore-wind/vestas-globe-trotting-veteran-promoted-to-head-of-worldwide-sales/2-1-2094062",
       "tags": [
         "竞对资讯",
         "招标采购"
       ],
       "competitors": [
-        "Vestas",
-        "CIP"
+        "Vestas"
       ],
       "monitor_reason": "正文含招标/采购 · 竞对项目动态 · 标题明确风电",
       "signals": [
@@ -51,9 +50,9 @@
     {
       "country": "哈萨克斯坦",
       "source_name": "QazaqGreen",
-      "title": "25.12.2026 Brazil to build a 167.4 MW wind farm",
+      "title": "Brazil to build a 167.4 MW wind farm",
       "translated_title": "巴西建造167.4兆瓦风力发电场",
-      "published_at": "2026-12-29",
+      "published_at": "2026-12-31",
       "url": "https://qazaqgreen.com/en/news/world/4106/",
       "tags": [
         "审批政策"
@@ -67,6 +66,28 @@
       ],
       "rank": 2,
       "importance_reason": "167 MW · 审批政策 · 正文涉及审批/许可"
+    },
+    {
+      "country": "哈萨克斯坦",
+      "source_name": "QazaqGreen",
+      "title": "Scotland’s 1.1 GW offshore wind farm begins generating electricity",
+      "translated_title": "苏格兰1.1GW岸边风力发电场开始发电",
+      "published_at": "2026-12-31",
+      "url": "https://qazaqgreen.com/en/news/world/4119/",
+      "tags": [
+        "竞对资讯"
+      ],
+      "competitors": [
+        "Vestas"
+      ],
+      "monitor_reason": "竞对项目动态 · GW级项目 · 标题明确风电",
+      "signals": [
+        "1.1 GW",
+        "竞对资讯",
+        "Vestas"
+      ],
+      "rank": 3,
+      "importance_reason": "1.1 GW · 竞对资讯 · Vestas"
     },
     {
       "country": "中东、南亚、北非",
@@ -87,7 +108,7 @@
         "竞对资讯",
         "ReNew"
       ],
-      "rank": 3,
+      "rank": 4,
       "importance_reason": "25 GW · 竞对资讯 · ReNew"
     },
     {
@@ -110,30 +131,8 @@
         "竞对资讯",
         "Copenhagen Infrastructure Partners"
       ],
-      "rank": 4,
-      "importance_reason": "1.4 GW · 竞对资讯 · Copenhagen Infrastructure Partners"
-    },
-    {
-      "country": "哈萨克斯坦",
-      "source_name": "QazaqGreen",
-      "title": "24.12.2026 Australian data centre campus to be supported by new wind and solar projects",
-      "translated_title": "澳大利亚数据中心校园由新的风和太阳能项目支持",
-      "published_at": "2026-12-29",
-      "url": "https://qazaqgreen.com/en/news/world/4100/",
-      "tags": [
-        "竞对资讯"
-      ],
-      "competitors": [
-        "ReNew"
-      ],
-      "monitor_reason": "竞对项目动态 · 500MW+项目 · 标题明确风电",
-      "signals": [
-        "650 MW",
-        "竞对资讯",
-        "ReNew"
-      ],
       "rank": 5,
-      "importance_reason": "650 MW · 竞对资讯 · ReNew"
+      "importance_reason": "1.4 GW · 竞对资讯 · Copenhagen Infrastructure Partners"
     },
     {
       "country": "印度",
@@ -178,26 +177,26 @@
       "importance_reason": "竞对资讯 · Vestas · 竞对项目动态"
     },
     {
-      "country": "印度",
-      "source_name": "Energetica India – Wind Power",
-      "title": "Renewable energy > Wind Power - News | Energetica India Magazine",
-      "translated_title": "可再生能源 > 风能 -- -- 新闻 -- -- 印度能源杂志",
-      "published_at": "2026-12-29",
-      "url": "https://www.energetica-india.net/news/renewable-energy/wind-power?page=176",
+      "country": "全球",
+      "source_name": "Recharge",
+      "title": "Vestas reveals new offshore wind order",
+      "translated_title": "Vestas 显示新的岸外风令",
+      "published_at": "2026-12-30",
+      "url": "https://www.rechargenews.com/offshore-wind/vestas-reveals-new-offshore-wind-order/2-1-2094129",
       "tags": [
         "竞对资讯"
       ],
       "competitors": [
-        "ReNew"
+        "Vestas"
       ],
       "monitor_reason": "竞对项目动态 · 标题明确风电",
       "signals": [
         "竞对资讯",
-        "ReNew",
+        "Vestas",
         "竞对项目动态"
       ],
       "rank": 8,
-      "importance_reason": "竞对资讯 · ReNew · 竞对项目动态"
+      "importance_reason": "竞对资讯 · Vestas · 竞对项目动态"
     }
   ]
 }
