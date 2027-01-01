@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T06:34:52+00:00",
+  "generated_at": "2027-01-01T07:08:29+00:00",
   "period": {
     "days": 7,
-    "start": "2026-12-25",
-    "end": "2026-12-31"
+    "start": "2026-12-26",
+    "end": "2027-01-01"
   },
   "selection_note": "仅从六类战略监测新闻中自动精选：政策与机制优先，其次为重大招标、竞对项目、电网与审批节点。",
   "count": 8,
@@ -17,7 +17,7 @@
   ],
   "tag_counts": {
     "竞对资讯": 6,
-    "招标采购": 2,
+    "招标采购": 3,
     "市场机制": 0,
     "电网建设": 0,
     "宏观政策": 0,
@@ -27,10 +27,10 @@
     {
       "country": "全球",
       "source_name": "Recharge",
-      "title": "Globe-trotting veteran promoted to head of worldwide sales at Vestas onshore wind 30.12.2026",
-      "translated_title": "Vestas Global Trotting 退伍老兵升任全球岸风销售主管 2026年12月30日",
+      "title": "Vestas bags turbine orders in four countries as it chases 2025 tally",
+      "translated_title": "4个国家的Vestas包风机订单 追逐2025年的清点",
       "published_at": "2026-12-31",
-      "url": "https://www.rechargenews.com/onshore-wind/vestas-globe-trotting-veteran-promoted-to-head-of-worldwide-sales/2-1-2094062",
+      "url": "https://www.rechargenews.com/suppliers/vestas-bags-turbine-orders-in-four-countries-as-it-chases-2025-tally/2-1-2094393",
       "tags": [
         "竞对资讯",
         "招标采购"
@@ -38,14 +38,14 @@
       "competitors": [
         "Vestas"
       ],
-      "monitor_reason": "正文含招标/采购 · 竞对项目动态 · 标题明确风电",
+      "monitor_reason": "招标/采购节点 · 竞对项目动态 · GW级项目 · 标题明确风电",
       "signals": [
+        "16.3 GW",
         "竞对资讯",
-        "招标采购",
-        "Vestas"
+        "招标采购"
       ],
       "rank": 1,
-      "importance_reason": "竞对资讯 · 招标采购 · Vestas"
+      "importance_reason": "16.3 GW · 竞对资讯 · 招标采购"
     },
     {
       "country": "哈萨克斯坦",
@@ -112,6 +112,29 @@
       "importance_reason": "25 GW · 竞对资讯 · ReNew"
     },
     {
+      "country": "全球",
+      "source_name": "Recharge",
+      "title": "Globe-trotting veteran promoted to head of worldwide sales at Vestas onshore wind 30.12.2026",
+      "translated_title": "Vestas Global Trotting 退伍老兵升任全球岸风销售主管 2026年12月30日",
+      "published_at": "2026-12-31",
+      "url": "https://www.rechargenews.com/onshore-wind/vestas-globe-trotting-veteran-promoted-to-head-of-worldwide-sales/2-1-2094062",
+      "tags": [
+        "竞对资讯",
+        "招标采购"
+      ],
+      "competitors": [
+        "Vestas"
+      ],
+      "monitor_reason": "正文含招标/采购 · 竞对项目动态 · 标题明确风电",
+      "signals": [
+        "竞对资讯",
+        "招标采购",
+        "Vestas"
+      ],
+      "rank": 5,
+      "importance_reason": "竞对资讯 · 招标采购 · Vestas"
+    },
+    {
       "country": "哈萨克斯坦",
       "source_name": "QazaqGreen",
       "title": "CIP to acquire 50% stake in 1.4 GW UK offshore wind project",
@@ -131,7 +154,7 @@
         "竞对资讯",
         "Copenhagen Infrastructure Partners"
       ],
-      "rank": 5,
+      "rank": 6,
       "importance_reason": "1.4 GW · 竞对资讯 · Copenhagen Infrastructure Partners"
     },
     {
@@ -150,53 +173,30 @@
         "招标采购",
         "招标/采购节点"
       ],
-      "rank": 6,
+      "rank": 7,
       "importance_reason": "招标采购 · 招标/采购节点"
     },
     {
       "country": "全球",
       "source_name": "Recharge",
-      "title": "Vestas turbines, a £1 offshore wind project and Dobby the house-elf: Recharge's best-read articles of 2026",
-      "translated_title": "Vestas风机 一个1英镑的岸外风力项目 和Dobby the house-elf: Rehear's best-reading articles of 2026 (英语).",
-      "published_at": "2026-12-30",
-      "url": "https://www.rechargenews.com/analysis/vestas-turbines-a-1-offshore-wind-project-and-dobby-the-house-elf-recharges-best-read-articles-of-2026/2-1-2092213",
+      "title": "Omterra wind veteran recognised in King's New Year Honours list",
+      "translated_title": "国王新年荣誉名单中认可的奥姆泰拉风力老兵",
+      "published_at": "2026-12-31",
+      "url": "https://www.rechargenews.com/people/omterra-wind-veteran-recognised-in-kings-new-year-honours-list/2-1-2094424",
       "tags": [
         "竞对资讯"
       ],
       "competitors": [
-        "Vestas",
-        "ReNew"
+        "Siemens Gamesa"
       ],
       "monitor_reason": "竞对项目动态 · 标题明确风电",
       "signals": [
         "竞对资讯",
-        "Vestas",
-        "竞对项目动态"
-      ],
-      "rank": 7,
-      "importance_reason": "竞对资讯 · Vestas · 竞对项目动态"
-    },
-    {
-      "country": "全球",
-      "source_name": "Recharge",
-      "title": "Vestas reveals new offshore wind order",
-      "translated_title": "Vestas 显示新的岸外风令",
-      "published_at": "2026-12-30",
-      "url": "https://www.rechargenews.com/offshore-wind/vestas-reveals-new-offshore-wind-order/2-1-2094129",
-      "tags": [
-        "竞对资讯"
-      ],
-      "competitors": [
-        "Vestas"
-      ],
-      "monitor_reason": "竞对项目动态 · 标题明确风电",
-      "signals": [
-        "竞对资讯",
-        "Vestas",
+        "Siemens Gamesa",
         "竞对项目动态"
       ],
       "rank": 8,
-      "importance_reason": "竞对资讯 · Vestas · 竞对项目动态"
+      "importance_reason": "竞对资讯 · Siemens Gamesa · 竞对项目动态"
     }
   ]
 }

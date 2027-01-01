@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-31T06:34:52+00:00",
-  "before": 601,
-  "kept": 540,
-  "filtered_out": 61,
+  "generated_at": "2027-01-01T07:08:29+00:00",
+  "before": 595,
+  "kept": 542,
+  "filtered_out": 53,
   "tag_counts": {
-    "竞对资讯": 450,
-    "招标采购": 136,
+    "竞对资讯": 452,
+    "招标采购": 137,
     "审批政策": 58,
     "宏观政策": 6,
     "电网建设": 38,
@@ -23,15 +23,6 @@
       ]
     },
     {
-      "title": "Free subscription magazine",
-      "source_name": "Energetica India – Wind Power",
-      "published_at": "2026-12-29",
-      "url": "https://www.energetica-india.net/news/renewable-energy/subscriptions/printed-magazine",
-      "reasons": [
-        "正文明确涉及风电"
-      ]
-    },
-    {
       "title": "Brazil boosts offshore wind hopes and seeks export route for surplus green power",
       "source_name": "Recharge",
       "published_at": "2026-12-23",
@@ -46,26 +37,6 @@
       "source_name": "Recharge",
       "published_at": "2026-12-23",
       "url": "https://www.rechargenews.com/onshore-wind/new-wind-in-trump-ally-burgum-s-oil-rich-home-state-despite-federal-roadblocks/2-1-2093260",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
-    {
-      "title": "EDPR eyes new lease of life for Texas wind farms as data centre plan advances",
-      "source_name": "Recharge",
-      "published_at": "2026-12-22",
-      "url": "https://www.rechargenews.com/onshore-wind/edpr-eyes-new-lease-of-life-for-texas-wind-farms-as-data-centre-plan-advances/2-1-2092305",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
-    {
-      "title": "MME encaminha decreto que regulamenta o marco legal das eólicas offshore e destrava primeiras rodadas de cessão no Brasil",
-      "source_name": "MME",
-      "published_at": "2026-12-21",
-      "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-encaminha-decreto-que-regulamenta-o-marco-legal-das-eolicas-offshore-e-destrava-primeiras-rodadas-de-cessao-no-brasil",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -98,16 +69,6 @@
       "url": "https://windeurope.org/news/circular-economy-act-europe-must-support-circularity-without-creating-needless-costs-and-red-tape/",
       "reasons": [
         "正文明确涉及风电"
-      ]
-    },
-    {
-      "title": "Juniper Green Energy Secures 25-Year PPA for 50 MW Wind Project in Gujarat - Asia Pacific | Energetica India Magazine",
-      "source_name": "Energetica India – Wind Power",
-      "published_at": "2026-12-14",
-      "url": "https://www.energetica-india.net/news/juniper-green-energy-secures-25-year-ppa-for-50-mw-wind-project-in-gujarat",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
       ]
     },
     {
@@ -145,25 +106,6 @@
       "url": "https://windeurope.org/news/cbam-complex-products-need-full-impact-assessment/",
       "reasons": [
         "风电相关性不足"
-      ]
-    },
-    {
-      "title": "Suzlon to Set Up 1 GW Smart Blade Manufacturing Plant in Tamil Nadu - Asia Pacific | Energetica India Magazine",
-      "source_name": "Energetica India – Wind Power",
-      "published_at": "2026-11-25",
-      "url": "https://www.energetica-india.net/news/suzlon-to-set-up-1-gw-smart-blade-manufacturing-plant-in-tamil-nadu",
-      "reasons": [
-        "正文明确涉及风电"
-      ]
-    },
-    {
-      "title": "IWTMA Partners with Germany’s BWE to Advance Wind Turbine Repowering in India - Asia Pacific | Energetica India Magazine",
-      "source_name": "Energetica India – Wind Power",
-      "published_at": "2026-11-25",
-      "url": "https://www.energetica-india.net/news/iwtma-partners-with-germanys-bwe-to-advance-wind-turbine-repowering-in-india",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
       ]
     },
     {
@@ -210,6 +152,15 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-17",
+      "url": "https://renewablewatch.in/2026/09/10/vsl-powerhive-launches-liquid-cooled-bess-for-ci-applications/",
+      "reasons": [
+        "风电相关性不足"
+      ]
+    },
+    {
+      "title": "post image",
+      "source_name": "Renewable Watch",
+      "published_at": "2026-11-17",
       "url": "https://renewablewatch.in/2026/08/20/trinasolar-introduces-typhoon-resistant-solar-pv-module-series/",
       "reasons": [
         "风电相关性不足"
@@ -220,15 +171,6 @@
       "source_name": "Renewable Watch",
       "published_at": "2026-11-17",
       "url": "https://renewablewatch.in/2026/08/24/freyr-energy-unveils-solar-inverters-with-sic-technology/",
-      "reasons": [
-        "风电相关性不足"
-      ]
-    },
-    {
-      "title": "post image",
-      "source_name": "Renewable Watch",
-      "published_at": "2026-11-17",
-      "url": "https://renewablewatch.in/2026/09/10/vsl-powerhive-launches-liquid-cooled-bess-for-ci-applications/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -354,15 +296,6 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-10",
-      "url": "https://renewablewatch.in/2026/06/29/renewables-impact-assessing-power-system-resilience-in-non-eu-mediterranean-countries/",
-      "reasons": [
-        "风电相关性不足"
-      ]
-    },
-    {
-      "title": "post image",
-      "source_name": "Renewable Watch",
-      "published_at": "2026-11-10",
       "url": "https://renewablewatch.in/2026/07/30/grid-reforms-enabling-south-africas-energy-transition/",
       "reasons": [
         "风电相关性不足"
@@ -372,7 +305,7 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-10",
-      "url": "https://renewablewatch.in/2026/08/31/grid-buildout-oman-plans-for-higher-renewable-integration/",
+      "url": "https://renewablewatch.in/2026/06/29/renewables-impact-assessing-power-system-resilience-in-non-eu-mediterranean-countries/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -390,29 +323,9 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-10",
-      "url": "https://renewablewatch.in/2026/10/12/hydrogen-highways-can-green-hydrogen-power-indias-freight-future/",
+      "url": "https://renewablewatch.in/2026/08/31/grid-buildout-oman-plans-for-higher-renewable-integration/",
       "reasons": [
         "风电相关性不足"
-      ]
-    },
-    {
-      "title": "Datta Infra Group Signs 100 MW Wind PPA with SJVN - Asia Pacific | Energetica India Magazine",
-      "source_name": "Energetica India – Wind Power",
-      "published_at": "2026-11-09",
-      "url": "https://www.energetica-india.net/news/datta-infra-group-signs-100-mw-wind-ppa-with-sjvn",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
-      ]
-    },
-    {
-      "title": "Datta Infra Signs 110 MW Wind PPA with SJVN - Asia Pacific | Energetica India Magazine",
-      "source_name": "Energetica India – Wind Power",
-      "published_at": "2026-11-06",
-      "url": "https://www.energetica-india.net/news/datta-infra-signs-110-mw-wind-ppa-with-sjvn",
-      "reasons": [
-        "无六类监测标签",
-        "标题明确风电"
       ]
     },
     {
@@ -507,6 +420,15 @@
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
+      ]
+    },
+    {
+      "title": "post image",
+      "source_name": "Renewable Watch",
+      "published_at": "2026-10-01",
+      "url": "https://renewablewatch.in/2026/07/14/solfin-bridging-financing-gaps-in-distributed-solar/",
+      "reasons": [
+        "风电相关性不足"
       ]
     },
     {
