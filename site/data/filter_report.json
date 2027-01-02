@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:08:29+00:00",
+  "generated_at": "2027-01-02T06:25:48+00:00",
   "before": 595,
   "kept": 542,
   "filtered_out": 53,
@@ -152,15 +152,6 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-17",
-      "url": "https://renewablewatch.in/2026/09/10/vsl-powerhive-launches-liquid-cooled-bess-for-ci-applications/",
-      "reasons": [
-        "风电相关性不足"
-      ]
-    },
-    {
-      "title": "post image",
-      "source_name": "Renewable Watch",
-      "published_at": "2026-11-17",
       "url": "https://renewablewatch.in/2026/08/20/trinasolar-introduces-typhoon-resistant-solar-pv-module-series/",
       "reasons": [
         "风电相关性不足"
@@ -176,10 +167,10 @@
       ]
     },
     {
-      "title": "New Chapter – International Promotion of ASEE 2027–Australia",
-      "source_name": "ASEAN Wind Energy Expo",
-      "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=426",
+      "title": "post image",
+      "source_name": "Renewable Watch",
+      "published_at": "2026-11-17",
+      "url": "https://renewablewatch.in/2026/09/10/vsl-powerhive-launches-liquid-cooled-bess-for-ci-applications/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -192,6 +183,15 @@
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
+      ]
+    },
+    {
+      "title": "New Chapter – International Promotion of ASEE 2027–Australia",
+      "source_name": "ASEAN Wind Energy Expo",
+      "published_at": "2026-11-16",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=426",
+      "reasons": [
+        "风电相关性不足"
       ]
     },
     {
@@ -245,20 +245,20 @@
       ]
     },
     {
-      "title": "Philippines Takes Another Step Forward in Wind Energy Development!",
+      "title": "Vietnam's Wind Energy Sector Gains Momentum: Kinh Bac Breaks Ground on a US$301 Million Wind Project!",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=428",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=429",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
       ]
     },
     {
-      "title": "Vietnam's Wind Energy Sector Gains Momentum: Kinh Bac Breaks Ground on a US$301 Million Wind Project!",
+      "title": "Philippines Takes Another Step Forward in Wind Energy Development!",
       "source_name": "ASEAN Wind Energy Expo",
       "published_at": "2026-11-16",
-      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=429",
+      "url": "https://www.aseanwindenergyexpo.com/article/show_article.php?id=428",
       "reasons": [
         "无六类监测标签",
         "标题明确风电"
@@ -296,15 +296,6 @@
       "title": "post image",
       "source_name": "Renewable Watch",
       "published_at": "2026-11-10",
-      "url": "https://renewablewatch.in/2026/07/30/grid-reforms-enabling-south-africas-energy-transition/",
-      "reasons": [
-        "风电相关性不足"
-      ]
-    },
-    {
-      "title": "post image",
-      "source_name": "Renewable Watch",
-      "published_at": "2026-11-10",
       "url": "https://renewablewatch.in/2026/06/29/renewables-impact-assessing-power-system-resilience-in-non-eu-mediterranean-countries/",
       "reasons": [
         "风电相关性不足"
@@ -315,6 +306,15 @@
       "source_name": "Renewable Watch",
       "published_at": "2026-11-10",
       "url": "https://renewablewatch.in/2026/09/25/global-impetus-policies-and-incentives-for-scaling-up-floating-solar/",
+      "reasons": [
+        "风电相关性不足"
+      ]
+    },
+    {
+      "title": "post image",
+      "source_name": "Renewable Watch",
+      "published_at": "2026-11-10",
+      "url": "https://renewablewatch.in/2026/07/30/grid-reforms-enabling-south-africas-energy-transition/",
       "reasons": [
         "风电相关性不足"
       ]
@@ -359,7 +359,7 @@
       "title": "Anadolu Agency",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-10-14",
-      "url": "https://www.aa.com.tr/en/energy/regulation-renewable",
+      "url": "https://www.aa.com.tr/en/energy/energy-diplomacy",
       "reasons": [
         "风电相关性不足"
       ]
@@ -368,7 +368,7 @@
       "title": "Anadolu Agency",
       "source_name": "Anadolu Agency Energy – Wind",
       "published_at": "2026-10-14",
-      "url": "https://www.aa.com.tr/en/energy/energy-diplomacy",
+      "url": "https://www.aa.com.tr/en/energy/regulation-renewable",
       "reasons": [
         "风电相关性不足"
       ]
